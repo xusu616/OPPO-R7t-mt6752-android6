@@ -17,7 +17,17 @@ export OUT_DIR="$R7T_BUILD_ROOT/out-full"
 python3 "$R7T_SOURCE_ARTIFACTS_ROOT/build-r7t-kernel-headers.py" --report-dir "$r7t_logs/kernel-headers"
 r7t_root=$R7T_BUILD_ROOT
 r7t_artifacts=$R7T_SOURCE_ARTIFACTS_ROOT
-source "$r7t_artifacts/r7t-maven-environment.sh"
+# Maven settings/cache are build state. Keep frozen evidence and inputs immutable.
+python3 - "$r7t_artifacts/maven-dependency-cache" "$r7t_logs" <<'PY'
+import sys,shutil
+from pathlib import Path
+from xml.sax.saxutils import escape
+source=Path(sys.argv[1]); logs=Path(sys.argv[2]); cache=logs/'maven-cache'
+shutil.copytree(source,cache)
+(logs/'maven-settings.xml').write_text('<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"><localRepository>'+escape(str(cache.resolve()))+'</localRepository><interactiveMode>false</interactiveMode></settings>\n')
+PY
+export PATH="$r7t_root/toolchain/apache-maven-3.9.9/bin:$PATH"
+export MAVEN_ARGS="--offline --settings $r7t_logs/maven-settings.xml -B -ntp"
 cd "$r7t_root"
 source build/envsetup.sh
 lunch cm_R7t-userdebug

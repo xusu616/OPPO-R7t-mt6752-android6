@@ -31,6 +31,8 @@ Parcel Blob、旧图形传输类型和部分对象布局有确定差异。相机
 
 继续工作应先冻结当前源树及安装文件，记录每一端 ABI 与动态依赖，再对真实调用点核对参数、对象大小、虚槽语义、异常/析构、分配释放方和 Binder 端点。编译成功、同名导出和单个布局探针都不足以替代这些证据。
 
+build5 xlog 实际独审另发现 ARM64 libcutils 的 `.dynsym`：`sh_info=3`，但10个local项中有7个落在错误边界之后。旧CM13版本也有相同问题，不能因此判为合法或全局忽略。LINKED/PACKED/installed 的动态表字节相同，证据表明它并非本次strip引入；仍需单独修复ELF元数据并核对真实loader行为。详细原始报告在交接包 `remaining-source-audit/xlog-actual-peer-build5-1`。
+
 ## thermal 候选不能直接应用
 
 隔离候选包含真实 tc/ip 执行、child status、kernel dump 检查和取消路径，仍未完成构建与验证。IFB create/alias 非原子、接口替换后的 ifindex 生命周期、daemon 重启后的 stale IFB 归属和客户端失败日志尚未解决。实验 handle/priority/IFB 名称没有运行态独占证明。不能用事后检查、返回成功或任意重试掩盖这些缺口。

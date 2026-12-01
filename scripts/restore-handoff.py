@@ -46,6 +46,8 @@ def main():
  ap.add_argument('--destination',type=Path,required=True)
  ap.add_argument('--download',choices=['github','gitlab'])
  a=ap.parse_args(); repo=Path(__file__).resolve().parents[1]
+ root=str(a.destination.resolve())
+ if any(c in root for c in "\n' "): raise ValueError('Choose a Linux destination without whitespace or single quotes')
  lock=json.loads((repo/'manifests/BUNDLES.json').read_text())
  a.cache.mkdir(parents=True,exist_ok=True)
  needed=[v for b in lock['bundles'] for v in b['parts']+[b['tree_manifest']]]
@@ -77,8 +79,7 @@ def main():
   m=json.loads((a.cache/b['tree_manifest']['name']).read_text())
   verify_tree(a.destination,m)
   print('Verified',b['archive'],len(m['entries']),'entries',flush=True)
- env=a.destination/'env.sh'; root=str(a.destination.resolve())
- if any(c in root for c in "\n' "): raise ValueError('Choose a Linux destination without whitespace or single quotes')
+ env=a.destination/'env.sh'
  env.write_text("export R7T_HANDOFF_ROOT='%s'\n"%root+
   "export R7T_BUILD_ROOT=\"$R7T_HANDOFF_ROOT/platform\"\n"+
   "export R7T_SOURCE_ARTIFACTS_ROOT=\"$R7T_HANDOFF_ROOT/artifacts\"\n"+

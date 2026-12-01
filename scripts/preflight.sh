@@ -5,12 +5,13 @@ set -euo pipefail
 : "${R7T_SOURCE_ARTIFACTS_ROOT:?}"
 : "${R7T_GCC_ROOT:?}"
 test "$(uname -m)" = x86_64
-for tool in python3 make cc git patch tar gzip zip unzip readelf ar rsync curl; do command -v "$tool" >/dev/null; done
-python3 -c 'import tarfile; assert hasattr(tarfile,"data_filter")'
 export JAVA_HOME="$R7T_BUILD_ROOT/toolchain/jdk8"
 export PATH="$R7T_BUILD_ROOT/toolchain/python2-bin:$JAVA_HOME/bin:$R7T_BUILD_ROOT/bin:/usr/bin:/bin"
+for tool in python3 make cc git patch tar gzip zip unzip readelf ar rsync curl; do command -v "$tool" >/dev/null; done
+python3 -c 'import tarfile; assert hasattr(tarfile,"data_filter")'
 export LD_LIBRARY_PATH="$R7T_BUILD_ROOT/toolchain/host-abi5"
 export R7T_HOST_PYTHON="$R7T_SOURCE_ARTIFACTS_ROOT/python2-compat.sh"
+export TARGET_TOOLS_PREFIX="$R7T_GCC_ROOT/bin/aarch64-linux-android-"
 export OUT_DIR="$R7T_BUILD_ROOT/out-full"
 "$JAVA_HOME/bin/java" -version
 "$R7T_GCC_ROOT/bin/aarch64-linux-android-gcc" --version | head -n 1
