@@ -15,3 +15,5 @@ OPPO R7t / MT6752 / oppo6752_15011 的 CM13 / Android 6.0.1 主机移植交接�
 根 MIT LICENSE 不替代第三方项目的原许可证。来源与许可证说明见 `docs/THIRD-PARTY.md`。
 
 附件存储：GitHub 保存全部大附件。GitLab 保留已完成的本地包，其余 Release 附件链接指向 GitHub 同名文件；GitLab 不是完整二进制独立镜像。下载后仍须逐项验证 manifest 的大小和 SHA-256。
+
+发布验收完成：两个Release合计25项GitHub附件全部实际下载SHA通过，GitLab本地14项也通过；GitLab全部25个匿名下载入口状态和大小通过，其中11项共用GitHub资产。逐文件记录见 [GitHub验收记录](https://github.com/xusu616/OPPO-R7t-mt6752-android6/blob/main/docs/VALIDATION.md) / [GitLab验收记录](https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/blob/main/docs/VALIDATION.md)。

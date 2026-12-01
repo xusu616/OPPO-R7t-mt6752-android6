@@ -1,0 +1,152 @@
+[
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part000",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-platform.tar.gz.part000",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part001",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-platform.tar.gz.part001",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part002",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-platform.tar.gz.part002",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part003",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-platform.tar.gz.part003",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part004",
+    "url": "https://gitlab.com/api/v4/projects/xusu616%2FOPPO-R7t-mt6752-android6/packages/generic/r7t-handoff-2026%2E12%2E01/handoff-2026%2E12%2E01/r7t-build5-platform%2Etar%2Egz%2Epart004",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tree.json",
+    "url": "https://gitlab.com/api/v4/projects/xusu616%2FOPPO-R7t-mt6752-android6/packages/generic/r7t-handoff-2026%2E12%2E01/handoff-2026%2E12%2E01/r7t-build5-platform%2Etree%2Ejson",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-environment.tar.gz.part000",
+    "url": "https://gitlab.com/api/v4/projects/xusu616%2FOPPO-R7t-mt6752-android6/packages/generic/r7t-handoff-2026%2E12%2E01/handoff-2026%2E12%2E01/r7t-build5-environment%2Etar%2Egz%2Epart000",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-environment.tree.json",
+    "url": "https://gitlab.com/api/v4/projects/xusu616%2FOPPO-R7t-mt6752-android6/packages/generic/r7t-handoff-2026%2E12%2E01/handoff-2026%2E12%2E01/r7t-build5-environment%2Etree%2Ejson",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tar.gz.part000",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-artifacts-v2.tar.gz.part000",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tar.gz.part001",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-artifacts-v2.tar.gz.part001",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tar.gz.part002",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-artifacts-v2.tar.gz.part002",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tar.gz.part003",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-artifacts-v2.tar.gz.part003",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tar.gz.part004",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-artifacts-v2.tar.gz.part004",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tree.json",
+    "url": "https://gitlab.com/api/v4/projects/xusu616%2FOPPO-R7t-mt6752-android6/packages/generic/r7t-handoff-2026%2E12%2E01/handoff-2026%2E12%2E01/r7t-build5-artifacts-v2%2Etree%2Ejson",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "BUNDLES.json",
+    "url": "https://gitlab.com/api/v4/projects/xusu616%2FOPPO-R7t-mt6752-android6/packages/generic/r7t-handoff-2026%2E12%2E01/handoff-2026%2E12%2E01/BUNDLES%2Ejson",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "SHA256SUMS",
+    "url": "https://gitlab.com/api/v4/projects/xusu616%2FOPPO-R7t-mt6752-android6/packages/generic/r7t-handoff-2026%2E12%2E01/handoff-2026%2E12%2E01/SHA256SUMS",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "R7t-Handoff-Validation-20261201-v2.zip",
+    "url": "https://gitlab.com/api/v4/projects/xusu616%2FOPPO-R7t-mt6752-android6/packages/generic/r7t-handoff-2026%2E12%2E01/handoff-2026%2E12%2E01/R7t-Handoff-Validation-20261201-v2%2Ezip",
+    "status": "retained"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "R7t-Handoff-Validation-20261201.zip",
+    "url": "https://gitlab.com/api/v4/projects/xusu616%2FOPPO-R7t-mt6752-android6/packages/generic/r7t-handoff-2026%2E12%2E01/handoff-2026%2E12%2E01/R7t-Handoff-Validation-20261201%2Ezip",
+    "status": "retained"
+  },
+  {
+    "tag": "host-builds-2026.12.01",
+    "name": "IMAGE-IDENTITIES.json",
+    "url": "https://gitlab.com/api/v4/projects/xusu616%2FOPPO-R7t-mt6752-android6/packages/generic/r7t-host-builds-2026%2E12%2E01/host-builds-2026%2E12%2E01/IMAGE-IDENTITIES%2Ejson",
+    "status": "retained"
+  },
+  {
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-build2-boot.img",
+    "url": "https://gitlab.com/api/v4/projects/xusu616%2FOPPO-R7t-mt6752-android6/packages/generic/r7t-host-builds-2026%2E12%2E01/host-builds-2026%2E12%2E01/R7t-build2-boot%2Eimg",
+    "status": "retained"
+  },
+  {
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-build2-system.sparse.img",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/host-builds-2026.12.01/R7t-build2-system.sparse.img",
+    "status": "retained"
+  },
+  {
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-CM13-Phase8-HostWork-20261130-build2-final.zip",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/host-builds-2026.12.01/R7t-CM13-Phase8-HostWork-20261130-build2-final.zip",
+    "status": "retained"
+  },
+  {
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-CM13-Build3-HostSupplement.zip",
+    "url": "https://gitlab.com/api/v4/projects/xusu616%2FOPPO-R7t-mt6752-android6/packages/generic/r7t-host-builds-2026%2E12%2E01/host-builds-2026%2E12%2E01/R7t-CM13-Build3-HostSupplement%2Ezip",
+    "status": "retained"
+  },
+  {
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-CM13-Build4-Display-HostSupplement.zip",
+    "url": "https://gitlab.com/api/v4/projects/xusu616%2FOPPO-R7t-mt6752-android6/packages/generic/r7t-host-builds-2026%2E12%2E01/host-builds-2026%2E12%2E01/R7t-CM13-Build4-Display-HostSupplement%2Ezip",
+    "status": "retained"
+  },
+  {
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-CM13-Build5-Xlog-HostSupplement.zip",
+    "url": "https://gitlab.com/api/v4/projects/xusu616%2FOPPO-R7t-mt6752-android6/packages/generic/r7t-host-builds-2026%2E12%2E01/host-builds-2026%2E12%2E01/R7t-CM13-Build5-Xlog-HostSupplement%2Ezip",
+    "status": "retained"
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "R7t-Handoff-Validation-20261201.zip",
+    "bytes": 373855,
+    "sha256": "84fddce98f2915aad316b7188fe9852f28c1932933eebdd634d2860ba2438edc",
+    "seconds": 1.6
+  },
+  {
+    "platform": "github",
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-CM13-Build4-Display-HostSupplement.zip",
+    "bytes": 484206,
+    "sha256": "6174c78488b28362109af370cfa80d23ae14695e77eed75bff853331c51af59a",
+    "seconds": 1.6
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "BUNDLES.json",
+    "bytes": 3440,
+    "sha256": "30b5e201b8adffd7f94203b57378a54107aade2befb83a4fac9539ab866755f5",
+    "seconds": 1.7
+  },
+  {
+    "platform": "github",
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-CM13-Build5-Xlog-HostSupplement.zip",
+    "bytes": 340183,
+    "sha256": "40da2cd90d0d1276a7345054efe48fc0d09244e2ca3eb0de4b672ed6c9ca3ea6",
+    "seconds": 2.01
+  },
+  {
+    "platform": "gitlab",
+    "tag": "handoff-2026.12.01",
+    "name": "BUNDLES.json",
+    "bytes": 3440,
+    "sha256": "30b5e201b8adffd7f94203b57378a54107aade2befb83a4fac9539ab866755f5",
+    "seconds": 1.46
+  },
+  {
+    "platform": "gitlab",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tree.json",
+    "bytes": 5273300,
+    "sha256": "2e1ae59366d63ded763f26fe7f06ea42caba8e2f308687d8d9e4c26faf0bcc4e",
+    "seconds": 2.37
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tree.json",
+    "bytes": 5273300,
+    "sha256": "2e1ae59366d63ded763f26fe7f06ea42caba8e2f308687d8d9e4c26faf0bcc4e",
+    "seconds": 4.01
+  },
+  {
+    "platform": "github",
+    "tag": "host-builds-2026.12.01",
+    "name": "IMAGE-IDENTITIES.json",
+    "bytes": 308,
+    "sha256": "d8c46302412d4512d946a0d43de5ef204bfc508d3514ba1df9b6e42db99fdadb",
+    "seconds": 1.22
+  },
+  {
+    "platform": "github",
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-build2-boot.img",
+    "bytes": 8034304,
+    "sha256": "c2eb13ec6b81bb157de70ca4b291617eb16081dea5cca432618dbe923eb0d385",
+    "seconds": 4.96
+  },
+  {
+    "platform": "github",
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-CM13-Build3-HostSupplement.zip",
+    "bytes": 18919277,
+    "sha256": "600985ebc0fec6536c3e3fbeb9415c99e531fc63435c1d42d696ac24556bb08d",
+    "seconds": 6.17
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "SHA256SUMS",
+    "bytes": 1443,
+    "sha256": "62e74084296663f8812a3f55ca5f54b2bb36d39a07b63b838694aa8abc3fff43",
+    "seconds": 1.16
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part004",
+    "bytes": 60187382,
+    "sha256": "59994e9f079f947b0cae3fd6f76fe53ddd8a6c823868a32fbd6671eb176040c7",
+    "seconds": 25.54,
+    "native_linux": true
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tree.json",
+    "bytes": 61622913,
+    "sha256": "eda8e4b52ee1c236b01eff10e8e966f3e0e2dd143aa7db7b2d72b22b38f09c34",
+    "seconds": 37.73,
+    "native_linux": true
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "R7t-Handoff-Validation-20261201-v2.zip",
+    "bytes": 1317566,
+    "sha256": "a3bf4719e4097a251dc946c709c05c0f2bbbebf502f2f9b7c7fd3c8d2325baa8",
+    "seconds": 4.53,
+    "native_linux": true
+  },
+  {
+    "platform": "gitlab",
+    "tag": "handoff-2026.12.01",
+    "name": "R7t-Handoff-Validation-20261201-v2.zip",
+    "bytes": 1317566,
+    "sha256": "a3bf4719e4097a251dc946c709c05c0f2bbbebf502f2f9b7c7fd3c8d2325baa8",
+    "seconds": 3.76,
+    "native_linux": true
+  },
+  {
+    "platform": "gitlab",
+    "tag": "handoff-2026.12.01",
+    "name": "SHA256SUMS",
+    "bytes": 1443,
+    "sha256": "62e74084296663f8812a3f55ca5f54b2bb36d39a07b63b838694aa8abc3fff43",
+    "seconds": 0.89,
+    "native_linux": true
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part003",
+    "bytes": 805306368,
+    "sha256": "b43b1d4085fbf40d568db2934c3a42d323fd5076ec49d783f627fabfd3e0afe3",
+    "seconds": 250.01,
+    "native_linux": true
+  },
+  {
+    "platform": "gitlab",
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-CM13-Build5-Xlog-HostSupplement.zip",
+    "bytes": 340183,
+    "sha256": "40da2cd90d0d1276a7345054efe48fc0d09244e2ca3eb0de4b672ed6c9ca3ea6",
+    "seconds": 1.27,
+    "native_linux": true
+  },
+  {
+    "platform": "gitlab",
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-CM13-Build4-Display-HostSupplement.zip",
+    "bytes": 484206,
+    "sha256": "6174c78488b28362109af370cfa80d23ae14695e77eed75bff853331c51af59a",
+    "seconds": 2.39,
+    "native_linux": true
+  },
+  {
+    "platform": "gitlab",
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-CM13-Build3-HostSupplement.zip",
+    "bytes": 18919277,
+    "sha256": "600985ebc0fec6536c3e3fbeb9415c99e531fc63435c1d42d696ac24556bb08d",
+    "seconds": 10.55,
+    "native_linux": true
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part000",
+    "bytes": 805306368,
+    "sha256": "0a5c49534d53d1a4643dd682dea3ab275b3a0ed6018785a1a2e501fff7dd3a0f",
+    "seconds": 282.02,
+    "native_linux": true
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part002",
+    "bytes": 805306368,
+    "sha256": "123b68e908b8b396e2e4def38605724e94ef81dd9923b776e040c130fbcc0515",
+    "seconds": 294.27,
+    "native_linux": true
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-environment.tree.json",
+    "bytes": 8531190,
+    "sha256": "9cc1b15b70bd83871bcfd7d9fa24c3e8196dbf7095cb9d97df9cdcbab62ccba9",
+    "seconds": 4.39,
+    "native_linux": true
+  },
+  {
+    "platform": "gitlab",
+    "tag": "handoff-2026.12.01",
+    "name": "R7t-Handoff-Validation-20261201.zip",
+    "bytes": 373855,
+    "sha256": "84fddce98f2915aad316b7188fe9852f28c1932933eebdd634d2860ba2438edc",
+    "seconds": 2.29,
+    "native_linux": true
+  },
+  {
+    "platform": "gitlab",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tree.json",
+    "bytes": 61622913,
+    "sha256": "eda8e4b52ee1c236b01eff10e8e966f3e0e2dd143aa7db7b2d72b22b38f09c34",
+    "seconds": 19.94,
+    "native_linux": true
+  },
+  {
+    "platform": "gitlab",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-environment.tree.json",
+    "bytes": 8531190,
+    "sha256": "9cc1b15b70bd83871bcfd7d9fa24c3e8196dbf7095cb9d97df9cdcbab62ccba9",
+    "seconds": 11.39,
+    "native_linux": true
+  },
+  {
+    "platform": "gitlab",
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-build2-boot.img",
+    "bytes": 8034304,
+    "sha256": "c2eb13ec6b81bb157de70ca4b291617eb16081dea5cca432618dbe923eb0d385",
+    "seconds": 12.72,
+    "native_linux": true
+  },
+  {
+    "platform": "gitlab",
+    "tag": "host-builds-2026.12.01",
+    "name": "IMAGE-IDENTITIES.json",
+    "bytes": 308,
+    "sha256": "d8c46302412d4512d946a0d43de5ef204bfc508d3514ba1df9b6e42db99fdadb",
+    "seconds": 1.56,
+    "native_linux": true
+  },
+  {
+    "platform": "gitlab",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part004",
+    "bytes": 60187382,
+    "sha256": "59994e9f079f947b0cae3fd6f76fe53ddd8a6c823868a32fbd6671eb176040c7",
+    "seconds": 41.18,
+    "native_linux": true
+  },
+  {
+    "platform": "gitlab",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-environment.tar.gz.part000",
+    "bytes": 309291606,
+    "sha256": "5b082d8b1814b4b192babeba98365708af08c1706e36d965b36651883baf6b72",
+    "seconds": 91.21,
+    "native_linux": true
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part001",
+    "bytes": 805306368,
+    "sha256": "3490cc18f8b5f14da6ff52a845e05d2ef84dd5110f90cdb4bbf6e0b0d86d6b3f",
+    "seconds": 146.25,
+    "native_linux": true
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-environment.tar.gz.part000",
+    "bytes": 309291606,
+    "sha256": "5b082d8b1814b4b192babeba98365708af08c1706e36d965b36651883baf6b72",
+    "seconds": 69.33,
+    "native_linux": true
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tar.gz.part004",
+    "bytes": 544807244,
+    "sha256": "f8f6493b66010bca6e662a2f68431a9f1fab3270b38768fe3a913e998a723224",
+    "seconds": 99.36,
+    "native_linux": true
+  },
+  {
+    "platform": "github",
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-CM13-Phase8-HostWork-20261130-build2-final.zip",
+    "bytes": 699045042,
+    "sha256": "bfe5d49fe0409a9d25136e6d4897dee0a764bcb05acd567210270f5a8fda816a",
+    "seconds": 146.17,
+    "native_linux": true
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tar.gz.part001",
+    "bytes": 805306368,
+    "sha256": "02a5f96e083b76a8f275ad31243ba1998fb75a7f70b4da60cdaded6bb91ae487",
+    "seconds": 160.63,
+    "native_linux": true
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tar.gz.part003",
+    "bytes": 805306368,
+    "sha256": "22ea920be9ae80c6b6661cbb4ef47be6ceb0c181c97fdebdac56d3ee9c12ee75",
+    "seconds": 145.96,
+    "native_linux": true
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tar.gz.part002",
+    "bytes": 805306368,
+    "sha256": "3fd0d3f297f6c7f83af571af4b8c2410c97c7c8e1dfac3a165ba405f2ba9122f",
+    "seconds": 103.79,
+    "native_linux": true
+  },
+  {
+    "platform": "github",
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tar.gz.part000",
+    "bytes": 805306368,
+    "sha256": "41f9f0f79a277a2d43574222aa1f6780e1722938b9af9c81e47a689e9c08ac4b",
+    "seconds": 141.53,
+    "native_linux": true
+  },
+  {
+    "platform": "github",
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-build2-system.sparse.img",
+    "bytes": 911716668,
+    "sha256": "86be94b146a26eb578e02e2d24710c43bc135bb1d5e5bbe1425df3f77b7468c5",
+    "seconds": 166.78,
+    "native_linux": true
+  }
+]

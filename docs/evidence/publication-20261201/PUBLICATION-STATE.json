@@ -1,0 +1,34 @@
+{
+  "github": [
+    {
+      "tag": "host-builds-2026.12.01",
+      "draft": false,
+      "missing": [],
+      "mismatch": [],
+      "count": 7,
+      "expected": 7
+    },
+    {
+      "tag": "handoff-2026.12.01",
+      "draft": false,
+      "missing": [],
+      "mismatch": [],
+      "count": 18,
+      "expected": 18
+    }
+  ],
+  "gitlab": [
+    {
+      "tag": "handoff-2026.12.01",
+      "missing_links": [],
+      "count": 18,
+      "expected": 18
+    },
+    {
+      "tag": "host-builds-2026.12.01",
+      "missing_links": [],
+      "count": 7,
+      "expected": 7
+    }
+  ]
+}

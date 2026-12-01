@@ -15,3 +15,5 @@ build5 后的实际安装树仍为 1079 ELF / 33 缺失符号事件 / 13 失败�
 本次发布未重启、擦除或写入手机，未公开个人分区备份。不同机型不能仅凭 MT6752 相同直接使用这些材料。
 
 GitHub 是大附件主存储；GitLab 本地已上传的文件保留，其余 Release 链接指向 GitHub 同名资产。它不是完整二进制独立镜像。
+
+本Release的7项GitHub资产均实际下载SHA通过；两边全部Release的逐文件记录见 [GitHub验收记录](https://github.com/xusu616/OPPO-R7t-mt6752-android6/blob/main/docs/VALIDATION.md) / [GitLab验收记录](https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/blob/main/docs/VALIDATION.md)。

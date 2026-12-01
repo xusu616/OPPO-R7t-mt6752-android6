@@ -1,0 +1,227 @@
+[
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tar.gz.part002",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-artifacts-v2.tar.gz.part002",
+    "http_status": 200,
+    "bytes": 805306368,
+    "canonical_digest": "sha256:3fd0d3f297f6c7f83af571af4b8c2410c97c7c8e1dfac3a165ba405f2ba9122f",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tar.gz.part001",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-artifacts-v2.tar.gz.part001",
+    "http_status": 200,
+    "bytes": 805306368,
+    "canonical_digest": "sha256:02a5f96e083b76a8f275ad31243ba1998fb75a7f70b4da60cdaded6bb91ae487",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tar.gz.part004",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-artifacts-v2.tar.gz.part004",
+    "http_status": 200,
+    "bytes": 544807244,
+    "canonical_digest": "sha256:f8f6493b66010bca6e662a2f68431a9f1fab3270b38768fe3a913e998a723224",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tar.gz.part003",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-artifacts-v2.tar.gz.part003",
+    "http_status": 200,
+    "bytes": 805306368,
+    "canonical_digest": "sha256:22ea920be9ae80c6b6661cbb4ef47be6ceb0c181c97fdebdac56d3ee9c12ee75",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tar.gz.part000",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-artifacts-v2.tar.gz.part000",
+    "http_status": 200,
+    "bytes": 805306368,
+    "canonical_digest": "sha256:41f9f0f79a277a2d43574222aa1f6780e1722938b9af9c81e47a689e9c08ac4b",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part001",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-platform.tar.gz.part001",
+    "http_status": 200,
+    "bytes": 805306368,
+    "canonical_digest": "sha256:3490cc18f8b5f14da6ff52a845e05d2ef84dd5110f90cdb4bbf6e0b0d86d6b3f",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part003",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-platform.tar.gz.part003",
+    "http_status": 200,
+    "bytes": 805306368,
+    "canonical_digest": "sha256:b43b1d4085fbf40d568db2934c3a42d323fd5076ec49d783f627fabfd3e0afe3",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part002",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-platform.tar.gz.part002",
+    "http_status": 200,
+    "bytes": 805306368,
+    "canonical_digest": "sha256:123b68e908b8b396e2e4def38605724e94ef81dd9923b776e040c130fbcc0515",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part000",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/handoff-2026.12.01/r7t-build5-platform.tar.gz.part000",
+    "http_status": 200,
+    "bytes": 805306368,
+    "canonical_digest": "sha256:0a5c49534d53d1a4643dd682dea3ab275b3a0ed6018785a1a2e501fff7dd3a0f",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tree.json",
+    "url": "https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/releases/handoff-2026.12.01/downloads/r7t-build5-platform.tree.json",
+    "http_status": 200,
+    "bytes": 61622913,
+    "canonical_digest": "sha256:eda8e4b52ee1c236b01eff10e8e966f3e0e2dd143aa7db7b2d72b22b38f09c34",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "R7t-Handoff-Validation-20261201-v2.zip",
+    "url": "https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/releases/handoff-2026.12.01/downloads/R7t-Handoff-Validation-20261201-v2.zip",
+    "http_status": 200,
+    "bytes": 1317566,
+    "canonical_digest": "sha256:a3bf4719e4097a251dc946c709c05c0f2bbbebf502f2f9b7c7fd3c8d2325baa8",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "R7t-Handoff-Validation-20261201.zip",
+    "url": "https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/releases/handoff-2026.12.01/downloads/R7t-Handoff-Validation-20261201.zip",
+    "http_status": 200,
+    "bytes": 373855,
+    "canonical_digest": "sha256:84fddce98f2915aad316b7188fe9852f28c1932933eebdd634d2860ba2438edc",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-environment.tar.gz.part000",
+    "url": "https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/releases/handoff-2026.12.01/downloads/r7t-build5-environment.tar.gz.part000",
+    "http_status": 200,
+    "bytes": 309291606,
+    "canonical_digest": "sha256:5b082d8b1814b4b192babeba98365708af08c1706e36d965b36651883baf6b72",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "SHA256SUMS",
+    "url": "https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/releases/handoff-2026.12.01/downloads/SHA256SUMS",
+    "http_status": 200,
+    "bytes": 1443,
+    "canonical_digest": "sha256:62e74084296663f8812a3f55ca5f54b2bb36d39a07b63b838694aa8abc3fff43",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-environment.tree.json",
+    "url": "https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/releases/handoff-2026.12.01/downloads/r7t-build5-environment.tree.json",
+    "http_status": 200,
+    "bytes": 8531190,
+    "canonical_digest": "sha256:9cc1b15b70bd83871bcfd7d9fa24c3e8196dbf7095cb9d97df9cdcbab62ccba9",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-platform.tar.gz.part004",
+    "url": "https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/releases/handoff-2026.12.01/downloads/r7t-build5-platform.tar.gz.part004",
+    "http_status": 200,
+    "bytes": 60187382,
+    "canonical_digest": "sha256:59994e9f079f947b0cae3fd6f76fe53ddd8a6c823868a32fbd6671eb176040c7",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-CM13-Phase8-HostWork-20261130-build2-final.zip",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/host-builds-2026.12.01/R7t-CM13-Phase8-HostWork-20261130-build2-final.zip",
+    "http_status": 200,
+    "bytes": 699045042,
+    "canonical_digest": "sha256:bfe5d49fe0409a9d25136e6d4897dee0a764bcb05acd567210270f5a8fda816a",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "r7t-build5-artifacts-v2.tree.json",
+    "url": "https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/releases/handoff-2026.12.01/downloads/r7t-build5-artifacts-v2.tree.json",
+    "http_status": 200,
+    "bytes": 5273300,
+    "canonical_digest": "sha256:2e1ae59366d63ded763f26fe7f06ea42caba8e2f308687d8d9e4c26faf0bcc4e",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "handoff-2026.12.01",
+    "name": "BUNDLES.json",
+    "url": "https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/releases/handoff-2026.12.01/downloads/BUNDLES.json",
+    "http_status": 200,
+    "bytes": 3440,
+    "canonical_digest": "sha256:30b5e201b8adffd7f94203b57378a54107aade2befb83a4fac9539ab866755f5",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-build2-system.sparse.img",
+    "url": "https://github.com/xusu616/OPPO-R7t-mt6752-android6/releases/download/host-builds-2026.12.01/R7t-build2-system.sparse.img",
+    "http_status": 200,
+    "bytes": 911716668,
+    "canonical_digest": "sha256:86be94b146a26eb578e02e2d24710c43bc135bb1d5e5bbe1425df3f77b7468c5",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "host-builds-2026.12.01",
+    "name": "IMAGE-IDENTITIES.json",
+    "url": "https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/releases/host-builds-2026.12.01/downloads/IMAGE-IDENTITIES.json",
+    "http_status": 200,
+    "bytes": 308,
+    "canonical_digest": "sha256:d8c46302412d4512d946a0d43de5ef204bfc508d3514ba1df9b6e42db99fdadb",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-CM13-Build3-HostSupplement.zip",
+    "url": "https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/releases/host-builds-2026.12.01/downloads/R7t-CM13-Build3-HostSupplement.zip",
+    "http_status": 200,
+    "bytes": 18919277,
+    "canonical_digest": "sha256:600985ebc0fec6536c3e3fbeb9415c99e531fc63435c1d42d696ac24556bb08d",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-build2-boot.img",
+    "url": "https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/releases/host-builds-2026.12.01/downloads/R7t-build2-boot.img",
+    "http_status": 200,
+    "bytes": 8034304,
+    "canonical_digest": "sha256:c2eb13ec6b81bb157de70ca4b291617eb16081dea5cca432618dbe923eb0d385",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-CM13-Build5-Xlog-HostSupplement.zip",
+    "url": "https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/releases/host-builds-2026.12.01/downloads/R7t-CM13-Build5-Xlog-HostSupplement.zip",
+    "http_status": 200,
+    "bytes": 340183,
+    "canonical_digest": "sha256:40da2cd90d0d1276a7345054efe48fc0d09244e2ca3eb0de4b672ed6c9ca3ea6",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  },
+  {
+    "tag": "host-builds-2026.12.01",
+    "name": "R7t-CM13-Build4-Display-HostSupplement.zip",
+    "url": "https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/releases/host-builds-2026.12.01/downloads/R7t-CM13-Build4-Display-HostSupplement.zip",
+    "http_status": 200,
+    "bytes": 484206,
+    "canonical_digest": "sha256:6174c78488b28362109af370cfa80d23ae14695e77eed75bff853331c51af59a",
+    "full_hash_scope": "Canonical GitHub file separately downloaded and hashed; HEAD checks this link only"
+  }
+]
