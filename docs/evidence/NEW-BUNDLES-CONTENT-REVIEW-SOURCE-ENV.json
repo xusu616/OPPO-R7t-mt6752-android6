@@ -1,0 +1,123 @@
+{
+  "reports": [
+    {
+      "bundle": "r7t-build5-platform.tar.gz",
+      "verified_members": 309857
+    },
+    {
+      "bundle": "r7t-build5-environment.tar.gz",
+      "verified_members": 49600
+    }
+  ],
+  "findings": [
+    {
+      "path": "platform/external/boringssl/src/ssl/test/runner/channel_id_key.pem",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/external/boringssl/src/ssl/test/runner/ecdsa_key.pem",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/external/boringssl/src/ssl/test/runner/key.pem",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/external/curl/docs/examples/usercertinmem.c",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/external/curl/tests/stunnel.pem",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/external/curl/tests/certs/EdelCurlRoot-ca.key",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/external/curl/tests/certs/Server-localhost-sv.key",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/external/curl/tests/certs/Server-localhost-sv.pem",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/external/curl/tests/certs/Server-localhost.nn-sv.key",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/external/curl/tests/certs/Server-localhost.nn-sv.pem",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/external/curl/tests/certs/Server-localhost0h-sv.key",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/external/curl/tests/certs/Server-localhost0h-sv.pem",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/external/ipsec-tools/src/racoon/eaytest.c",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/external/openssh/sshkey.c",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/external/v8/tools/luci-go/linux64/isolate",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/external/wpa_supplicant_8/src/tls/tlsv1_cred.c",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/libcore/harmony-tests/src/test/java/org/apache/harmony/tests/javax/net/ssl/X509KeyManagerTest.java",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/libcore/luni/src/test/java/libcore/java/security/SignatureTest.java",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/libcore/luni/src/test/java/libcore/javax/crypto/CipherTest.java",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/libcore/support/src/test/java/org/apache/harmony/security/tests/support/cert/TestUtils.java",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/libcore/support/src/test/java/tests/resources/x509/dsapriv.pem",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/libcore/support/src/test/java/tests/resources/x509/ecpriv.pem",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/libcore/support/src/test/java/tests/resources/x509/privkey.pem",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/prebuilts/python/linux-x86/2.7.5/lib/python2.7/test/badcert.pem",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/prebuilts/python/linux-x86/2.7.5/lib/python2.7/test/badkey.pem",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/prebuilts/python/linux-x86/2.7.5/lib/python2.7/test/wrongcert.pem",
+      "kind": "private_key"
+    },
+    {
+      "path": "platform/system/core/libmincrypt/test/ecdsa_test.c",
+      "kind": "private_key"
+    }
+  ],
+  "scope": "Actual tar bytes and path/mode/link identity; finite credential pattern scan"
+}

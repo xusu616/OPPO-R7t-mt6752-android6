@@ -1,0 +1,136 @@
+OPPO R7t 回溯性 C++ ABI 审计报告
+日期：2026-12-01
+
+结论：当前产品不能判为 C++ ABI 兼容。局部已验证合同可以保留；libmedia 的原厂构造/MTK音频扩展合同存在确定缺项，Parcel Blob 和旧图形传输类型不可直接互换。IDumpTunnel 原厂隐藏槽、整个相机 HAL、STL 跨库生命周期和全产品覆盖仍为证据不足。本报告没有授权或执行源码修复、产品构建、刷写及设备操作。
+
+一、审计对象和版本边界
+
+用户所指本机项目实际为 D:/ROM-work/OPPO-R7t。早期 D 盘 README 不代表最新构建；本次同时核对交接目录 R7t-HostWork 和 /home/xvsu/oppo-r7t-cm13-probe/out-full/target/product/R7t/system。
+
+当前清点 693 个实际 .so ELF：ARM32 340、ARM64 353；另有17个 Android .so 路径别名，未误算为独立二进制。原厂计划中225个 .so仍是原字节，11个安装路径被源码或局部修订替代，其余457个是源码库或新增库。这个安装分类不等于ABI状态。
+
+164个消费者中ARM32 81、ARM64 83，共7698项C++导入。起始复算164项均与交接索引一致。最终版本检查发现并行工作改变lib64/libcutils.so：起始SHA为4ed32860e72503eb43f8426d5e9455fca3ca42233f72228c0e9517e964257e87，后续SHA为6e3c870930afff1b39585fa6f4a59e062b9f4ed32f7c6592f66f0957a49f833f。其新版本不继承起始快照的任何通过结论，状态为证据不足；全部最终漂移以input-stability.json为准，不能称当前system是冻结的单阶段验收对象。7698是导入记录数，不是7698个独立接口或通过项；一个导入可有多个候选提供库，不能用候选提供者计数作成功率。
+
+范围包括当前全部共享库清点、全部164项索引分组、现存窄签名/Parcel/相机/IDumpTunnel兼容层及历史报告回溯。本轮没有完成所有7698条调用点、所有虚表语义和每一份历史变体的人工验证；已覆盖/删除而未留二进制的历史产物无法据当前库反推通过。未逐项建立证明的对象明确保留“证据不足”，不声称完成了全量兼容认证。
+
+本轮实际运行的是独立目录中的Clang布局探针、ELF/普通与APS2重定位解析、原厂和当前库的反汇编，以及IDA原厂ARM32调用点分析。没有运行make/systemimage，没有修改源树。Clang沿用实际MediaRecorder双ABI编译命令，只将探针输入和-o/-MF改至审计目录。原厂ARM64 libmedia及双ABI libutils由debugfs只读提取原system.raw.img；没有挂载写入或修复镜像。
+
+二、四种状态的使用
+
+“已验证兼容”：仅对列出的签名、布局、槽或既有夹具合同成立；不扩展为整库、整HAL或硬件通过。
+“已发现不兼容”：有确定签名缺项、类型布局差异或proxy/server合同差异；另列真实进程可达性。
+“不适用”：该项具体边界没有C++类/vtable合同，例如明确的C函数。不能仅因没有_Z导入就将整个库归此类。
+“证据不足”：缺失一端基准、未解析槽语义、消费者/端点未分类、所有权或实际构建传播未证明。
+
+完整逐ABI矩阵在 ABI-STATUS-MATRIX.tsv / abi-status-matrix.json。整库清点在 assessed-current-inventory.json；其中已发现libmedia合同不兼容的两库标为不兼容，其余库均未授予整库通过。164个整消费者中audiocmdservice_atci为已发现不兼容，其余163个为证据不足。整库已验证数量为0，与存在已验证局部接口并不矛盾。
+
+三、本轮新增的 libmedia 结论
+
+1. MediaRecorder
+
+旧签名为 _ZN7android13MediaRecorderC1Ev；当前实际构造需要 const android::String16&。原厂 audiocmdservice_atci 的IDA调用链为0x9b82设置分配大小、0x9b84调用operator new、0x9b8a调用旧构造；分配大小为60字节。
+
+本轮实际Clang与已构建库DWARF交叉验证：当前ARM32 MediaRecorder大小60、对齐4；ARM64大小176、对齐8。ARM32 BBinder/RefBase/IMediaDeathNotifier子对象偏移为4/48/56；ARM64为8/152/168。原厂ARM32在0x9b92读取vptr[-12]作RefBase调整，当前布局仍将相同位置用于该虚基偏移。由此不能把这个调用点报告为“旧60字节、新对象更大”的越界。
+
+原厂/当前MediaRecorder完整vtable分别53/57项，即ARM32 212/228字节、ARM64 424/456字节。当前主表追加setParameters/start/stop/pause，后续子表位置变化；D1/D0、非虚调整-4/-8和虚基调整已保留在新dump中。追加槽和子表整体位置变化本身，不足以证明旧既有虚调用全部错位，因为构造器会设置各子对象自己的vptr。也不足以证明旧派生类、VTT和析构安全。
+
+状态：旧构造接口“已发现不兼容”；完整MediaRecorder替换“证据不足”。ARM64原厂库也有旧无参构造，但164消费者清单没有该旧构造的ARM64直接导入。未实施空包名别名；opPackageName、createMediaRecorder远端合同、权限归属以及全部原厂派生类仍需验证。
+
+2. AudioSystem 与 IAudioFlinger
+
+原厂ARM32真实导入：
+_ZN7android11AudioSystem12SetAudioDataEijPv
+_ZN7android11AudioSystem15GetAudioCommandEiPi
+_ZN7android11AudioSystem15SetAudioCommandEii
+
+SetAudioData的长度参数ARM32为size_t/unsigned int，mangling使用j；原厂ARM64为size_t/unsigned long，使用m：_ZN7android11AudioSystem12SetAudioDataEimPv。不能混用ABI符号或将所有函数误认为带this指针的实例方法。IDA最初推断的this类型不作为签名证据，采用ELF名称和寄存器实参交叉判定。
+
+通过AudioSystem真实虚调用和BpAudioFlinger重定位表定位：
+方法              ARM32 vptr偏移  ARM64 vptr偏移  Binder code
+SetAudioCommand   228             456             0x7fff0002
+GetAudioCommand   232             464             0x7fff0003
+SetAudioData      236             472             0x7fff0004
+
+对应原厂ARM32 proxy地址0x5ba34/0x5baa0/0x5cb38；ARM64为0x7997c/0x798d8/0x7bb6c。语义由调用链确定，不能把反汇编器显示的邻近onAsBinder标签当作真实函数名或边界。六份512字节窗口已单独保存。
+
+SetAudioCommand在interface token后写两个int32，读取一个int32结果；GetAudioCommand写命令int32，读取值，外层AudioSystem再写入int*并返回自己的状态。SetAudioData长度的本机宽度与wire宽度不同：原厂ARM64仍writeInt32(length)，再写原始长度的数据；其reply还涉及读回数据和int32结果，不能简单视为只返回status的单向setter。原厂proxy具有非空buffer和长度上限检查。
+
+当前BpAudioFlinger表ARM32由420缩到320字节，ARM64由840缩到640字节。原来的两个扩展槽在当前表的相同偏移会落到secondary vtable的offset-to-top/RTTI区域；第三个落到子表方法，语义已不相同。照搬原厂AudioSystem函数并保留旧槽偏移不会得到现代等价操作。这是对候选转接的明确否定，不是声称当前缺符号进程已经执行过该错误跳转。
+
+当前实际IAudioFlinger.cpp没有这三个MTK交易的case和实现，default交给BBinder::onTransact。因此缺项跨越同名导出、C++虚槽、Parcel协议和服务端执行四层。状态为“已发现不兼容”。本轮没有向设备发送交易，也未验证原厂HAL的MTK命令语义。不能用任意setParameters映射或返回成功绕过。
+
+四、libgui 与 libui 的回溯结论
+
+已审相机桥的实际安装SHA与已审严格链接桥一致：ARM32 e6c8b46e0e0fd7efbc44c47a2f3659ca7d4a22e3860e14cb2e3073769190fd0b；ARM64 c6bccf8584f65b9554beb08bf5b0da8d385394e3434023749fc8429c57934bbd。保持SensorManager token、BufferItem逐字段转换、typed listener局部合同的已验证状态，不扩展至camera.mt6752或完整MMSDK。
+
+既有原厂/现代对象差异继续有效，不能以同名符号消除：
+Surface：旧分配ARM32 1768、ARM64 3472；现代1776/3480。
+GraphicBuffer：旧分配128/224；现代136/232。
+现代字段generation的构造/后续访问须分开判断。旧Surface构造存在确定越界写，已由限定分配补丁处理；GraphicBuffer不能仅凭大小差异宣称原构造已越界，后续attachBuffer/flatten字段访问仍需考虑。
+
+GuiExt已定位dump槽从ARM32 76移至80、ARM64 152移至160。未修订旧槽语义为getSidebandStream，AArch64返回sp还涉及隐藏x8返回地址。当前选定libgui_ext只修订已定位四个加载点，未全局替换consumer接口。原始错误和当前局部修订分开记录，不能把原始越界/错槽直接描述为仍存在于全部当前路径。
+
+本轮从实际原厂/当前库独立提取40张完整图形虚表，并用实际产品Clang命令重放5类、两ABI共10个编译单元，保存完整record/vtable布局。当前大小/对齐如下，不能用ARM64推算ARM32：
+类                   ARM32大小/对齐    ARM64大小/对齐
+GraphicBuffer        136/8             232/8
+BufferItemConsumer   1064/8            1640/8
+BufferQueueConsumer  36/4              72/8
+BufferQueueProducer  64/4              192/8
+Surface              1776/8            3480/8
+
+既有原厂feature调用点分配BufferItemConsumer也是1064/1640，不能将消费者本体大小误报为阻塞。新提取再次确认IGraphicBufferConsumer 37到38、IGraphicBufferProducer 33到36、具体BufferQueue consumer 62到63和producer 62到65；另有Surface 29到34、GraphicBuffer 8到8。完整表已保存，但未按所有原厂接收对象逐槽确认语义，整类状态仍为“证据不足”。相同条目数同样不是通过证明。
+
+QueueBufferInput旧scalar前缀44字节，无FD总48字节；新scalar前缀48字节，另有dataSpace与surfaceDamage Region。已有双ABI真实reader对旧48字节流返回NO_MEMORY的夹具。Consumer旧交易14=usage、15=transform、17=dump；新14=dataSpace、15=usage、16=transform、17=sideband、18=dump。这里旧交易编号的直接解码证据来自ARM64原厂Bn跳表，ARM32旧交易分支本轮没有独立还原，不能混作双ABI证明。直接互换“已发现不兼容”；实际旧端点是否进入新接收方仍“证据不足”。不能据格式差异宣布当前相机必定失败，dump内存槽修订也不修复旧transaction17。
+
+五、libutils 与 STL
+
+新增原厂与当前RefBase重定位表比较：两ABI都是D1、D0、onFirstRef、onLastStrongRef、onIncStrongAttempted、onLastWeakRef六个可调用槽；外层对象8/16字节、mRefs偏移4/8，与原厂构造写入一致。默认回调反汇编中onIncStrongAttempted返回flags的最低位，其余三个默认回调为空；函数合并别名需按地址核对，不能只按反汇编标签名称搜索。该外层布局及这组基类槽可列“已验证兼容”。weakref_impl的私有存储、所有派生类this调整、跨线程promote/销毁与分配释放全过程不在这个通过项内。
+
+String8的mString在0，外层大小4/8。VectorImpl的vptr/storage/count/flags/itemSize在ARM32为0/4/8/12/16，ARM64为0/8/16/24/32，大小20/40，对齐4/8，与原厂构造和拷贝构造的实际读写吻合。SharedBuffer头部大小16/24也与原厂Vector拷贝时的回退地址一致。这些字段合同可列局部已验证。
+
+VectorImpl/SortedVectorImpl表共10/11项，其中元素操作是多个__cxa_pure_virtual。不能因为纯虚地址相等，就推定每个槽对应do_construct/do_destroy/do_copy等语义相等；具体Vector<T>的元素宽度、类型traits、析构和移动仍需对应原厂实例调用点。
+
+STLport双ABI仍是原厂字节。17+17个消费者有该候选提供者，实际导入含__node_alloc分配/释放、locale、filebuf和涉及std::string的内部接口。保留这份库不会自动证明进程中operator new/delete、__cxa_*、libstdc++及libc++的符号绑定和对象释放归属。当前libmedia实际编译为-fno-rtti/-fno-exceptions，libc++的构建配置启用RTTI和exceptions；配置不同不是自动不兼容，但异常穿越、dynamic_cast和type_info identity必须另有实际边界证据。
+
+状态：String16原窄接口通过范围保持；上述新增字段/基类槽局部通过；完整String8/Vector/KeyedVector/STL allocator、RTTI及异常合同“证据不足”。没有凭标准库名称不同就报告已发生容器混用。
+
+六、Parcel、Blob、Wilhelm 与 IDumpTunnel
+
+Parcel主对象的旧48/96大小、旧成员偏移、旧存储哨兵及真实本地Binder/FD生命周期结果保持。新Clang重放再次看到旧flags偏移36/37/38和72/73/74，mObjectsSorted在旧padding的39/75。仅DISABLE_ASHMEM_TRACKING而没有完整布局宏的旧方案仍不合格。关闭Ashmem原生内存记账的配置副作用继续明示。
+
+Blob未随主Parcel修复：旧12/24、新16/32，新增bool mMutable偏移12/24。本轮Clang再次确认新布局。这个类型直接替换“已发现不兼容”；164消费者里没有Blob直接导入，不证明不存在内联、dlsym或未收录消费者。主Parcel通过不能覆盖Blob。
+
+Wilhelm/OpenSLES/OpenMAXAL的.c -x c++遗漏CPPFLAGS是历史根因；最终96个实际对象已全部重编，macro_or_object_failures和duplicate_command_failures为空。只对这96个受影响对象的宏传播记通过；没有把它转成AudioFlinger或整体音频通过。
+
+IDumpTunnel现有双ABI记录/编译器虚表布局、真实Bp/Bn方法及安装身份结果保持。本轮对原厂与当前实际安装libui再次解析普通及APS2重定位：IDumpTunnel/Bp/Bn表大小分别ARM32 84/116/172，ARM64 168/232/344。表长度一致仍不等于隐藏槽语义已证明。
+
+原严格比较all_virtual_slots_match=false包含原厂隐藏数字地址与新符号名、抽象析构空槽等差异。不能将这些原始数组差异直接定性为真实错槽；也不能丢掉不匹配而报通过。需要逐个解析隐藏析构及thunk、确认address point、this调整、base VTT与函数语义后才能改变结论。当前状态“证据不足”。DumpTunnel的交易1、token、String8 result、CString prefix、reply字符串和status顺序有源码证据，远程Binder及动态regDump/unregDump尚无完整执行证明。
+
+全产品Parcel覆盖仍为证据不足：历史图六个证明阶段均false，3899条未证明条件。parcel_consumers=0来自临时.d被转换为.P后的分类限制，不是没有消费者。835个保留.P对象观察和96个修复对象不补足archive/link/copy逐次身份、JNI、路径别名和动态装载范围。新的已验证观察未覆盖旧报告的不确定项。
+
+七、C接口与其它库
+
+libcurl五项GPS opaque-handle接口、libnl的36项wifi2agps导入和6字节nla_policy已有C ABI边界审阅。R7tLegacyTxq也是C函数/内核合同。对这些具体边界的C++虚表/RTTI问题标“不适用”，不是把整个库及其transitive对象接口豁免。
+
+其余当前共享库、保留原厂C++链及未分类的源码模块在清点/候选提供者索引中保留“证据不足”。254个库没有本次扫描可见的mangled导入和公开类型表，该事实没有被用来宣布无hidden virtual、函数指针、C结构体或dlsym风险。
+
+八、证据与下一步门槛
+
+本地新证据：
+current-inventory.json：机械清点；assessed-current-inventory.json：带审计结论。
+provider-review-index.tsv/json：按候选提供库分组，不能当作loader绑定证明。
+ABI-STATUS-MATRIX.tsv/json：按接口和ABI的四状态及缺口。
+media-layouts/、media-layout-commands.json：真实双ABIClang记录/虚表dump及命令。
+relocated-vtables.json、utils-vtables.json：原厂/当前普通与APS2重定位后的表。
+graphics-vtables.json、graphics-layouts/、graphics-layout-replay.json：40张实际图形表、10份双ABI编译器完整布局与原编译参数。
+media-disassembly/、audio-proxy-callpoints.json：音频扩展交易和调用窗口。
+utils-disassembly/：原厂/当前字段写入和生命周期相关方法。
+ida-audiocmdservice.json：IDA原厂实际消费者、60字节分配和四缺项调用点。
+source-evidence/、source-identities.json：读取的实际源码、DWARF和SHA。
+evidence-index.json、prior-reports/：E01至E20原始交接和既有报告副本及原路径/SHA。
+input-stability.json：693个库的最终版本比较及164消费者索引复核；明确保留并行工作导致的libcutils版本漂移。
+probe-dependency-identities.json：12份实际Clang探针共261项真实依赖身份；不是全产品依赖覆盖证明。
+
+后续应先围绕具体端点完成libmedia的真实MTK交易/执行方和MediaRecorder构造合同，再补IDumpTunnel隐藏析构/thunk；图形按原厂接收对象分组补齐每槽语义与wire可达性；STL按实际跨库对象T和分配/释放双方核对；全产品覆盖补足逐次构建/安装身份。均需分别提供ARM32和ARM64基准、调用点、布局与结果，才可缩小“证据不足”的范围。
+
+本报告是审计结果和阻塞清单，不是ROM验收或刷写建议。构建成功、同名导出和DT_NEEDED闭合均未被当作C++ ABI验证通过。

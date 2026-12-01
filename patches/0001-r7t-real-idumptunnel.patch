@@ -1,0 +1,194 @@
+--- a/frameworks/native/libs/ui/Android.mk
++++ b/frameworks/native/libs/ui/Android.mk
+@@ -46,7 +46,7 @@
+ 	UiConfig.cpp
+ 
+ ifeq ($(TARGET_DEVICE),R7t)
+-LOCAL_SRC_FILES += R7tLegacyUi.cpp
++LOCAL_SRC_FILES += R7tLegacyUi.cpp mediatek/IDumpTunnel.cpp
+ endif
+ 
+ LOCAL_SHARED_LIBRARIES := \
+@@ -55,6 +55,10 @@
+ 	libsync \
+ 	libutils \
+ 	liblog
++
++ifeq ($(TARGET_DEVICE),R7t)
++LOCAL_SHARED_LIBRARIES += libbinder
++endif
+ 
+ ifneq ($(BOARD_FRAMEBUFFER_FORCE_FORMAT),)
+ LOCAL_CFLAGS += -DFRAMEBUFFER_FORCE_FORMAT=$(BOARD_FRAMEBUFFER_FORCE_FORMAT)
+--- /dev/null
++++ b/frameworks/native/libs/ui/mediatek/IDumpTunnel.cpp
+@@ -0,0 +1,117 @@
++#define LOG_TAG "DumpTunnel"
++
++#include <dlfcn.h>
++#include <utils/String8.h>
++#include <cutils/log.h>
++#include <ui/mediatek/IDumpTunnel.h>
++#include <binder/Parcel.h>
++
++namespace android {
++
++// client : proxy GuiEx class
++class BpDumpTunnel : public BpInterface<IDumpTunnel> {
++public:
++    BpDumpTunnel(const sp<IBinder>& impl)
++        :   BpInterface<IDumpTunnel>(impl) {
++    }
++
++    status_t kickDump(String8& result, const char* prefix) override;
++
++};
++
++status_t BpDumpTunnel::kickDump(String8& result, const char* prefix) {
++        Parcel data, reply;
++        data.writeInterfaceToken(IDumpTunnel::getInterfaceDescriptor());
++        data.writeString8(result);
++        data.writeCString(prefix);
++        status_t err = remote()->transact(DUMPTUNNEL_DUMP, data, &reply);
++        if (err != NO_ERROR) {
++            ALOGE("kickDump could not contact remote\n");
++            return err;
++        }
++        result = reply.readString8();
++        err = reply.readInt32();
++        return err;
++    }
++
++IMPLEMENT_META_INTERFACE(DumpTunnel, "DumpTunnel");
++
++status_t BnDumpTunnel::onTransact(uint32_t code, const Parcel& data, Parcel* reply, uint32_t flags) {
++    switch (code) {
++        case DUMPTUNNEL_DUMP: {
++            CHECK_INTERFACE(IDumpTunnel, data, reply);
++            String8 result;
++            const char* prefix = NULL;
++            result = data.readString8();
++            prefix = data.readCString();
++
++            status_t ret = kickDump(result, prefix);
++            reply->writeString8(result);
++            reply->writeInt32(ret);
++            return NO_ERROR;
++        }
++    }
++    return BBinder::onTransact(code, data, reply, flags);
++}
++
++// ----------------------------------------------------------------------------
++
++ANDROID_SINGLETON_STATIC_INSTANCE(DumpTunnelHelper);
++
++DumpTunnelHelper::DumpTunnelHelper() :
++    mSoHandle(NULL),
++    mRegDumpPtr(NULL),
++    mUnregDumpPtr(NULL)
++{
++    typedef bool (*RegDumpPrototype)(const sp<IDumpTunnel>&, const String8&);
++    typedef bool (*UnregDumpPrototype)(const String8&);
++
++    // dlopen must set RTLD_LAZY flag because of performance issue
++    // need to use different path for 32/64 env
++#ifdef __LP64__
++    mSoHandle = dlopen("/system/lib64/libgui_ext.so", RTLD_LAZY);
++#else
++    mSoHandle = dlopen("/system/lib/libgui_ext.so", RTLD_LAZY);
++#endif
++    if (mSoHandle) {
++        mRegDumpPtr = reinterpret_cast<RegDumpPrototype>(dlsym(mSoHandle, "regDump"));
++        mUnregDumpPtr = reinterpret_cast<UnregDumpPrototype>(dlsym(mSoHandle, "unregDump"));
++        if (NULL == mRegDumpPtr) {
++            ALOGE("finding regDump() failed");
++        }
++        if (NULL == mUnregDumpPtr) {
++            ALOGE("finding unregDump() failed");
++        }
++    } else {
++        ALOGE("open libgui_ext failed");
++    }
++}
++
++DumpTunnelHelper::~DumpTunnelHelper() {
++    if(mSoHandle != NULL)
++        dlclose(mSoHandle);
++}
++
++bool DumpTunnelHelper::regDump(const sp<IDumpTunnel>& tunnel, const String8& key) {
++    bool result = false;
++    if (NULL == mRegDumpPtr) {
++        ALOGE("finding regDump() failed");
++        return result;
++    }
++    result = mRegDumpPtr(tunnel, key);
++
++    return result;
++}
++
++bool DumpTunnelHelper::unregDump(const String8& key) {
++    bool result = false;
++    if (NULL == mUnregDumpPtr) {
++        ALOGE("finding unregDump() failed");
++        return result;
++    }
++    result = mUnregDumpPtr(key);
++
++    return result;
++}
++
++};
+--- /dev/null
++++ b/frameworks/native/include/ui/mediatek/IDumpTunnel.h
+@@ -0,0 +1,49 @@
++#ifndef ANDROID_GUI_IDUMPTUNNEL_H
++#define ANDROID_GUI_IDUMPTUNNEL_H
++
++#include <binder/IInterface.h>
++#include <utils/Singleton.h>
++
++namespace android
++{
++
++class IDumpTunnel : public IInterface {
++protected:
++    enum {
++        DUMPTUNNEL_DUMP = IBinder::FIRST_CALL_TRANSACTION
++    };
++
++public:
++    DECLARE_META_INTERFACE(DumpTunnel)
++
++    virtual status_t kickDump(String8& /*result*/, const char* /*prefix*/) = 0;
++};
++
++class BnDumpTunnel : public BnInterface<IDumpTunnel>
++{
++    virtual status_t onTransact(uint32_t code,
++                                const Parcel& data,
++                                Parcel* reply,
++                                uint32_t flags = 0);
++};
++
++// helper class for libgui_ext dynamic linking
++class DumpTunnelHelper : public Singleton<DumpTunnelHelper> {
++    void* mSoHandle;
++    bool (*mRegDumpPtr)(const sp<IDumpTunnel>&, const String8&);
++    bool (*mUnregDumpPtr)(const String8&);
++
++public:
++    DumpTunnelHelper();
++    virtual ~DumpTunnelHelper();
++
++    // register tunnel into guiext-server with a given key name
++    // and need to unregister it back
++    // in general usage, need to use identical key name for reg/unreg pair
++    bool regDump(const sp<IDumpTunnel>& tunnel, const String8& key);
++    bool unregDump(const String8& key);
++};
++
++
++};
++#endif

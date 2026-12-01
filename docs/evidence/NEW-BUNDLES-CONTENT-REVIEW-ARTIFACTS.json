@@ -1,0 +1,15 @@
+{
+  "reports": [
+    {
+      "bundle": "r7t-build5-artifacts-v2.tar.gz",
+      "verified_members": 22503
+    }
+  ],
+  "findings": [
+    {
+      "path": "artifacts/remaining-source-audit/vpn-source-candidate-20261130-1/restored/external/ipsec-tools/src/racoon/eaytest.c",
+      "kind": "private_key"
+    }
+  ],
+  "scope": "Actual tar bytes and path/mode/link identity; finite credential pattern scan"
+}

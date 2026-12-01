@@ -1,0 +1,225 @@
+{
+  "reviewed_findings": 28,
+  "private_credentials_found": false,
+  "classification": "All PEM-header hits are unchanged bytes from locked public upstream inputs. No token, known private device ID, or private path hits. Finite pattern scan only.",
+  "findings": [
+    {
+      "path": "platform/prebuilts/python/linux-x86/2.7.5/lib/python2.7/test/badcert.pem",
+      "kind": "private_key",
+      "classification": "public CPython2.7.5 SSL negative test fixture",
+      "source_version": "CPython2.7.5 pinned prebuilt runtime"
+    },
+    {
+      "path": "platform/prebuilts/python/linux-x86/2.7.5/lib/python2.7/test/badkey.pem",
+      "kind": "private_key",
+      "classification": "public CPython2.7.5 SSL negative test fixture",
+      "source_version": "CPython2.7.5 pinned prebuilt runtime"
+    },
+    {
+      "path": "platform/prebuilts/python/linux-x86/2.7.5/lib/python2.7/test/wrongcert.pem",
+      "kind": "private_key",
+      "classification": "public CPython2.7.5 SSL negative test fixture",
+      "source_version": "CPython2.7.5 pinned prebuilt runtime"
+    },
+    {
+      "path": "artifacts/remaining-source-audit/vpn-source-candidate-20261130-1/restored/external/ipsec-tools/src/racoon/eaytest.c",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "be69e0250002f998173bedb124c56b68ab6292cd",
+      "source_archive": "remaining-source-audit/vpn-source-candidate-20261130-1/archives/ipsec-tools-be69e0250002f998173bedb124c56b68ab6292cd.tar.gz",
+      "file_sha256": "b1418f2a5542a658a163e9bf1171ec65bfe836c1f51591f62c3ee1b2a32c1dc6"
+    },
+    {
+      "path": "platform/external/ipsec-tools/src/racoon/eaytest.c",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "be69e0250002f998173bedb124c56b68ab6292cd",
+      "source_archive": "remaining-source-audit/vpn-source-candidate-20261130-1/archives/ipsec-tools-be69e0250002f998173bedb124c56b68ab6292cd.tar.gz",
+      "file_sha256": "b1418f2a5542a658a163e9bf1171ec65bfe836c1f51591f62c3ee1b2a32c1dc6"
+    },
+    {
+      "path": "platform/external/boringssl/src/ssl/test/runner/channel_id_key.pem",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "4588ecdba231bdf779296e3597c9180dee15a98b",
+      "source_archive": "cm13-source-inputs/boringssl-4588ecdba231bdf779296e3597c9180dee15a98b.tar.gz",
+      "file_sha256": "21a55136dfd170cc4ac9c7fe8312cec009b0de88e5e52e1c6ebfedd844a1ebb9"
+    },
+    {
+      "path": "platform/external/boringssl/src/ssl/test/runner/ecdsa_key.pem",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "4588ecdba231bdf779296e3597c9180dee15a98b",
+      "source_archive": "cm13-source-inputs/boringssl-4588ecdba231bdf779296e3597c9180dee15a98b.tar.gz",
+      "file_sha256": "80fa0d99ec85dc1ae7ed283de15d329eb5464af7fdd4f8a445e10f869ee9e663"
+    },
+    {
+      "path": "platform/external/boringssl/src/ssl/test/runner/key.pem",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "4588ecdba231bdf779296e3597c9180dee15a98b",
+      "source_archive": "cm13-source-inputs/boringssl-4588ecdba231bdf779296e3597c9180dee15a98b.tar.gz",
+      "file_sha256": "d4bb0a8ae42206de4adca04db0dc4f29696551a603216d16e358fd444aeab094"
+    },
+    {
+      "path": "platform/external/curl/docs/examples/usercertinmem.c",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a",
+      "source_archive": "cm13-source-inputs/curl-1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a.tar.gz",
+      "file_sha256": "27df0c6bed3ff224567afc0ccbec9392751c3f32370820e167c45e6a4b85e913"
+    },
+    {
+      "path": "platform/external/curl/tests/stunnel.pem",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a",
+      "source_archive": "cm13-source-inputs/curl-1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a.tar.gz",
+      "file_sha256": "39a3a930fcbcb66dbbbaae4ec973767e92a83f5b150f1f71f4e45df51b52622a"
+    },
+    {
+      "path": "platform/external/curl/tests/certs/EdelCurlRoot-ca.key",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a",
+      "source_archive": "cm13-source-inputs/curl-1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a.tar.gz",
+      "file_sha256": "ed313e11370e752b1da81e881db32843767960811b870c9cf06a239c3442a69f"
+    },
+    {
+      "path": "platform/external/curl/tests/certs/Server-localhost-sv.key",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a",
+      "source_archive": "cm13-source-inputs/curl-1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a.tar.gz",
+      "file_sha256": "9fa08e6adddcea19e631fadd465acd17ff175506d41d276b5911e4c9f56bad88"
+    },
+    {
+      "path": "platform/external/curl/tests/certs/Server-localhost-sv.pem",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a",
+      "source_archive": "cm13-source-inputs/curl-1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a.tar.gz",
+      "file_sha256": "fa7ccbed981bc8e715ab644c151daa720158a6efa0946a98683f2566319b392c"
+    },
+    {
+      "path": "platform/external/curl/tests/certs/Server-localhost.nn-sv.key",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a",
+      "source_archive": "cm13-source-inputs/curl-1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a.tar.gz",
+      "file_sha256": "bb03e27ca361ab8ff2764cc4144a8730455647d67b119ecb30e52652e0810fce"
+    },
+    {
+      "path": "platform/external/curl/tests/certs/Server-localhost.nn-sv.pem",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a",
+      "source_archive": "cm13-source-inputs/curl-1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a.tar.gz",
+      "file_sha256": "96adb6fa4a3094700f32a55419af82f4f8c5d8f0cc5dee284bf0f3e4c6ef4300"
+    },
+    {
+      "path": "platform/external/curl/tests/certs/Server-localhost0h-sv.key",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a",
+      "source_archive": "cm13-source-inputs/curl-1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a.tar.gz",
+      "file_sha256": "83779fe2afd3b332ee398080c4d3f3e5882dffdef38c04995bc8dc4b9c51d8fe"
+    },
+    {
+      "path": "platform/external/curl/tests/certs/Server-localhost0h-sv.pem",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a",
+      "source_archive": "cm13-source-inputs/curl-1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a.tar.gz",
+      "file_sha256": "c2866d92bceb9323056276b4239642f6e1676def8a2913d3e0216615743cf58a"
+    },
+    {
+      "path": "platform/external/openssh/sshkey.c",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "3c974ed90d8148b5ca8252060c2215c5fc8bf4f1",
+      "source_archive": "cm13-source-inputs/openssh-3c974ed90d8148b5ca8252060c2215c5fc8bf4f1.tar.gz",
+      "file_sha256": "711db55c013c17a096eefb122a2a020ad82668a2b5ef0aaac63b3ee43392e721"
+    },
+    {
+      "path": "platform/external/v8/tools/luci-go/linux64/isolate",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "b0893ccf915b7a97c83f002adc44b746ed1339de",
+      "source_archive": "cm13-source-inputs/v8-b0893ccf915b7a97c83f002adc44b746ed1339de.tar.gz",
+      "file_sha256": "2f42afd33bb3898b625556d1f00cdd542d5c2f363439b6c63b781f5f082a5bb7"
+    },
+    {
+      "path": "platform/external/wpa_supplicant_8/src/tls/tlsv1_cred.c",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "c5b69375ea662f78f53db751c90657370f55b3cf",
+      "source_archive": "cm13-source-inputs/wpa-supplicant-8-c5b69375ea662f78f53db751c90657370f55b3cf.tar.gz",
+      "file_sha256": "383efbe520ba4f93a625c222d5a665856a277da60689c4fee16eeae899080311"
+    },
+    {
+      "path": "platform/libcore/harmony-tests/src/test/java/org/apache/harmony/tests/javax/net/ssl/X509KeyManagerTest.java",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f",
+      "source_archive": "cm13-source-inputs/libcore-2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f.tar.gz",
+      "file_sha256": "9a9e2c5be6aaf21a17ad0b4be6433a6275a2eb60a5ab489521991436443a7f3d"
+    },
+    {
+      "path": "platform/libcore/luni/src/test/java/libcore/java/security/SignatureTest.java",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f",
+      "source_archive": "cm13-source-inputs/libcore-2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f.tar.gz",
+      "file_sha256": "aae5eeef511dea5bc83922f03f071445700f455e2fb1ce5cdf5c936335aa1af1"
+    },
+    {
+      "path": "platform/libcore/luni/src/test/java/libcore/javax/crypto/CipherTest.java",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f",
+      "source_archive": "cm13-source-inputs/libcore-2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f.tar.gz",
+      "file_sha256": "f155d64d98f50bf8fdccb388b73654434ad1c788e789d9ecab1203a04391ed71"
+    },
+    {
+      "path": "platform/libcore/support/src/test/java/org/apache/harmony/security/tests/support/cert/TestUtils.java",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f",
+      "source_archive": "cm13-source-inputs/libcore-2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f.tar.gz",
+      "file_sha256": "8bf919f2449e2332206044de735d5152bd2a3d4fa97aff04be2c4b5c7a8f0f4d"
+    },
+    {
+      "path": "platform/libcore/support/src/test/java/tests/resources/x509/dsapriv.pem",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f",
+      "source_archive": "cm13-source-inputs/libcore-2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f.tar.gz",
+      "file_sha256": "d306ef1a166e5445384e672169e1bb06453a220e31f260bd0421f269755cb2be"
+    },
+    {
+      "path": "platform/libcore/support/src/test/java/tests/resources/x509/ecpriv.pem",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f",
+      "source_archive": "cm13-source-inputs/libcore-2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f.tar.gz",
+      "file_sha256": "cd0d4b1875bd493f5d1ab65f16e1ee43e5b9e360ae7828c77db255e1a868baa1"
+    },
+    {
+      "path": "platform/libcore/support/src/test/java/tests/resources/x509/privkey.pem",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f",
+      "source_archive": "cm13-source-inputs/libcore-2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f.tar.gz",
+      "file_sha256": "eb7daa3c57c646a4b4465aca9c6955a56bf489406f8d7e6c63f13d00f00500eb"
+    },
+    {
+      "path": "platform/system/core/libmincrypt/test/ecdsa_test.c",
+      "kind": "private_key",
+      "classification": "unchanged public test input or PEM parser literal",
+      "source_commit": "b4d2495b2bfbe47341cbbe43008ade12d61bee4a",
+      "source_archive": "android_system_core-b4d2495b2bfbe47341cbbe43008ade12d61bee4a.tar.gz",
+      "file_sha256": "7b4b380d0fd4415679c9053c9f0d965a3cfcc2fc0461919e055dd4b4f1340ea0"
+    }
+  ]
+}

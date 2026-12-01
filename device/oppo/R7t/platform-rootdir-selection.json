@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "phase": 6,
+  "base_phase": 5,
+  "base_camera_acceptance_sha256": "e20d0be4e3af9b1b6fdfbc0f0bf138c1e7f8b2f03fdb5f1ea491ba247f4538d3",
+  "selected_device_file_count": 198,
+  "removed_device_files": [
+    "rootdir/init.trace.rc"
+  ],
+  "removed_product_copy_files": [
+    "PRODUCT_COPY_FILES += $(LOCAL_PATH)/rootdir/init.trace.rc:root/init.trace.rc"
+  ],
+  "base_device_mk_sha256": "acfb917b8d1bda43ad91e1e81ed6d9bdd1862705a406b256ccd02b5f085c3e4c",
+  "selected_device_mk_sha256": "4b518c5b8f2b1a50a17de1bc1be91c3da2bff21f514e684b07f497451bff03f7",
+  "platform_rootdir_owners": [
+    {
+      "source": "system/core/rootdir/init.trace.rc",
+      "destination": "root/init.trace.rc",
+      "source_sha256": "ab704fb446421a46dba667f72738812e69b5ba946c932eb90490af03a5a7fd33",
+      "source_commit": "b4d2495b2bfbe47341cbbe43008ade12d61bee4a",
+      "installation_owner": "build/target/product/embedded.mk",
+      "owner_line": 93,
+      "owner_sha256": "430882062050066c26d4dcef584ff664edefbbef143d6b1f49790afd463f8379",
+      "owner_commit": "6790849aa542d63814e87bc2f5d64fab4c8ff94b",
+      "installation_kind": "PRODUCT_COPY_FILES",
+      "destination_resolution_rule": "build/core/Makefile:29-56 first destination wins",
+      "resolution_rule_sha256": "d930a73edffc83feb47295fec2f04373f87abd1216055ea2bca0bdfb846c8967"
+    }
+  ],
+  "preserved_device_init_sha256": "37268f0a514f9829ad61a3b9a43fd2f1ac5d3d76578941c6cf935b6ef79f2924",
+  "debugfs_mount": {
+    "source": "rootdir/init.rc",
+    "trigger": "early-init",
+    "line": 25,
+    "command": "mount debugfs /sys/kernel/debug /sys/kernel/debug mode=755"
+  },
+  "vendor_and_camera_selection_unchanged": true,
+  "runtime_tested": false,
+  "device_operations": "none"
+}

@@ -1,0 +1,2915 @@
+{
+  "scope": "Supplementary archives actually acquired for the partial CM13 build; not a full Android source lock.",
+  "sources": [
+    {
+      "target_path": "art",
+      "commit": "7592c94124e7fd7ea8bd8592c4a8e1001d6f6e4d",
+      "url": "https://codeload.github.com/LineageOS/android_art/tar.gz/7592c94124e7fd7ea8bd8592c4a8e1001d6f6e4d",
+      "filename": "art-7592c94124e7fd7ea8bd8592c4a8e1001d6f6e4d.tar.gz",
+      "bytes": 3597800,
+      "sha256": "9d9e9922509782f62be448bdc5ae7b7ca2118e8d3fe8029cd0f32832e1feeead",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "bionic",
+      "commit": "3a461fe0e6c0686a76f17ad3d37127293be543c8",
+      "url": "https://codeload.github.com/LineageOS/android_bionic/tar.gz/3a461fe0e6c0686a76f17ad3d37127293be543c8",
+      "filename": "bionic-3a461fe0e6c0686a76f17ad3d37127293be543c8.tar.gz",
+      "bytes": 3319037,
+      "sha256": "04a7d9be1a6366cff190e667ff5dae2bbaa75cabe19b4f6fd5f7eb006440a5a2",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "bootable/recovery",
+      "commit": "5feee09fa2207b330fd8d3540a8041829fe16d32",
+      "url": "https://codeload.github.com/LineageOS/android_bootable_recovery/tar.gz/5feee09fa2207b330fd8d3540a8041829fe16d32",
+      "filename": "recovery-5feee09fa2207b330fd8d3540a8041829fe16d32.tar.gz",
+      "bytes": 4072548,
+      "sha256": "6220025e56e69b2170bc4c10fa6397fca855adbf9a2ea02e6fc25bcf51846639",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "build",
+      "commit": "6790849aa542d63814e87bc2f5d64fab4c8ff94b",
+      "url": "https://codeload.github.com/LineageOS/android_build/tar.gz/6790849aa542d63814e87bc2f5d64fab4c8ff94b",
+      "filename": "build-6790849aa542d63814e87bc2f5d64fab4c8ff94b.tar.gz",
+      "bytes": 6544370,
+      "sha256": "c9f0eecd75b2d32907cf8d2a52bd5dab7cadb572b2e3f71dd3c37b605a2805f7",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "dalvik",
+      "commit": "c27cc462b6c89d1e32c5e6641f2935e2c52bf91e",
+      "url": "https://codeload.github.com/LineageOS/android_dalvik/tar.gz/c27cc462b6c89d1e32c5e6641f2935e2c52bf91e",
+      "filename": "dalvik-c27cc462b6c89d1e32c5e6641f2935e2c52bf91e.tar.gz",
+      "bytes": 1125383,
+      "sha256": "6d9430d8ac367d7995fc702b568cad1f7ab55ce00a76b86c3c6567c016715b62",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "development",
+      "commit": "87654bc0a08a4da5813c719a65087120068d5341",
+      "url": "https://codeload.github.com/LineageOS/android_development/tar.gz/87654bc0a08a4da5813c719a65087120068d5341",
+      "filename": "development-87654bc0a08a4da5813c719a65087120068d5341.tar.gz",
+      "bytes": 182010968,
+      "sha256": "4772377954f3f8be6c3c2c75bcb173a4ae3e2a272dcfbd6ae832c00ac92a8610",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/aac",
+      "commit": "ca8c9933758cb85b2a8e8cc116861a077558d696",
+      "url": "https://codeload.github.com/LineageOS/android_external_aac/tar.gz/ca8c9933758cb85b2a8e8cc116861a077558d696",
+      "filename": "aac-ca8c9933758cb85b2a8e8cc116861a077558d696.tar.gz",
+      "bytes": 1655005,
+      "sha256": "42c68190b1a0dfe9763df0aafc974d55ce8da9e86493bfdd910b5f32bc4e27b0",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/android-clat",
+      "commit": "bee83f8d7edb48a1d8b8f2333a1b259854c44b95",
+      "url": "https://codeload.github.com/LineageOS/android_external_android-clat/tar.gz/bee83f8d7edb48a1d8b8f2333a1b259854c44b95",
+      "filename": "android-clat-bee83f8d7edb48a1d8b8f2333a1b259854c44b95.tar.gz",
+      "bytes": 45201,
+      "sha256": "56bd8feb39aede0583a91d99738bed69c9187109eca91d9a92094d82d535a7e1",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/ant-glob",
+      "commit": "0f189400fd2a36bf11bfb058e7f3917eb7ed163a",
+      "url": "https://codeload.github.com/LineageOS/android_external_ant-glob/tar.gz/0f189400fd2a36bf11bfb058e7f3917eb7ed163a",
+      "filename": "ant-glob-0f189400fd2a36bf11bfb058e7f3917eb7ed163a.tar.gz",
+      "bytes": 15042,
+      "sha256": "e10fe53e70d10fd6b6adb312f8e75c1efe1649104202ea095ce9787b875d826e",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/antlr",
+      "commit": "47997265eeb7d954a32ece693bbe6dab740872dd",
+      "url": "https://android.googlesource.com/platform/external/antlr/+archive/47997265eeb7d954a32ece693bbe6dab740872dd.tar.gz",
+      "filename": "antlr-47997265eeb7d954a32ece693bbe6dab740872dd.tar.gz",
+      "bytes": 9287924,
+      "sha256": "9ca9efa839d14e39e43cf478c92a39714120e0bc6341bc8cc5cd5425fb30bb9b",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/apache-harmony",
+      "commit": "f8670f3c29626892e32d30aa00ce8e4b94bd9609",
+      "url": "https://android.googlesource.com/platform/external/apache-harmony/+archive/f8670f3c29626892e32d30aa00ce8e4b94bd9609.tar.gz",
+      "filename": "apache-harmony-f8670f3c29626892e32d30aa00ce8e4b94bd9609.tar.gz",
+      "bytes": 1068978,
+      "sha256": "e8d77715b58c60519db118dcc08bf1828d9f44bca7fd3afb0b726d608c790d92",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/apache-http",
+      "commit": "8839806b8a13e0f76bee45e9a164ef2cd96bf2fd",
+      "url": "https://codeload.github.com/LineageOS/android_external_apache-http/tar.gz/8839806b8a13e0f76bee45e9a164ef2cd96bf2fd",
+      "filename": "apache-http-8839806b8a13e0f76bee45e9a164ef2cd96bf2fd.tar.gz",
+      "bytes": 385471,
+      "sha256": "8bf451675bcc1b3f6bc660da19a193b1a3ec5f63b1c99f5505310f3bfeba9ab8",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/bash",
+      "commit": "52936c4a35e65908e4731f504ef9c3e2f38acfab",
+      "url": "https://codeload.github.com/LineageOS/android_external_bash/tar.gz/52936c4a35e65908e4731f504ef9c3e2f38acfab",
+      "filename": "bash-52936c4a35e65908e4731f504ef9c3e2f38acfab.tar.gz",
+      "bytes": 8040014,
+      "sha256": "745014229bc16f5e59d3370639b4c251d0548a3aec41ee3f9da628eafd4e8757",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/bison",
+      "commit": "c2418b886165add7f5a31fc5609f0ce2d004a90e",
+      "url": "https://android.googlesource.com/platform/external/bison/+archive/c2418b886165add7f5a31fc5609f0ce2d004a90e.tar.gz",
+      "filename": "bison-c2418b886165add7f5a31fc5609f0ce2d004a90e.tar.gz",
+      "bytes": 3426729,
+      "sha256": "8bbf9bb966912a0aa1ed6b2638f0a3f6e8118980fdd0f89651973cb1b6f7f92a",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/boringssl",
+      "commit": "4588ecdba231bdf779296e3597c9180dee15a98b",
+      "url": "https://codeload.github.com/LineageOS/android_external_boringssl/tar.gz/4588ecdba231bdf779296e3597c9180dee15a98b",
+      "filename": "boringssl-4588ecdba231bdf779296e3597c9180dee15a98b.tar.gz",
+      "bytes": 2939835,
+      "sha256": "066d66a88523ca64898a90b78e35cb2eb731c586e667b3e0e943add445567ab4",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/bouncycastle",
+      "commit": "beba02073aedaf98ce6066f9c6fd166c653413b2",
+      "url": "https://codeload.github.com/LineageOS/android_external_bouncycastle/tar.gz/beba02073aedaf98ce6066f9c6fd166c653413b2",
+      "filename": "bouncycastle-beba02073aedaf98ce6066f9c6fd166c653413b2.tar.gz",
+      "bytes": 676608,
+      "sha256": "5dd86897ef04eb2448b686d3f36f8bdc4ab97f02af1fe4808166ad55891652d9",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/bsdiff",
+      "commit": "9d4448afbbbe00353ea05f3be091535885e2e155",
+      "url": "https://android.googlesource.com/platform/external/bsdiff/+archive/9d4448afbbbe00353ea05f3be091535885e2e155.tar.gz",
+      "filename": "bsdiff-9d4448afbbbe00353ea05f3be091535885e2e155.tar.gz",
+      "bytes": 7351,
+      "sha256": "34c0d17f846cb633af16d4ad2183b18019c355f53a1ac9ce92186d1379dbe5f1",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/bzip2",
+      "commit": "cefef6281721443eb3ea7c93d5cc60c84340c499",
+      "url": "https://codeload.github.com/LineageOS/android_external_bzip2/tar.gz/cefef6281721443eb3ea7c93d5cc60c84340c499",
+      "filename": "bzip2-cefef6281721443eb3ea7c93d5cc60c84340c499.tar.gz",
+      "bytes": 792082,
+      "sha256": "cc088fdfc34398ffe034fd5d10edea0e074699f293142a9a8b3cfe340b0f5e1d",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/cblas",
+      "commit": "0ab3e6274f109964d912c83ecd6abe6a3bf926c6",
+      "url": "https://android.googlesource.com/platform/external/cblas/+archive/0ab3e6274f109964d912c83ecd6abe6a3bf926c6.tar.gz",
+      "filename": "cblas-0ab3e6274f109964d912c83ecd6abe6a3bf926c6.tar.gz",
+      "bytes": 203325,
+      "sha256": "84d7d4383a7fdff749b19850898886feadfc5c050ff51d26583b7e760e523536",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/chromium-libpac",
+      "commit": "aeaed9448fd97a3b3e39a05157095e1c070ea722",
+      "url": "https://codeload.github.com/LineageOS/android_external_chromium-libpac/tar.gz/aeaed9448fd97a3b3e39a05157095e1c070ea722",
+      "filename": "chromium-libpac-aeaed9448fd97a3b3e39a05157095e1c070ea722.tar.gz",
+      "bytes": 30058,
+      "sha256": "7f242a174e8ba1e6bf5ed3bbfd72cb39e8134ab18cf6f00b92b5e745aa9be21c",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/chromium-webview",
+      "commit": "0f78a8f1881a480cb3e29d90e818e97662bfa05a",
+      "url": "https://codeload.github.com/LineageOS/android_external_chromium-webview/tar.gz/0f78a8f1881a480cb3e29d90e818e97662bfa05a",
+      "filename": "chromium-webview-0f78a8f1881a480cb3e29d90e818e97662bfa05a.tar.gz",
+      "bytes": 274607122,
+      "sha256": "f4726ceb2dc640a15f4452862378f453d6672baafd801e2b019f010489f4d4c9",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/clang",
+      "commit": "6270ca65199882c73aa9699d8fbeb580870e8d30",
+      "url": "https://android.googlesource.com/platform/external/clang/+archive/6270ca65199882c73aa9699d8fbeb580870e8d30.tar.gz",
+      "filename": "clang-6270ca65199882c73aa9699d8fbeb580870e8d30.tar.gz",
+      "bytes": 12448975,
+      "sha256": "4a64f1ef81123350fc14b744a1f985cbd2aa0205660b6a2164de47abefce292e",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/compiler-rt",
+      "commit": "3b1a2d532ed2c4444dbc7557784d6f4dfe15a90c",
+      "url": "https://android.googlesource.com/platform/external/compiler-rt/+archive/3b1a2d532ed2c4444dbc7557784d6f4dfe15a90c.tar.gz",
+      "filename": "compiler-rt-3b1a2d532ed2c4444dbc7557784d6f4dfe15a90c.tar.gz",
+      "bytes": 2155778,
+      "sha256": "66f332fd56cec6fe71a90850935e26bcac9e2a5c78e75d40f035f115edecf535",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/conscrypt",
+      "commit": "fb0324fb49741157e538ff9674a29b589a2b9b93",
+      "url": "https://android.googlesource.com/platform/external/conscrypt/+archive/fb0324fb49741157e538ff9674a29b589a2b9b93.tar.gz",
+      "filename": "conscrypt-fb0324fb49741157e538ff9674a29b589a2b9b93.tar.gz",
+      "bytes": 249932,
+      "sha256": "34425e11a4e613709ab49cae03f1f9515b4a507749a374eb204641b566085074",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/crcalc",
+      "commit": "9666c57ab247046b716e9c1e56f0dcc7d4a1545f",
+      "url": "https://android.googlesource.com/platform/external/crcalc/+archive/9666c57ab247046b716e9c1e56f0dcc7d4a1545f.tar.gz",
+      "filename": "crcalc-9666c57ab247046b716e9c1e56f0dcc7d4a1545f.tar.gz",
+      "bytes": 31174,
+      "sha256": "96b83c07dd18654eaf16906e1a5bfe4c278b6e2f641fbe5cb886f43b878f6a47",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/curl",
+      "commit": "1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a",
+      "url": "https://codeload.github.com/LineageOS/android_external_curl/tar.gz/1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a",
+      "filename": "curl-1e63af5a4f8b28fe02d3ebcc0fa5e9099d4a334a.tar.gz",
+      "bytes": 2499589,
+      "sha256": "8e6ec4b9934f91c5ec0fa89a05d3f38e1af032302d33fb2a81dd8cdc93ade637",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/dhcpcd",
+      "commit": "49aad12aa28b7f709d9614f452ca8bdf21b0fccd",
+      "url": "https://codeload.github.com/LineageOS/android_external_dhcpcd/tar.gz/49aad12aa28b7f709d9614f452ca8bdf21b0fccd",
+      "filename": "dhcpcd-49aad12aa28b7f709d9614f452ca8bdf21b0fccd.tar.gz",
+      "bytes": 108463,
+      "sha256": "b619130bd7580b1c9de6811b5415f13a7cb77b812c849cd6f2fade43e9206e2d",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/dnsmasq",
+      "commit": "9f3e74b311fb70e562a00f38a9d9a33c67eed607",
+      "url": "https://codeload.github.com/LineageOS/android_external_dnsmasq/tar.gz/9f3e74b311fb70e562a00f38a9d9a33c67eed607",
+      "filename": "dnsmasq-9f3e74b311fb70e562a00f38a9d9a33c67eed607.tar.gz",
+      "bytes": 436803,
+      "sha256": "f86ab7fd24cf3cd0c66532bd9d89391c7bf0603b2deeb2bd82f91be92a9213b1",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/doclava",
+      "commit": "6aba40a1ace9f31b3df0f98f41c70c754f3383b0",
+      "url": "https://codeload.github.com/LineageOS/android_external_doclava/tar.gz/6aba40a1ace9f31b3df0f98f41c70c754f3383b0",
+      "filename": "doclava-6aba40a1ace9f31b3df0f98f41c70c754f3383b0.tar.gz",
+      "bytes": 376406,
+      "sha256": "168568b083897d0f7a75426cd4e2f68495ed18a78a6c77dcd0657df642febba5",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/e2fsprogs",
+      "commit": "8cf46bbe813a5a4ab41ac6cdb2f653a66d99098b",
+      "url": "https://codeload.github.com/LineageOS/android_external_e2fsprogs/tar.gz/8cf46bbe813a5a4ab41ac6cdb2f653a66d99098b",
+      "filename": "e2fsprogs-8cf46bbe813a5a4ab41ac6cdb2f653a66d99098b.tar.gz",
+      "bytes": 6041978,
+      "sha256": "45cac26778bfb1cc2388d445ad9251a764e496964ad93b3b3a17348464bda752",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/eigen",
+      "commit": "1ba7f856248f3d72a4549722b6c80dd6fde4abf5",
+      "url": "https://android.googlesource.com/platform/external/eigen/+archive/1ba7f856248f3d72a4549722b6c80dd6fde4abf5.tar.gz",
+      "filename": "eigen-1ba7f856248f3d72a4549722b6c80dd6fde4abf5.tar.gz",
+      "bytes": 1586737,
+      "sha256": "858655a84b3ea78e7312f050da89947ca1e3d7feac09d1c56b88ffc258ac3a4b",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/emma",
+      "commit": "0daf3e00b0c58391e1a58ceeeb20fbde8dd2f95a",
+      "url": "https://android.googlesource.com/platform/external/emma/+archive/0daf3e00b0c58391e1a58ceeeb20fbde8dd2f95a.tar.gz",
+      "filename": "emma-0daf3e00b0c58391e1a58ceeeb20fbde8dd2f95a.tar.gz",
+      "bytes": 688522,
+      "sha256": "3ac959f7999bf36f42ddffd8dc71982d57abc724cadb11728f8dacdccf824f26",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/exfat",
+      "commit": "4a8592e2f673ea02c3cb1f2c89eda950d3c13850",
+      "url": "https://codeload.github.com/LineageOS/android_external_exfat/tar.gz/4a8592e2f673ea02c3cb1f2c89eda950d3c13850",
+      "filename": "exfat-4a8592e2f673ea02c3cb1f2c89eda950d3c13850.tar.gz",
+      "bytes": 56259,
+      "sha256": "e0a36c792e78eb58a7aee1c83e10e9e3aa5916a6540ddf55e4ade32eb0b02db0",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/expat",
+      "commit": "0f9385fca67c592587ba105118a3b39d750de875",
+      "url": "https://android.googlesource.com/platform/external/expat/+archive/0f9385fca67c592587ba105118a3b39d750de875.tar.gz",
+      "filename": "expat-0f9385fca67c592587ba105118a3b39d750de875.tar.gz",
+      "bytes": 138282,
+      "sha256": "a88659c46e3c5f90357acbab964e379e2e5a221ae99adacf145ffea4e9a80b66",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/f2fs-tools",
+      "commit": "5ce21e354cd9493e44e88f3e8752038060214498",
+      "url": "https://codeload.github.com/LineageOS/android_external_f2fs-tools/tar.gz/5ce21e354cd9493e44e88f3e8752038060214498",
+      "filename": "f2fs-tools-5ce21e354cd9493e44e88f3e8752038060214498.tar.gz",
+      "bytes": 83047,
+      "sha256": "98bc9e4bd47a1596a927090d90adeff48ad933fd533360feb84526e89acc35e4",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/fdlibm",
+      "commit": "a80590655471025cfdbbd1328afc3ae5e6feab6a",
+      "url": "https://android.googlesource.com/platform/external/fdlibm/+archive/a80590655471025cfdbbd1328afc3ae5e6feab6a.tar.gz",
+      "filename": "fdlibm-a80590655471025cfdbbd1328afc3ae5e6feab6a.tar.gz",
+      "bytes": 110423,
+      "sha256": "af1c5e72355ea65f89f9c76445cb9123b9a8379c91b255c3df511f08b8338751",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/ffmpeg",
+      "commit": "f30c4de2a4516a362bb32ddcfd1164d13b6c71a3",
+      "url": "https://codeload.github.com/LineageOS/android_external_ffmpeg/tar.gz/f30c4de2a4516a362bb32ddcfd1164d13b6c71a3",
+      "filename": "ffmpeg-f30c4de2a4516a362bb32ddcfd1164d13b6c71a3.tar.gz",
+      "bytes": 10829946,
+      "sha256": "2c227399709da85bcc0a635cdbe4efe09d6ed2137d0c95d6bb0aee4095211894",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/flac",
+      "commit": "be255519f545b882abf564c9cd99d7b1e2703525",
+      "url": "https://codeload.github.com/LineageOS/android_external_flac/tar.gz/be255519f545b882abf564c9cd99d7b1e2703525",
+      "filename": "flac-be255519f545b882abf564c9cd99d7b1e2703525.tar.gz",
+      "bytes": 257561,
+      "sha256": "f21699ec6bf742840dad794c03fc5e62286384ee6f6437daa5dc85a5abd47abb",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/freetype",
+      "commit": "6b395cbfa1caccd73a34e62e4ff3ee14000a1a70",
+      "url": "https://android.googlesource.com/platform/external/freetype/+archive/6b395cbfa1caccd73a34e62e4ff3ee14000a1a70.tar.gz",
+      "filename": "freetype-6b395cbfa1caccd73a34e62e4ff3ee14000a1a70.tar.gz",
+      "bytes": 1016628,
+      "sha256": "52328b6cb4ec66c028ef65a724359c87d3fec303506232f56b9dfea9becf2145",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/fsck_msdos",
+      "commit": "10e42bba874acde198c4c028247790b23b7ab6a3",
+      "url": "https://codeload.github.com/LineageOS/android_external_fsck_msdos/tar.gz/10e42bba874acde198c4c028247790b23b7ab6a3",
+      "filename": "fsck-msdos-10e42bba874acde198c4c028247790b23b7ab6a3.tar.gz",
+      "bytes": 33486,
+      "sha256": "a3be5642b1b8b2e6ec5735f40e6c14447ff7f25dc6a926d94bd1d92cbb93d156",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/fuse",
+      "commit": "42f00b6e0c5eb0b3f5e9168c87bf9ff276673a4e",
+      "url": "https://codeload.github.com/LineageOS/android_external_fuse/tar.gz/42f00b6e0c5eb0b3f5e9168c87bf9ff276673a4e",
+      "filename": "fuse-42f00b6e0c5eb0b3f5e9168c87bf9ff276673a4e.tar.gz",
+      "bytes": 219066,
+      "sha256": "2c14b01cded2b4ddb2461a3a2fefb127798d3c0772cb054356addab78f8f3b3e",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/giflib",
+      "commit": "663d87a44e626833b4e524cb4360d3804fd1b8af",
+      "url": "https://android.googlesource.com/platform/external/giflib/+archive/663d87a44e626833b4e524cb4360d3804fd1b8af.tar.gz",
+      "filename": "giflib-663d87a44e626833b4e524cb4360d3804fd1b8af.tar.gz",
+      "bytes": 31459,
+      "sha256": "0bf575d007632791141379aa93d0dd1994792b12f5fc6f5c4c8b053d79b87f5a",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/glide",
+      "commit": "ac008b7995cd6956fc466f873ee2d810779a1e9b",
+      "url": "https://android.googlesource.com/platform/external/glide/+archive/ac008b7995cd6956fc466f873ee2d810779a1e9b.tar.gz",
+      "filename": "glide-ac008b7995cd6956fc466f873ee2d810779a1e9b.tar.gz",
+      "bytes": 193002,
+      "sha256": "9877f913d5717fb214308b016b69afc4543a9827225cff825e26ba11a070acba",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/google-fonts/carrois-gothic-sc",
+      "commit": "0062a10458d4c357f3082d66bcb129d11913aaae",
+      "url": "https://android.googlesource.com/platform/external/google-fonts/carrois-gothic-sc/+archive/0062a10458d4c357f3082d66bcb129d11913aaae.tar.gz",
+      "filename": "carrois-gothic-sc-0062a10458d4c357f3082d66bcb129d11913aaae.tar.gz",
+      "bytes": 26270,
+      "sha256": "2ec2c82c2388b829c38ef05b49351cd5c0acd4dbc47d9c31ce7f10d748ff862d",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/google-fonts/coming-soon",
+      "commit": "2c5cb418c690815545bbb0316eae5fd33b9fc859",
+      "url": "https://android.googlesource.com/platform/external/google-fonts/coming-soon/+archive/2c5cb418c690815545bbb0316eae5fd33b9fc859.tar.gz",
+      "filename": "coming-soon-2c5cb418c690815545bbb0316eae5fd33b9fc859.tar.gz",
+      "bytes": 42078,
+      "sha256": "628b6e424fcb848ae564a6a9d0cc786d95cb094aa04843938820514e072dd8f6",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/google-fonts/cutive-mono",
+      "commit": "bce2136662854076023066602526ba299e6556b2",
+      "url": "https://android.googlesource.com/platform/external/google-fonts/cutive-mono/+archive/bce2136662854076023066602526ba299e6556b2.tar.gz",
+      "filename": "cutive-mono-bce2136662854076023066602526ba299e6556b2.tar.gz",
+      "bytes": 39012,
+      "sha256": "5d843b88faed981d1d69972b0d8d5bcaf7f9cbe64dc9e8f175b40cce3229bc75",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/google-fonts/dancing-script",
+      "commit": "7b6623bd54cee3e48ae8a4f477f616366643cc78",
+      "url": "https://android.googlesource.com/platform/external/google-fonts/dancing-script/+archive/7b6623bd54cee3e48ae8a4f477f616366643cc78.tar.gz",
+      "filename": "dancing-script-7b6623bd54cee3e48ae8a4f477f616366643cc78.tar.gz",
+      "bytes": 126489,
+      "sha256": "6f0ce502781513e4afba43fafaae01db3ddc9b0a79058a01c382da213baf3413",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/gptfdisk",
+      "commit": "1c3ad1dffdbd52c6ab842a564cd953ff567b7ee5",
+      "url": "https://codeload.github.com/LineageOS/android_external_gptfdisk/tar.gz/1c3ad1dffdbd52c6ab842a564cd953ff567b7ee5",
+      "filename": "gptfdisk-1c3ad1dffdbd52c6ab842a564cd953ff567b7ee5.tar.gz",
+      "bytes": 175632,
+      "sha256": "d2e2b8b79e1810e59286ad2459f95af88850eefa0b1c1cd4730d6d0d1dfcd5e2",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/gson",
+      "commit": "4bc2ec0628f74bc24c3820951f4ca2c91e516f7a",
+      "url": "https://codeload.github.com/LineageOS/android_external_gson/tar.gz/4bc2ec0628f74bc24c3820951f4ca2c91e516f7a",
+      "filename": "gson-4bc2ec0628f74bc24c3820951f4ca2c91e516f7a.tar.gz",
+      "bytes": 673498,
+      "sha256": "53265061c5eeca358b5a20a81db1bed9f12059bdf3e2980610e43ba22253442d",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/gtest",
+      "commit": "e826aa4f99cf7d9e57fe9668e299a2808674ede4",
+      "url": "https://android.googlesource.com/platform/external/gtest/+archive/e826aa4f99cf7d9e57fe9668e299a2808674ede4.tar.gz",
+      "filename": "gtest-e826aa4f99cf7d9e57fe9668e299a2808674ede4.tar.gz",
+      "bytes": 393817,
+      "sha256": "7f2d2c214c7736e6951f5cf1917b1249e99af55e5809d5a642dfed67920271c6",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/guava",
+      "commit": "99b0ee6f5b3a3cd22f340e4e84581fbedc81423a",
+      "url": "https://codeload.github.com/LineageOS/android_external_guava/tar.gz/99b0ee6f5b3a3cd22f340e4e84581fbedc81423a",
+      "filename": "guava-99b0ee6f5b3a3cd22f340e4e84581fbedc81423a.tar.gz",
+      "bytes": 2700045,
+      "sha256": "f8b25149fc03b411d782e56482b59248a37c035e7d3f089219a2f3c3c926eb33",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/harfbuzz_ng",
+      "commit": "240563d28c19abb7b20e5b91495066f56a804a2b",
+      "url": "https://android.googlesource.com/platform/external/harfbuzz_ng/+archive/240563d28c19abb7b20e5b91495066f56a804a2b.tar.gz",
+      "filename": "harfbuzz-ng-240563d28c19abb7b20e5b91495066f56a804a2b.tar.gz",
+      "bytes": 620026,
+      "sha256": "b0f427c3ec78e277af4fa66e6e7812e1db9c7767258fd7ba225982fbc6bd67bd",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/htop",
+      "commit": "841159c272ac08b1cd5bdef5167a8ce11383fbb5",
+      "url": "https://codeload.github.com/LineageOS/android_external_htop/tar.gz/841159c272ac08b1cd5bdef5167a8ce11383fbb5",
+      "filename": "htop-841159c272ac08b1cd5bdef5167a8ce11383fbb5.tar.gz",
+      "bytes": 389635,
+      "sha256": "ff869e942cf2c44c9096b25a81f9b08903da055096aea0aa7fa2c87d47f9a512",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/hyphenation-patterns",
+      "commit": "c15709c28e9623c1937038f08af603c492901cbd",
+      "url": "https://android.googlesource.com/platform/external/hyphenation-patterns/+archive/c15709c28e9623c1937038f08af603c492901cbd.tar.gz",
+      "filename": "hyphenation-patterns-c15709c28e9623c1937038f08af603c492901cbd.tar.gz",
+      "bytes": 437069,
+      "sha256": "b68e813874dac8d87e18744a74977e727f0e38b2ec1880000c03795403f20afb",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/icu",
+      "commit": "b09e1cec0c75aaaa5c716e4d7246800401491ab2",
+      "url": "https://codeload.github.com/LineageOS/android_external_icu/tar.gz/b09e1cec0c75aaaa5c716e4d7246800401491ab2",
+      "filename": "icu-b09e1cec0c75aaaa5c716e4d7246800401491ab2.tar.gz",
+      "bytes": 51275039,
+      "sha256": "3f8d21388287b1ae766ef6cfeac94dde09344ba3d3572aef351a979ba8c57a85",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/iproute2",
+      "commit": "791d8c99b8cad6b3b41a679e1ae0f236f43d75a3",
+      "url": "https://codeload.github.com/LineageOS/android_external_iproute2/tar.gz/791d8c99b8cad6b3b41a679e1ae0f236f43d75a3",
+      "filename": "iproute2-791d8c99b8cad6b3b41a679e1ae0f236f43d75a3.tar.gz",
+      "bytes": 532795,
+      "sha256": "c3611687e1058dad96b63e7b758a79cd2ba8cf18c17c913b8a41b1073f6d525e",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/iptables",
+      "commit": "e075a20fc1379d617d1e4e7b064ea1d50eac10d6",
+      "url": "https://codeload.github.com/LineageOS/android_external_iptables/tar.gz/e075a20fc1379d617d1e4e7b064ea1d50eac10d6",
+      "filename": "iptables-e075a20fc1379d617d1e4e7b064ea1d50eac10d6.tar.gz",
+      "bytes": 345538,
+      "sha256": "cf73e8194ed6e7a0686fd8b6f79049c2b1f455fec23d3f619a4054c0dae92db9",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/jarjar",
+      "commit": "41c2bca43edfc197c3c67619115b9a70d9227008",
+      "url": "https://codeload.github.com/LineageOS/android_external_jarjar/tar.gz/41c2bca43edfc197c3c67619115b9a70d9227008",
+      "filename": "jarjar-41c2bca43edfc197c3c67619115b9a70d9227008.tar.gz",
+      "bytes": 1975769,
+      "sha256": "f91d8287b8ea757239f3d1b9383a1cc8bc5ea2b129bc6fa5b411eddeab00823f",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/jemalloc",
+      "commit": "486fa41f4ace88a9d1b96831bc36cbd2cfa4957e",
+      "url": "https://android.googlesource.com/platform/external/jemalloc/+archive/486fa41f4ace88a9d1b96831bc36cbd2cfa4957e.tar.gz",
+      "filename": "jemalloc-486fa41f4ace88a9d1b96831bc36cbd2cfa4957e.tar.gz",
+      "bytes": 400565,
+      "sha256": "2088b11334a7d7792956acfc361e3853bb82a4111518ce2e4c6f9914774b1ce9",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/jhead",
+      "commit": "a97d4609993ed4391cdb63dd0ada0d37ace82dbe",
+      "url": "https://android.googlesource.com/platform/external/jhead/+archive/a97d4609993ed4391cdb63dd0ada0d37ace82dbe.tar.gz",
+      "filename": "jhead-a97d4609993ed4391cdb63dd0ada0d37ace82dbe.tar.gz",
+      "bytes": 57003,
+      "sha256": "2c3cf1aabb25362b18a74b5a25d93ca05b0ebddff426dc8a19962751941a515a",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/jpeg",
+      "commit": "60a4dc292437079cfc3031e3e24d9c1fe8513fb9",
+      "url": "https://codeload.github.com/LineageOS/android_external_jpeg/tar.gz/60a4dc292437079cfc3031e3e24d9c1fe8513fb9",
+      "filename": "jpeg-60a4dc292437079cfc3031e3e24d9c1fe8513fb9.tar.gz",
+      "bytes": 696914,
+      "sha256": "c71979793f906f30dd2b55f055b45d49c5aec14b21113e79f954964eaec7be71",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/jsilver",
+      "commit": "b37fdc8f180ef5a79342b8a1d6698f1dce75aa39",
+      "url": "https://android.googlesource.com/platform/external/jsilver/+archive/b37fdc8f180ef5a79342b8a1d6698f1dce75aa39.tar.gz",
+      "filename": "jsilver-b37fdc8f180ef5a79342b8a1d6698f1dce75aa39.tar.gz",
+      "bytes": 232908,
+      "sha256": "ae5bd0d38ccf4d59ac95c2f87e902c7b99e3d1545496c5eb5daca44a70b98d05",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/jsmn",
+      "commit": "27b5a35db0630b86791fa037a12da7b37c2aab49",
+      "url": "https://android.googlesource.com/platform/external/jsmn/+archive/27b5a35db0630b86791fa037a12da7b37c2aab49.tar.gz",
+      "filename": "jsmn-27b5a35db0630b86791fa037a12da7b37c2aab49.tar.gz",
+      "bytes": 9312,
+      "sha256": "83ad4b28d4819c874568c36721f1650c978e65bdd03510007ac43ef9a306e0fe",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/jsr305",
+      "commit": "ed2d3938efee97e6316b849759dc913cbc831f95",
+      "url": "https://codeload.github.com/LineageOS/android_external_jsr305/tar.gz/ed2d3938efee97e6316b849759dc913cbc831f95",
+      "filename": "jsr305-ed2d3938efee97e6316b849759dc913cbc831f95.tar.gz",
+      "bytes": 38179,
+      "sha256": "aa5f1fe618d7ac2928990414c436e9161e8bc5ccdb6d153b732d66c56613b1fc",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/junit",
+      "commit": "7e5a2e79b848a8c0373d65f2324f5f999a458518",
+      "url": "https://android.googlesource.com/platform/external/junit/+archive/7e5a2e79b848a8c0373d65f2324f5f999a458518.tar.gz",
+      "filename": "junit-7e5a2e79b848a8c0373d65f2324f5f999a458518.tar.gz",
+      "bytes": 109106,
+      "sha256": "7c524ce0db772cf40d9caa2d52564b3cc89bfce4c561739957de4524d17c62cd",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/ksoap2",
+      "commit": "f13853ff0fa5eb65afc847176e55ca6db293eb3c",
+      "url": "https://android.googlesource.com/platform/external/ksoap2/+archive/f13853ff0fa5eb65afc847176e55ca6db293eb3c.tar.gz",
+      "filename": "ksoap2-f13853ff0fa5eb65afc847176e55ca6db293eb3c.tar.gz",
+      "bytes": 42205,
+      "sha256": "2446aeb419124ccf02e010422bfd8950017b5e8a45d077d7b67dfac6bb4291c4",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libavc",
+      "commit": "c3792beaaf5b867095abcec812e537511294216b",
+      "url": "https://codeload.github.com/LineageOS/android_external_libavc/tar.gz/c3792beaaf5b867095abcec812e537511294216b",
+      "filename": "libavc-c3792beaaf5b867095abcec812e537511294216b.tar.gz",
+      "bytes": 1135533,
+      "sha256": "f2518d610710f7767027099e38dec28f8a011db37df0bcdc7306f3fa14f0d414",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libcap-ng",
+      "commit": "52447887e50b49f33f959077c31232edff6659d8",
+      "url": "https://android.googlesource.com/platform/external/libcap-ng/+archive/52447887e50b49f33f959077c31232edff6659d8.tar.gz",
+      "filename": "libcap-ng-52447887e50b49f33f959077c31232edff6659d8.tar.gz",
+      "bytes": 395737,
+      "sha256": "5c03be0e2351ca2e5732783c4ed3bc1e570f327f595f8bed5b9097c58ff3ea9b",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libcxx",
+      "commit": "076df933eb2d98152218b874abfa91cba660bcbd",
+      "url": "https://android.googlesource.com/platform/external/libcxx/+archive/076df933eb2d98152218b874abfa91cba660bcbd.tar.gz",
+      "filename": "libcxx-076df933eb2d98152218b874abfa91cba660bcbd.tar.gz",
+      "bytes": 1680611,
+      "sha256": "2ee6d7c0c2bfbcd0835504926081bd8cde83a3149afc09b8276db26123f780f9",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libcxxabi",
+      "commit": "b451069aab57ccfe64c0fc7a18cfc487862fe985",
+      "url": "https://android.googlesource.com/platform/external/libcxxabi/+archive/b451069aab57ccfe64c0fc7a18cfc487862fe985.tar.gz",
+      "filename": "libcxxabi-b451069aab57ccfe64c0fc7a18cfc487862fe985.tar.gz",
+      "bytes": 771907,
+      "sha256": "34fc3402d2047903702390dc022efc94d8af1e4700d918d969b91f93c6eaf25e",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libdrm",
+      "commit": "93b1c6466800f6b1b1621b12256913d615175d26",
+      "url": "https://android.googlesource.com/platform/external/libdrm/+archive/93b1c6466800f6b1b1621b12256913d615175d26.tar.gz",
+      "filename": "libdrm-93b1c6466800f6b1b1621b12256913d615175d26.tar.gz",
+      "bytes": 372453,
+      "sha256": "3e93f2314d60235599773a6e718f2dc5e1eb959938d6984991489464c4b081d3",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libexif",
+      "commit": "fa0c1e7d954230cd29d896e6015314b2f68ad7bd",
+      "url": "https://android.googlesource.com/platform/external/libexif/+archive/fa0c1e7d954230cd29d896e6015314b2f68ad7bd.tar.gz",
+      "filename": "libexif-fa0c1e7d954230cd29d896e6015314b2f68ad7bd.tar.gz",
+      "bytes": 2099727,
+      "sha256": "d3ef85791664b4951e081995935e902306b0bfd95c9705c58a7f9136a91c3b86",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libgsm",
+      "commit": "1e26679795597459732408891bedea130b3ee1f1",
+      "url": "https://android.googlesource.com/platform/external/libgsm/+archive/1e26679795597459732408891bedea130b3ee1f1.tar.gz",
+      "filename": "libgsm-1e26679795597459732408891bedea130b3ee1f1.tar.gz",
+      "bytes": 35063,
+      "sha256": "cfc52240422a956460230a617834c1feb963cc5915e4bb6b3bda223da0a25815",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libhevc",
+      "commit": "fc1a05c9894743339c5dbef76c4c36876dfa4540",
+      "url": "https://codeload.github.com/LineageOS/android_external_libhevc/tar.gz/fc1a05c9894743339c5dbef76c4c36876dfa4540",
+      "filename": "libhevc-fc1a05c9894743339c5dbef76c4c36876dfa4540.tar.gz",
+      "bytes": 811747,
+      "sha256": "656a60c4ed3d81542c3983e045b08c6897aaa22bc969185e808aaba6d1a7202c",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/liblzf",
+      "commit": "6946aa575b0949d045722794850896099d937cbb",
+      "url": "https://android.googlesource.com/platform/external/liblzf/+archive/6946aa575b0949d045722794850896099d937cbb.tar.gz",
+      "filename": "liblzf-6946aa575b0949d045722794850896099d937cbb.tar.gz",
+      "bytes": 65766,
+      "sha256": "4bbfb92ca4c8d4330f35032d3415b48f91675c78fda30647dbf2254e9f0bbad4",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libmpeg2",
+      "commit": "b4e88442cf6aea1cef011b13bf0dfbe411d99506",
+      "url": "https://codeload.github.com/LineageOS/android_external_libmpeg2/tar.gz/b4e88442cf6aea1cef011b13bf0dfbe411d99506",
+      "filename": "libmpeg2-b4e88442cf6aea1cef011b13bf0dfbe411d99506.tar.gz",
+      "bytes": 183394,
+      "sha256": "bd30f05055a7080176cb05110e4e6b4f694ec3e6a71aa18af36de0ce697a8436",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libncurses",
+      "commit": "067ae32f7e4b45bb1cb7ba37d0ffe618905e049f",
+      "url": "https://codeload.github.com/LineageOS/android_external_libncurses/tar.gz/067ae32f7e4b45bb1cb7ba37d0ffe618905e049f",
+      "filename": "libncurses-067ae32f7e4b45bb1cb7ba37d0ffe618905e049f.tar.gz",
+      "bytes": 6219275,
+      "sha256": "ce4dbc7318cbbfadd349a5087e85f636f0e2353a386bac075d3a92828bf54d1e",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libnfc-nci",
+      "commit": "791b30451710cc1cbff6f3d0f2d44991c67b2e9c",
+      "url": "https://codeload.github.com/LineageOS/android_external_libnfc-nci/tar.gz/791b30451710cc1cbff6f3d0f2d44991c67b2e9c",
+      "filename": "libnfc-nci-791b30451710cc1cbff6f3d0f2d44991c67b2e9c.tar.gz",
+      "bytes": 849971,
+      "sha256": "9919497ced2d2bb1bf181e7a6b4a6e627d92728a2d01de119dacbc9be8ceae6d",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libnl",
+      "commit": "c42c9a1ab58532c8ff9f65fb477704e51a8420bc",
+      "url": "https://codeload.github.com/LineageOS/android_external_libnl/tar.gz/c42c9a1ab58532c8ff9f65fb477704e51a8420bc",
+      "filename": "libnl-c42c9a1ab58532c8ff9f65fb477704e51a8420bc.tar.gz",
+      "bytes": 282263,
+      "sha256": "634d8739b2599ca37d0a6923fa703d45c77cc0a05e7cfa60b8314e3fe5a81e48",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libogg",
+      "commit": "e4375ffe5491c4742bec47ae5468a9df5ffc3528",
+      "url": "https://android.googlesource.com/platform/external/libogg/+archive/e4375ffe5491c4742bec47ae5468a9df5ffc3528.tar.gz",
+      "filename": "libogg-e4375ffe5491c4742bec47ae5468a9df5ffc3528.tar.gz",
+      "bytes": 408934,
+      "sha256": "33ecd4a56c4c5f4f58b6a180e51fb27a7f219c924cb2d0414f4a8f548ee00d84",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libopus",
+      "commit": "215da103bb04b82d9a2524956ad8bf9224c07641",
+      "url": "https://android.googlesource.com/platform/external/libopus/+archive/215da103bb04b82d9a2524956ad8bf9224c07641.tar.gz",
+      "filename": "libopus-215da103bb04b82d9a2524956ad8bf9224c07641.tar.gz",
+      "bytes": 861156,
+      "sha256": "9fbd2dcc00da8c9c8a00612bb95b059949067c3203fb5f6ddcb6673b9eb79157",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libpcap",
+      "commit": "c442bf68e06f961ad0f8fc5a7d19e0984985ea30",
+      "url": "https://android.googlesource.com/platform/external/libpcap/+archive/c442bf68e06f961ad0f8fc5a7d19e0984985ea30.tar.gz",
+      "filename": "libpcap-c442bf68e06f961ad0f8fc5a7d19e0984985ea30.tar.gz",
+      "bytes": 744830,
+      "sha256": "f33e75b661a9b095228d1f5167ed38ae39981a59b610f2eba6e77de83f5b0d34",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libphonenumber",
+      "commit": "52e2840e86facf8cd64e032fb1d8c70d071f653a",
+      "url": "https://android.googlesource.com/platform/external/libphonenumber/+archive/52e2840e86facf8cd64e032fb1d8c70d071f653a.tar.gz",
+      "filename": "libphonenumber-52e2840e86facf8cd64e032fb1d8c70d071f653a.tar.gz",
+      "bytes": 1980808,
+      "sha256": "552774bbfc03c655f5c151502cf98ab5fe57da4047dd21687496f1bba4c5346b",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libpng",
+      "commit": "3e1f35fe365b3adbced9fccf26a4fd6f47c15255",
+      "url": "https://android.googlesource.com/platform/external/libpng/+archive/3e1f35fe365b3adbced9fccf26a4fd6f47c15255.tar.gz",
+      "filename": "libpng-3e1f35fe365b3adbced9fccf26a4fd6f47c15255.tar.gz",
+      "bytes": 1075967,
+      "sha256": "7bc2e15a9b63816072540c5aba4b0787374eadbb0bb8d72b7119e20e536f759e",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libselinux",
+      "commit": "943ed44a46ed95d557bf552b57fe61280a77489c",
+      "url": "https://codeload.github.com/LineageOS/android_external_libselinux/tar.gz/943ed44a46ed95d557bf552b57fe61280a77489c",
+      "filename": "libselinux-943ed44a46ed95d557bf552b57fe61280a77489c.tar.gz",
+      "bytes": 50970,
+      "sha256": "4256a1942644c09c71deaf8f2f3cf7aa3e3a938df51bb39bfa601806c8ec3799",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libtar",
+      "commit": "9d133fd44abe462e4134d6a170e5871e56e081de",
+      "url": "https://codeload.github.com/LineageOS/android_external_libtar/tar.gz/9d133fd44abe462e4134d6a170e5871e56e081de",
+      "filename": "libtar-9d133fd44abe462e4134d6a170e5871e56e081de.tar.gz",
+      "bytes": 66103,
+      "sha256": "da4cac1f18f1df6fc439098a81b51e7c7d430e52b04c5c0071f76b3e59103c15",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libtruezip",
+      "commit": "45ac3d07b5a4753bd1abc9fa38fd48221312a3d9",
+      "url": "https://codeload.github.com/LineageOS/android_external_libtruezip/tar.gz/45ac3d07b5a4753bd1abc9fa38fd48221312a3d9",
+      "filename": "libtruezip-45ac3d07b5a4753bd1abc9fa38fd48221312a3d9.tar.gz",
+      "bytes": 331187,
+      "sha256": "f8f1206697bf80b7a8585c56f178a2c6ed60ef697432273ed108f06430753fe3",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libunwind",
+      "commit": "338c9755cfe3d009c3dfff7d108e2c3ddaa6f3bb",
+      "url": "https://android.googlesource.com/platform/external/libunwind/+archive/338c9755cfe3d009c3dfff7d108e2c3ddaa6f3bb.tar.gz",
+      "filename": "libunwind-338c9755cfe3d009c3dfff7d108e2c3ddaa6f3bb.tar.gz",
+      "bytes": 468489,
+      "sha256": "4296aa2b6dd330f61269be0761942967ced6477b7a5370fa9acc58720696043e",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libvorbis",
+      "commit": "384904f38ed178200247e2fbe2458c6b46cfcf07",
+      "url": "https://codeload.github.com/LineageOS/android_external_libvorbis/tar.gz/384904f38ed178200247e2fbe2458c6b46cfcf07",
+      "filename": "libvorbis-384904f38ed178200247e2fbe2458c6b46cfcf07.tar.gz",
+      "bytes": 1488722,
+      "sha256": "88bf158afd9549e1834bb36ddb6ac1f535726adb1a39026009dff5631562adba",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libvpx",
+      "commit": "cb899f46f8a5cf7e4ab50c60d112cfa47faf2678",
+      "url": "https://codeload.github.com/LineageOS/android_external_libvpx/tar.gz/cb899f46f8a5cf7e4ab50c60d112cfa47faf2678",
+      "filename": "libvpx-cb899f46f8a5cf7e4ab50c60d112cfa47faf2678.tar.gz",
+      "bytes": 2552228,
+      "sha256": "ac5372a8d8a729aef14a6557b73e64426f1560361ca230311c108dda9ae35ab7",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libvterm",
+      "commit": "6d78f36633063dad0689ca42be1ad8d0313ebfab",
+      "url": "https://codeload.github.com/LineageOS/android_external_libvterm/tar.gz/6d78f36633063dad0689ca42be1ad8d0313ebfab",
+      "filename": "libvterm-6d78f36633063dad0689ca42be1ad8d0313ebfab.tar.gz",
+      "bytes": 37056,
+      "sha256": "38204026aeac1b315fcc00a55a9d957868632111f95d7a466763073a213c8748",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/libxml2",
+      "commit": "126c3993d2ad55db2abfe80e3d671bf584e7b13b",
+      "url": "https://codeload.github.com/LineageOS/android_external_libxml2/tar.gz/126c3993d2ad55db2abfe80e3d671bf584e7b13b",
+      "filename": "libxml2-126c3993d2ad55db2abfe80e3d671bf584e7b13b.tar.gz",
+      "bytes": 5133577,
+      "sha256": "8de742cb9a8578329026c527de2315c8a63fcbf8950e2faaf4687be72cff06ea",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/llvm",
+      "commit": "039ace80c6746a215b3ea7403e60183f4ce78239",
+      "url": "https://android.googlesource.com/platform/external/llvm/+archive/039ace80c6746a215b3ea7403e60183f4ce78239.tar.gz",
+      "filename": "llvm-039ace80c6746a215b3ea7403e60183f4ce78239.tar.gz",
+      "bytes": 20258726,
+      "sha256": "38f4c892d5c9177da51607694e423353a11462ff33809f5303a62e9943bf0463",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/lz4",
+      "commit": "7cb39f582a924ee6bb0125da96e7e1f2bb3d718d",
+      "url": "https://codeload.github.com/LineageOS/android_external_lz4/tar.gz/7cb39f582a924ee6bb0125da96e7e1f2bb3d718d",
+      "filename": "lz4-7cb39f582a924ee6bb0125da96e7e1f2bb3d718d.tar.gz",
+      "bytes": 139506,
+      "sha256": "7ce087c3d272cfd19db1a0ca09c483cd93839374a1d9d18c00200adbd174ad5d",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/lzma",
+      "commit": "c678f1d533a0aeb9c564e79aab35e3c13b233031",
+      "url": "https://codeload.github.com/LineageOS/android_external_lzma/tar.gz/c678f1d533a0aeb9c564e79aab35e3c13b233031",
+      "filename": "lzma-c678f1d533a0aeb9c564e79aab35e3c13b233031.tar.gz",
+      "bytes": 704026,
+      "sha256": "7d18badee9278782d8d4e0e07355cb1dc315d40374415f51107db19b466543c2",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/mdnsresponder",
+      "commit": "11b8cee2c468b71a9629ea7f126a4935432977d1",
+      "url": "https://android.googlesource.com/platform/external/mdnsresponder/+archive/11b8cee2c468b71a9629ea7f126a4935432977d1.tar.gz",
+      "filename": "mdnsresponder-11b8cee2c468b71a9629ea7f126a4935432977d1.tar.gz",
+      "bytes": 610144,
+      "sha256": "8a76904183af6e6b1e860f7be4f0422b3b4f7379ba9c61370027972c4dd22603",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/mksh",
+      "commit": "db58d5b9dbfca1c956cf29d957b170af2b59aaa7",
+      "url": "https://codeload.github.com/LineageOS/android_external_mksh/tar.gz/db58d5b9dbfca1c956cf29d957b170af2b59aaa7",
+      "filename": "mksh-db58d5b9dbfca1c956cf29d957b170af2b59aaa7.tar.gz",
+      "bytes": 386250,
+      "sha256": "b3321f884e2f44a5c767b2652dd514c8c72750f6bfb0fbc2d24f94f9b87891c3",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/mp4parser",
+      "commit": "16051e950485c6b62127c0446a760111de1a0cb9",
+      "url": "https://android.googlesource.com/platform/external/mp4parser/+archive/16051e950485c6b62127c0446a760111de1a0cb9.tar.gz",
+      "filename": "mp4parser-16051e950485c6b62127c0446a760111de1a0cb9.tar.gz",
+      "bytes": 276586,
+      "sha256": "5d9b6430d8cff071f8e8f849b788ff6e73712e85d2b9a94bfe0f8df07ade8ed7",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/nano",
+      "commit": "b6b3db7812180de1fa47d3def13cbd71d7f2f3b5",
+      "url": "https://codeload.github.com/LineageOS/android_external_nano/tar.gz/b6b3db7812180de1fa47d3def13cbd71d7f2f3b5",
+      "filename": "nano-b6b3db7812180de1fa47d3def13cbd71d7f2f3b5.tar.gz",
+      "bytes": 1852907,
+      "sha256": "a53fdef95b83330c0167894189439f76c7194af6009e5988a6cae34ee3236bf3",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/nanopb-c",
+      "commit": "7e7f2e9122af6c7e7e7d4ba205fdf46d50b95eef",
+      "url": "https://android.googlesource.com/platform/external/nanopb-c/+archive/7e7f2e9122af6c7e7e7d4ba205fdf46d50b95eef.tar.gz",
+      "filename": "nanopb-c-7e7f2e9122af6c7e7e7d4ba205fdf46d50b95eef.tar.gz",
+      "bytes": 260502,
+      "sha256": "2d8b673ce546223df03157dab8fcce3ef04f6e7273cec984e4cd58cbd4bba91b",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/naver-fonts",
+      "commit": "91e6e9f94d1d769a8f742649674149ba98ce7d45",
+      "url": "https://android.googlesource.com/platform/external/naver-fonts/+archive/91e6e9f94d1d769a8f742649674149ba98ce7d45.tar.gz",
+      "filename": "naver-fonts-91e6e9f94d1d769a8f742649674149ba98ce7d45.tar.gz",
+      "bytes": 918553,
+      "sha256": "f210a2e9ce5df5200d34666d5fc16cdc781e6cb4cb214b71f4af203629c9de38",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/nist-sip",
+      "commit": "b23dbfce7ea84c39cea75b612868a5832cb9af2b",
+      "url": "https://codeload.github.com/LineageOS/android_external_nist-sip/tar.gz/b23dbfce7ea84c39cea75b612868a5832cb9af2b",
+      "filename": "nist-sip-b23dbfce7ea84c39cea75b612868a5832cb9af2b.tar.gz",
+      "bytes": 469646,
+      "sha256": "e39fc26c088f88ad4c8b8805bdebc4380b587a2644cb54ee190430c032791615",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/noto-fonts",
+      "commit": "8f0a9cf95c5d7048bd55329776f58a0b800a3ef5",
+      "url": "https://android.googlesource.com/platform/external/noto-fonts/+archive/8f0a9cf95c5d7048bd55329776f58a0b800a3ef5.tar.gz",
+      "filename": "noto-fonts-8f0a9cf95c5d7048bd55329776f58a0b800a3ef5.tar.gz",
+      "bytes": 22582341,
+      "sha256": "cfb7b36b4ec27d1442a2a8477a8d3b39fda2e8f3a6c3d104029b9007ecf60e17",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/ntfs-3g",
+      "commit": "3bc361a9f40d261302122de1427170f90b185e52",
+      "url": "https://codeload.github.com/LineageOS/android_external_ntfs-3g/tar.gz/3bc361a9f40d261302122de1427170f90b185e52",
+      "filename": "ntfs-3g-3bc361a9f40d261302122de1427170f90b185e52.tar.gz",
+      "bytes": 1213322,
+      "sha256": "a1ddea5d2658ba5a7bfc3f1190cf88ea3655d59b0f090b272b6ef709a9624d2e",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/okhttp",
+      "commit": "4613c897c29472cb77c07623f9e4b36db7c54755",
+      "url": "https://codeload.github.com/LineageOS/android_external_okhttp/tar.gz/4613c897c29472cb77c07623f9e4b36db7c54755",
+      "filename": "okhttp-4613c897c29472cb77c07623f9e4b36db7c54755.tar.gz",
+      "bytes": 557263,
+      "sha256": "7415ce76e235c96552ed7e12624fc747814fd3711061258f9ddff8c43b25bfcd",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/openssh",
+      "commit": "3c974ed90d8148b5ca8252060c2215c5fc8bf4f1",
+      "url": "https://codeload.github.com/LineageOS/android_external_openssh/tar.gz/3c974ed90d8148b5ca8252060c2215c5fc8bf4f1",
+      "filename": "openssh-3c974ed90d8148b5ca8252060c2215c5fc8bf4f1.tar.gz",
+      "bytes": 1368971,
+      "sha256": "870fdec7bd9b3df26ad5897c3b00e054233338b3891895c4f1cf4f13f871e36c",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/owasp/sanitizer",
+      "commit": "bbfb25464ff30c5a62dce351d719a8c533afb2a3",
+      "url": "https://android.googlesource.com/platform/external/owasp/sanitizer/+archive/bbfb25464ff30c5a62dce351d719a8c533afb2a3.tar.gz",
+      "filename": "sanitizer-bbfb25464ff30c5a62dce351d719a8c533afb2a3.tar.gz",
+      "bytes": 14470318,
+      "sha256": "56ad5cc4912dcefb31e2fe26627fb6a16721dbcef0c8dc584459019ab58e407e",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/p7zip",
+      "commit": "5af5e5699d1a4e8ad8dd0f03ad64b5354eb45d08",
+      "url": "https://codeload.github.com/LineageOS/android_external_p7zip/tar.gz/5af5e5699d1a4e8ad8dd0f03ad64b5354eb45d08",
+      "filename": "p7zip-5af5e5699d1a4e8ad8dd0f03ad64b5354eb45d08.tar.gz",
+      "bytes": 4554210,
+      "sha256": "55276aeb2a8117d716c2cefc4dc23d8e94b2daa5cae8de48dcad4acb6a332316",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/parameter-framework",
+      "commit": "7f346c9058f39a533a2eaadc9ebc4001397c6ff9",
+      "url": "https://android.googlesource.com/platform/external/parameter-framework/+archive/7f346c9058f39a533a2eaadc9ebc4001397c6ff9.tar.gz",
+      "filename": "parameter-framework-7f346c9058f39a533a2eaadc9ebc4001397c6ff9.tar.gz",
+      "bytes": 324272,
+      "sha256": "af640960e53a9af1b6211bc3871437fe383088eb9e172ef5ad01f0a21e6befad",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/pcre",
+      "commit": "0d3d4875d4e672ab52cfd421da9a7fddbbaecda3",
+      "url": "https://codeload.github.com/LineageOS/android_external_pcre/tar.gz/0d3d4875d4e672ab52cfd421da9a7fddbbaecda3",
+      "filename": "pcre-0d3d4875d4e672ab52cfd421da9a7fddbbaecda3.tar.gz",
+      "bytes": 1970459,
+      "sha256": "8d882df3eb6bb24fc6815bf0d8a781b71e5a27b73d955e272256752c6dddfe97",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/pdfium",
+      "commit": "04f5d1a877557dfa582541a4fc631d57d303c7a2",
+      "url": "https://codeload.github.com/LineageOS/android_external_pdfium/tar.gz/04f5d1a877557dfa582541a4fc631d57d303c7a2",
+      "filename": "pdfium-04f5d1a877557dfa582541a4fc631d57d303c7a2.tar.gz",
+      "bytes": 4698241,
+      "sha256": "caceedea18e7aecb633722e2fc42400fab49a91449080512418af32d4ac9956a",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/pigz",
+      "commit": "b017edd756ff80d8b3beac8652bb227e021b91f2",
+      "url": "https://codeload.github.com/LineageOS/android_external_pigz/tar.gz/b017edd756ff80d8b3beac8652bb227e021b91f2",
+      "filename": "pigz-b017edd756ff80d8b3beac8652bb227e021b91f2.tar.gz",
+      "bytes": 99886,
+      "sha256": "ba08091e4b6ae19218bc15fb065e3e08901cd78ba889625ca48aaf8f2c2abbb4",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/powertop",
+      "commit": "e6750545cf1de621c9d8435a73ee1c1cf6db7a2d",
+      "url": "https://codeload.github.com/LineageOS/android_external_powertop/tar.gz/e6750545cf1de621c9d8435a73ee1c1cf6db7a2d",
+      "filename": "powertop-e6750545cf1de621c9d8435a73ee1c1cf6db7a2d.tar.gz",
+      "bytes": 76885,
+      "sha256": "fd9f5618243afd9812df258893b98916a03c07765388fb79b4990c848fbe3c6c",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/ppp",
+      "commit": "2f5a56c9492fb06c07e0b9ec014bd8029aff187d",
+      "url": "https://android.googlesource.com/platform/external/ppp/+archive/2f5a56c9492fb06c07e0b9ec014bd8029aff187d.tar.gz",
+      "filename": "ppp-2f5a56c9492fb06c07e0b9ec014bd8029aff187d.tar.gz",
+      "bytes": 371740,
+      "sha256": "9a39d606e99fdda5486e556f7121e2abdf3602d7c328d5f2f7b30e94b4debd9e",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/proguard",
+      "commit": "ef2942809b198653e0cf181151a5f435f5bb7476",
+      "url": "https://android.googlesource.com/platform/external/proguard/+archive/ef2942809b198653e0cf181151a5f435f5bb7476.tar.gz",
+      "filename": "proguard-ef2942809b198653e0cf181151a5f435f5bb7476.tar.gz",
+      "bytes": 2152922,
+      "sha256": "dcb90f2e897d5961b5542b1f02f45729fe9120d52d9a09251612a4f5e317843b",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/protobuf",
+      "commit": "2f4d8a1b744e2e62dcd68b7cb7159000e5751975",
+      "url": "https://android.googlesource.com/platform/external/protobuf/+archive/2f4d8a1b744e2e62dcd68b7cb7159000e5751975.tar.gz",
+      "filename": "protobuf-2f4d8a1b744e2e62dcd68b7cb7159000e5751975.tar.gz",
+      "bytes": 2822918,
+      "sha256": "ade2b1fab4de1241a341e8dc8de8292ec4aadc35f230b2bd68979b0c33139784",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/roboto-fonts",
+      "commit": "f5cf79102af594c746627b392b4f98eedd254571",
+      "url": "https://android.googlesource.com/platform/external/roboto-fonts/+archive/f5cf79102af594c746627b392b4f98eedd254571.tar.gz",
+      "filename": "roboto-fonts-f5cf79102af594c746627b392b4f98eedd254571.tar.gz",
+      "bytes": 3430378,
+      "sha256": "0bfefd4c02728e6fc97950ea347ae20fc2ea891eefd3126c12a175515f1bea37",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/rsync",
+      "commit": "a36d905455cc35d7092e8429f468df1f8d922b4e",
+      "url": "https://codeload.github.com/LineageOS/android_external_rsync/tar.gz/a36d905455cc35d7092e8429f468df1f8d922b4e",
+      "filename": "rsync-a36d905455cc35d7092e8429f468df1f8d922b4e.tar.gz",
+      "bytes": 749697,
+      "sha256": "1f76a52e090d6d6d78dec8875d0ea2e14e8b2fd1bd0c2fe2da057d768f21a64d",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/safe-iop",
+      "commit": "aa0725fb1da35e47676b6da30009322eb5ed59be",
+      "url": "https://android.googlesource.com/platform/external/safe-iop/+archive/aa0725fb1da35e47676b6da30009322eb5ed59be.tar.gz",
+      "filename": "safe-iop-aa0725fb1da35e47676b6da30009322eb5ed59be.tar.gz",
+      "bytes": 10996,
+      "sha256": "559077548bc86de88f9cafe8daeba08e640ae72512a92856fa171919141841a2",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/scrypt",
+      "commit": "72691396f9fa84fd39cb72d031750e580e648aa3",
+      "url": "https://android.googlesource.com/platform/external/scrypt/+archive/72691396f9fa84fd39cb72d031750e580e648aa3.tar.gz",
+      "filename": "scrypt-72691396f9fa84fd39cb72d031750e580e648aa3.tar.gz",
+      "bytes": 19058,
+      "sha256": "e6031fc62df3ee1835d016a12bc8ecaec697c415d9383413cabef1fed7cb94f8",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/selinux",
+      "commit": "7d48e4a4a2c77a7cbb8f74af34c85563c2c1d81c",
+      "url": "https://android.googlesource.com/platform/external/selinux/+archive/7d48e4a4a2c77a7cbb8f74af34c85563c2c1d81c.tar.gz",
+      "filename": "selinux-7d48e4a4a2c77a7cbb8f74af34c85563c2c1d81c.tar.gz",
+      "bytes": 6470508,
+      "sha256": "d50f564bc9c64b027dd3f250d91a190d0a6da3d492c1cf1f0954348e96a4f19b",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/sepolicy",
+      "commit": "ae28752d5bc428d65ff5e0d26c83626e7a744b6d",
+      "url": "https://codeload.github.com/LineageOS/android_external_sepolicy/tar.gz/ae28752d5bc428d65ff5e0d26c83626e7a744b6d",
+      "filename": "sepolicy-ae28752d5bc428d65ff5e0d26c83626e7a744b6d.tar.gz",
+      "bytes": 91939,
+      "sha256": "d0864f2ec09621957346fb3933ec55fef2a2f26d765c76f453f8a9a45c379ead",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/sfntly",
+      "commit": "04ac7624e9e7247946ea101094a48875c7ae965b",
+      "url": "https://android.googlesource.com/platform/external/sfntly/+archive/04ac7624e9e7247946ea101094a48875c7ae965b.tar.gz",
+      "filename": "sfntly-04ac7624e9e7247946ea101094a48875c7ae965b.tar.gz",
+      "bytes": 202901,
+      "sha256": "dc56eaca22b5897da4f7f3efaabd2dfc282b0c64124d9a8653c2b37027e1fc2e",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/skia",
+      "commit": "859ee482b0e586405295e5ad4d250e35b7a59340",
+      "url": "https://codeload.github.com/LineageOS/android_external_skia/tar.gz/859ee482b0e586405295e5ad4d250e35b7a59340",
+      "filename": "skia-859ee482b0e586405295e5ad4d250e35b7a59340.tar.gz",
+      "bytes": 9187644,
+      "sha256": "d2f290062f49f77924c23903d40fc874aa42ddd9f8a7452a7a2114e26009e639",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/sonic",
+      "commit": "10c16fc60582d7e8bcf7533793871485d339e241",
+      "url": "https://android.googlesource.com/platform/external/sonic/+archive/10c16fc60582d7e8bcf7533793871485d339e241.tar.gz",
+      "filename": "sonic-10c16fc60582d7e8bcf7533793871485d339e241.tar.gz",
+      "bytes": 5317705,
+      "sha256": "c3cece5fa23ece25a277ed9a3a5731d96ede5aef5714d17433f65d0e95e10c2d",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/sonivox",
+      "commit": "33f6259be06d2a524689cf28c7f1a152664733da",
+      "url": "https://codeload.github.com/LineageOS/android_external_sonivox/tar.gz/33f6259be06d2a524689cf28c7f1a152664733da",
+      "filename": "sonivox-33f6259be06d2a524689cf28c7f1a152664733da.tar.gz",
+      "bytes": 17624315,
+      "sha256": "031f2e29b56d753c9190728e9ba93129b0063896ce69c8b8ad391d8831a6d4f2",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/speex",
+      "commit": "ca7a472058815913338dd93d82d6f7cdd3667a2c",
+      "url": "https://codeload.github.com/LineageOS/android_external_speex/tar.gz/ca7a472058815913338dd93d82d6f7cdd3667a2c",
+      "filename": "speex-ca7a472058815913338dd93d82d6f7cdd3667a2c.tar.gz",
+      "bytes": 183187,
+      "sha256": "76f7fd27d04ac30d9ecb299509b8dd5001de2f4d12478b524776cf6ed4dd2432",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/sqlite",
+      "commit": "ff6996c88733c78d1c8f358f6bfa4de8b8fc07f2",
+      "url": "https://codeload.github.com/LineageOS/android_external_sqlite/tar.gz/ff6996c88733c78d1c8f358f6bfa4de8b8fc07f2",
+      "filename": "sqlite-ff6996c88733c78d1c8f358f6bfa4de8b8fc07f2.tar.gz",
+      "bytes": 3210807,
+      "sha256": "4de953b232052f634f16545282c63fef25188efaab976a954a450ca714a51d66",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/squashfs-tools",
+      "commit": "1a710ff698178fbf71251395c4c96e3e7e73e2ed",
+      "url": "https://android.googlesource.com/platform/external/squashfs-tools/+archive/1a710ff698178fbf71251395c4c96e3e7e73e2ed.tar.gz",
+      "filename": "squashfs-tools-1a710ff698178fbf71251395c4c96e3e7e73e2ed.tar.gz",
+      "bytes": 235985,
+      "sha256": "25f79bb5f8a60aeca4fc16c18a6312f2601972fcc02d1b1c4ece6e6c3e6086c0",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/stagefright-plugins",
+      "commit": "4f5545a5df7fbc14aaaa00c707fd6c9e6e606b43",
+      "url": "https://codeload.github.com/LineageOS/android_external_stagefright-plugins/tar.gz/4f5545a5df7fbc14aaaa00c707fd6c9e6e606b43",
+      "filename": "stagefright-plugins-4f5545a5df7fbc14aaaa00c707fd6c9e6e606b43.tar.gz",
+      "bytes": 725788,
+      "sha256": "129b1083350620c5a063594ddd69588b8f16a48a6eb1856513efd4edaad48ba3",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/strace",
+      "commit": "d11ea977261016ccf81738eafd6f208a832c237f",
+      "url": "https://codeload.github.com/LineageOS/android_external_strace/tar.gz/d11ea977261016ccf81738eafd6f208a832c237f",
+      "filename": "strace-d11ea977261016ccf81738eafd6f208a832c237f.tar.gz",
+      "bytes": 739694,
+      "sha256": "351d7b88294aa61f15dad7c10b8a3897f9f3f1f34b1871650cd634a6330fdda6",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/svox",
+      "commit": "7498f9aafbafa48960689439f0cd69da0c1ab34f",
+      "url": "https://android.googlesource.com/platform/external/svox/+archive/7498f9aafbafa48960689439f0cd69da0c1ab34f.tar.gz",
+      "filename": "svox-7498f9aafbafa48960689439f0cd69da0c1ab34f.tar.gz",
+      "bytes": 26823655,
+      "sha256": "d5063b9270c61e2c522372014ce94e15fafe127a6e3b3703ba0f821c14b2c8d4",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/tagsoup",
+      "commit": "45e8185b55dfaee6d9cfc487708e787b5b7c3770",
+      "url": "https://android.googlesource.com/platform/external/tagsoup/+archive/45e8185b55dfaee6d9cfc487708e787b5b7c3770.tar.gz",
+      "filename": "tagsoup-45e8185b55dfaee6d9cfc487708e787b5b7c3770.tar.gz",
+      "bytes": 101443,
+      "sha256": "b7c922f83681843af96dcac2b75de98b3f495507d26090a6a1a93bbb62a10b45",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/timezonepicker-support",
+      "commit": "99e91a76fd74bad10266623d67cdb98d011f709e",
+      "url": "https://android.googlesource.com/platform/external/timezonepicker-support/+archive/99e91a76fd74bad10266623d67cdb98d011f709e.tar.gz",
+      "filename": "timezonepicker-support-99e91a76fd74bad10266623d67cdb98d011f709e.tar.gz",
+      "bytes": 10820,
+      "sha256": "0dd8d1e7173a616af1f7ab45a61d345f7044cf8c5fcbdc0e65482c5df6844f1b",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/tinyalsa",
+      "commit": "d477bf7d9ca2920bbf9e2cf1a7eb8cba56634596",
+      "url": "https://codeload.github.com/LineageOS/android_external_tinyalsa/tar.gz/d477bf7d9ca2920bbf9e2cf1a7eb8cba56634596",
+      "filename": "tinyalsa-d477bf7d9ca2920bbf9e2cf1a7eb8cba56634596.tar.gz",
+      "bytes": 19610,
+      "sha256": "3d721c558f0ada972cf2e87b437abc86506fc41d6526c2b47876d2270270fdc4",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/tinycompress",
+      "commit": "fdaf3e1660ee28900ecd34ed7ccc90a187858f37",
+      "url": "https://codeload.github.com/LineageOS/android_external_tinycompress/tar.gz/fdaf3e1660ee28900ecd34ed7ccc90a187858f37",
+      "filename": "tinycompress-fdaf3e1660ee28900ecd34ed7ccc90a187858f37.tar.gz",
+      "bytes": 12059,
+      "sha256": "88ad181820bfe914c8b529552d8eddf9d3d4ada967f04c82597eac634bb75de8",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/tinyxml",
+      "commit": "143125ff631c481d590cae0d7cc9ccfaaca269c7",
+      "url": "https://android.googlesource.com/platform/external/tinyxml/+archive/143125ff631c481d590cae0d7cc9ccfaaca269c7.tar.gz",
+      "filename": "tinyxml-143125ff631c481d590cae0d7cc9ccfaaca269c7.tar.gz",
+      "bytes": 143535,
+      "sha256": "1d440326debdad76c2671f42a7e7afda9576bf266a178a68bf8e0efee6e1a6fd",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/tinyxml2",
+      "commit": "9d9aed466bbe37c993de79de71b6afbf091f99af",
+      "url": "https://codeload.github.com/LineageOS/android_external_tinyxml2/tar.gz/9d9aed466bbe37c993de79de71b6afbf091f99af",
+      "filename": "tinyxml2-9d9aed466bbe37c993de79de71b6afbf091f99af.tar.gz",
+      "bytes": 24032,
+      "sha256": "582462bb24647b550dbe5d9e8c481bc2fa2bf88611772349154def5b0ba21bed",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/toybox",
+      "commit": "39b9add9ff69771b9b21dd0010a0d3116096849a",
+      "url": "https://codeload.github.com/LineageOS/android_external_toybox/tar.gz/39b9add9ff69771b9b21dd0010a0d3116096849a",
+      "filename": "toybox-39b9add9ff69771b9b21dd0010a0d3116096849a.tar.gz",
+      "bytes": 858767,
+      "sha256": "3e5bcfd7c86fea1def27641abd6975f97ee19a8fa00d8b9a2e5596f01142a8c5",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/tremolo",
+      "commit": "a99f5eeb7be3913698c73d1cfd3b9c950740ff82",
+      "url": "https://codeload.github.com/LineageOS/android_external_tremolo/tar.gz/a99f5eeb7be3913698c73d1cfd3b9c950740ff82",
+      "filename": "tremolo-a99f5eeb7be3913698c73d1cfd3b9c950740ff82.tar.gz",
+      "bytes": 145706,
+      "sha256": "a161442d20a7dc914ad4d4da5e83ede011d40b72e580b31b909213b57cfc9975",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/uicommon",
+      "commit": "d5b6fc53ad2f530a993bce8ccd789991e6bac6cf",
+      "url": "https://codeload.github.com/LineageOS/android_external_cyanogen_UICommon/tar.gz/d5b6fc53ad2f530a993bce8ccd789991e6bac6cf",
+      "filename": "uicommon-d5b6fc53ad2f530a993bce8ccd789991e6bac6cf.tar.gz",
+      "bytes": 38150,
+      "sha256": "dd37beade104a8d868c54ea478e178d49fad716552ffe70c176e36b07d7fb1dc",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/unrar",
+      "commit": "04f0097904667f822e7476318f30b8f45be64f9a",
+      "url": "https://codeload.github.com/LineageOS/android_external_unrar/tar.gz/04f0097904667f822e7476318f30b8f45be64f9a",
+      "filename": "unrar-04f0097904667f822e7476318f30b8f45be64f9a.tar.gz",
+      "bytes": 363446,
+      "sha256": "0415f774fcc846af586aac1b9101e08a88f03f2f8d3db6e279902dd3842466ae",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/unzip",
+      "commit": "a24c870b9f87ce692bdd352e2dfa4e06fcd266b5",
+      "url": "https://codeload.github.com/LineageOS/android_external_unzip/tar.gz/a24c870b9f87ce692bdd352e2dfa4e06fcd266b5",
+      "filename": "unzip-a24c870b9f87ce692bdd352e2dfa4e06fcd266b5.tar.gz",
+      "bytes": 1420359,
+      "sha256": "41e692de374f373cbcf733cedfee70cad0a4a53ca06979314c89600085099a85",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/v8",
+      "commit": "b0893ccf915b7a97c83f002adc44b746ed1339de",
+      "url": "https://codeload.github.com/LineageOS/android_external_v8/tar.gz/b0893ccf915b7a97c83f002adc44b746ed1339de",
+      "filename": "v8-b0893ccf915b7a97c83f002adc44b746ed1339de.tar.gz",
+      "bytes": 66981324,
+      "sha256": "8a9422b396e5cc71fda1d254302935fb8fbc6a0bbe7c4bc7cdfd47d875087fe8",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/valgrind",
+      "commit": "4e88b3458976a7132fe2b78392ebf9348a42a9f9",
+      "url": "https://android.googlesource.com/platform/external/valgrind/+archive/4e88b3458976a7132fe2b78392ebf9348a42a9f9.tar.gz",
+      "filename": "external-valgrind-4e88b3458976a7132fe2b78392ebf9348a42a9f9.tar.gz",
+      "bytes": 12808486,
+      "sha256": "ba4652abab7dcdd9288dd3812d27c73c5b69d3ca0bec7c7b31df857b28e9869c",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/vim",
+      "commit": "d3985c08268db9bc8ae64de293e27cd4c6eba6f7",
+      "url": "https://codeload.github.com/LineageOS/android_external_vim/tar.gz/d3985c08268db9bc8ae64de293e27cd4c6eba6f7",
+      "filename": "vim-d3985c08268db9bc8ae64de293e27cd4c6eba6f7.tar.gz",
+      "bytes": 12129959,
+      "sha256": "ae3d102e7c34d60d442eeb2c27133c5d2b2a578ec52e62c84d4878984521272d",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/vixl",
+      "commit": "dc661669ef2e2fd18c4e21333d6a12112b520436",
+      "url": "https://android.googlesource.com/platform/external/vixl/+archive/dc661669ef2e2fd18c4e21333d6a12112b520436.tar.gz",
+      "filename": "vixl-dc661669ef2e2fd18c4e21333d6a12112b520436.tar.gz",
+      "bytes": 5956378,
+      "sha256": "1c911123eb5b6c1e2c1b13bd431a00a89326ffe4f2acef5acc3680eba5118284",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/webp",
+      "commit": "9e80ee991168a0a6c2a906dd2c17c5e17df4566e",
+      "url": "https://android.googlesource.com/platform/external/webp/+archive/9e80ee991168a0a6c2a906dd2c17c5e17df4566e.tar.gz",
+      "filename": "webp-9e80ee991168a0a6c2a906dd2c17c5e17df4566e.tar.gz",
+      "bytes": 379554,
+      "sha256": "703384fa32291cdf54e7fa5505ebd1c1a5f0e1115bde720b13d8d4081f1661e9",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/webrtc",
+      "commit": "e4dce38d3d19cc36b32c33a87f504bdb6dbb76ae",
+      "url": "https://android.googlesource.com/platform/external/webrtc/+archive/e4dce38d3d19cc36b32c33a87f504bdb6dbb76ae.tar.gz",
+      "filename": "webrtc-e4dce38d3d19cc36b32c33a87f504bdb6dbb76ae.tar.gz",
+      "bytes": 3031174,
+      "sha256": "037f9838cd745efa2ab141d9a96e22c5653ff75ec2df71aff3110273addf32da",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/wpa_supplicant_8",
+      "commit": "c5b69375ea662f78f53db751c90657370f55b3cf",
+      "url": "https://codeload.github.com/LineageOS/android_external_wpa_supplicant_8/tar.gz/c5b69375ea662f78f53db751c90657370f55b3cf",
+      "filename": "wpa-supplicant-8-c5b69375ea662f78f53db751c90657370f55b3cf.tar.gz",
+      "bytes": 2712916,
+      "sha256": "4ec4fd9de775981f2e07b1ffcd81b19f87c759c191e127947e30313b9faebbb3",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/xmp_toolkit",
+      "commit": "42ea4dc6d1fc2206a7778029070ed9213e3b0fbf",
+      "url": "https://android.googlesource.com/platform/external/xmp_toolkit/+archive/42ea4dc6d1fc2206a7778029070ed9213e3b0fbf.tar.gz",
+      "filename": "xmp-toolkit-42ea4dc6d1fc2206a7778029070ed9213e3b0fbf.tar.gz",
+      "bytes": 110189,
+      "sha256": "0373ec282015f9515f0831d4d883c01fded99293f56460aab15ce21ebc122d00",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/zip",
+      "commit": "ac4f560c264cef168d4834f50a51538d3e422739",
+      "url": "https://codeload.github.com/LineageOS/android_external_zip/tar.gz/ac4f560c264cef168d4834f50a51538d3e422739",
+      "filename": "zip-ac4f560c264cef168d4834f50a51538d3e422739.tar.gz",
+      "bytes": 2239960,
+      "sha256": "ccd0b165ad3a69741ef81fe6799423edd140a5890fd99db0719a0303e56817b1",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/zlib",
+      "commit": "55411b151568e5e3ca27041a9e6bb65ba3469839",
+      "url": "https://codeload.github.com/LineageOS/android_external_zlib/tar.gz/55411b151568e5e3ca27041a9e6bb65ba3469839",
+      "filename": "zlib-55411b151568e5e3ca27041a9e6bb65ba3469839.tar.gz",
+      "bytes": 609409,
+      "sha256": "951b495cd6a23f094ba09ce35bf5e76b2d574d69aff6602aed3782fab1a64287",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "external/zopfli",
+      "commit": "bb96afe13a50bfc17259dcf56f44e997923c705c",
+      "url": "https://android.googlesource.com/platform/external/zopfli/+archive/bb96afe13a50bfc17259dcf56f44e997923c705c.tar.gz",
+      "filename": "zopfli-bb96afe13a50bfc17259dcf56f44e997923c705c.tar.gz",
+      "bytes": 128452,
+      "sha256": "9c3559721c4e8e5d58d1669cc36b9063a4df8a04a2d3c2ce1c9742106307c615",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/av",
+      "commit": "779361abc2ace8edf7e84170498a3980599087eb",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_av/tar.gz/779361abc2ace8edf7e84170498a3980599087eb",
+      "filename": "frameworks-av-779361abc2ace8edf7e84170498a3980599087eb.tar.gz",
+      "bytes": 5099516,
+      "sha256": "2956b78643fdf728925eda4d9b8fdc09cabd30be82ec0c3f521beada4dad5954",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/base",
+      "commit": "78b1d2c8752a0749e5745d93a80182ddf1bd54af",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_base/tar.gz/78b1d2c8752a0749e5745d93a80182ddf1bd54af",
+      "filename": "frameworks-base-78b1d2c8752a0749e5745d93a80182ddf1bd54af.tar.gz",
+      "bytes": 983489767,
+      "sha256": "de4bfc62206e7e0f6c26392cd8e71bf6dd5f40acd04ff66bcb25c4ae22707e78",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/compile/libbcc",
+      "commit": "b7f05114e5f408479b50647837cdf25187bfd164",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_compile_libbcc/tar.gz/b7f05114e5f408479b50647837cdf25187bfd164",
+      "filename": "fw-libbcc-b7f05114e5f408479b50647837cdf25187bfd164.tar.gz",
+      "bytes": 173791,
+      "sha256": "7ee0b0a2550d5fb1bfebdde30a665f6ec97115fc4458025ef9b7b55c90f71896",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/compile/mclinker",
+      "commit": "8c10afdc806cbb9d4560e90b100f0dcefdd46a21",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_compile_mclinker/tar.gz/8c10afdc806cbb9d4560e90b100f0dcefdd46a21",
+      "filename": "fw-mclinker-8c10afdc806cbb9d4560e90b100f0dcefdd46a21.tar.gz",
+      "bytes": 466214,
+      "sha256": "3b4f1b50eed9b8ffcfb0495001caadd4dcf751789b986ebce9d25b3b982d0984",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/compile/slang",
+      "commit": "e29831fd37cff02f731617a6e11ca69ee1901992",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_compile_slang/tar.gz/e29831fd37cff02f731617a6e11ca69ee1901992",
+      "filename": "fw-slang-e29831fd37cff02f731617a6e11ca69ee1901992.tar.gz",
+      "bytes": 526271,
+      "sha256": "753b9ac95404534704b8c5c6771631a01a3425c435aba281ebfbdd11e42707c9",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/data-binding",
+      "commit": "8b7340d0b2e57d5a3d71135f778b7f90e274a5f3",
+      "url": "https://android.googlesource.com/platform/frameworks/data-binding/+archive/8b7340d0b2e57d5a3d71135f778b7f90e274a5f3.tar.gz",
+      "filename": "data-binding-8b7340d0b2e57d5a3d71135f778b7f90e274a5f3.tar.gz",
+      "bytes": 7538842,
+      "sha256": "ca96eef582d28538ab692629295463456c7421691ebe0de5885a25807700113d",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/ex",
+      "commit": "6a051ac4549fc183ff97aa37932fc7113595eab8",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_ex/tar.gz/6a051ac4549fc183ff97aa37932fc7113595eab8",
+      "filename": "fw-ex-6a051ac4549fc183ff97aa37932fc7113595eab8.tar.gz",
+      "bytes": 614195,
+      "sha256": "4b35843326ac5556ed82f261f870019836717d4447efc0c9cbc14f9894a6a368",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/minikin",
+      "commit": "bf67d5eb78b581f97a0a7571cbdb03005b8e5083",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_minikin/tar.gz/bf67d5eb78b581f97a0a7571cbdb03005b8e5083",
+      "filename": "fw-minikin-bf67d5eb78b581f97a0a7571cbdb03005b8e5083.tar.gz",
+      "bytes": 48721,
+      "sha256": "a772d3bce5e77f641139386b3a6d55d4ec7b9167cac2815d358755da2a897ec7",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/multidex",
+      "commit": "805db15e4d7baa57062ad08fb03eeac8691475c8",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_multidex/tar.gz/805db15e4d7baa57062ad08fb03eeac8691475c8",
+      "filename": "multidex-805db15e4d7baa57062ad08fb03eeac8691475c8.tar.gz",
+      "bytes": 69428,
+      "sha256": "c37c4da3695f4d3a8d3d8821f0d4b000a11c3e9f6d2cb06b4bc385f807681e97",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/native",
+      "commit": "b58cb7c4adf7b1754bab68a959df03a71d431cb3",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_native/tar.gz/b58cb7c4adf7b1754bab68a959df03a71d431cb3",
+      "filename": "frameworks-native-b58cb7c4adf7b1754bab68a959df03a71d431cb3.tar.gz",
+      "bytes": 1729256,
+      "sha256": "fe69329312aa212dd7c42c330449b57e14568b5c0f594f279532c0af1604d345",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/bitmap",
+      "commit": "856e2a9d72fe3a79cd7bfa5cf443d13a60495c4b",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_bitmap/tar.gz/856e2a9d72fe3a79cd7bfa5cf443d13a60495c4b",
+      "filename": "fw-bitmap-856e2a9d72fe3a79cd7bfa5cf443d13a60495c4b.tar.gz",
+      "bytes": 72101,
+      "sha256": "d77ad672aa0e39f30d3844e81a4eb119661f67e87d12538425f51c60f7478aab",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/bluetooth",
+      "commit": "ee991e9ed86e90ba56e56b9e05c89012097972d4",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_bluetooth/tar.gz/ee991e9ed86e90ba56e56b9e05c89012097972d4",
+      "filename": "fw-bluetooth-ee991e9ed86e90ba56e56b9e05c89012097972d4.tar.gz",
+      "bytes": 39354,
+      "sha256": "9c3f0b568849d0127057a61789a2f488b6ccebc684b8c24853ba85456cf7605e",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/calendar",
+      "commit": "03b18577f8f8f799e87a62b8e03889ddacf6daa2",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_calendar/tar.gz/03b18577f8f8f799e87a62b8e03889ddacf6daa2",
+      "filename": "fw-calendar-03b18577f8f8f799e87a62b8e03889ddacf6daa2.tar.gz",
+      "bytes": 58138,
+      "sha256": "fc0378eddaa1da37717b6db898f6228222a58e1cf5d1a1cdf3411e3c5dd5d3c6",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/chips",
+      "commit": "0c78a7d28011bc03e57849c3776c4707420f20ff",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_chips/tar.gz/0c78a7d28011bc03e57849c3776c4707420f20ff",
+      "filename": "fw-chips-0c78a7d28011bc03e57849c3776c4707420f20ff.tar.gz",
+      "bytes": 156427,
+      "sha256": "0e7c4c4f9c9516a8969c4302a48a1c93c96500d134f6ba5bb88c0267d06ba7eb",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/colorpicker",
+      "commit": "382f81ff096903faec0bd7e97b021053f50c426a",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_colorpicker/tar.gz/382f81ff096903faec0bd7e97b021053f50c426a",
+      "filename": "fw-colorpicker-382f81ff096903faec0bd7e97b021053f50c426a.tar.gz",
+      "bytes": 19777,
+      "sha256": "332b752302c089b035af409e89c990f702f3fca4e32667f394e89b5f60e57628",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/datetimepicker",
+      "commit": "443dea98d8812842b0e420319230c0586f94547e",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_datetimepicker/tar.gz/443dea98d8812842b0e420319230c0586f94547e",
+      "filename": "fw-datetimepicker-443dea98d8812842b0e420319230c0586f94547e.tar.gz",
+      "bytes": 69163,
+      "sha256": "805d8dc64625ea717745cebdd0f7459fcedd0882f8fb98294802c7eef36eabb4",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/emoji",
+      "commit": "709f713ebcd62c61defc270d945810efca179621",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_emoji/tar.gz/709f713ebcd62c61defc270d945810efca179621",
+      "filename": "fw-emoji-709f713ebcd62c61defc270d945810efca179621.tar.gz",
+      "bytes": 3936,
+      "sha256": "c6fb1f2b6b9d368a9a70c2d28cd98262d746e0e7400275f1e0f5b59e48209a96",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/hardware",
+      "commit": "809e3875cd2676c048c9804a8e32896cd9981045",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_hardware/tar.gz/809e3875cd2676c048c9804a8e32896cd9981045",
+      "filename": "fw-hardware-809e3875cd2676c048c9804a8e32896cd9981045.tar.gz",
+      "bytes": 10254,
+      "sha256": "36393b9d1cd7e4785966c7c6eaac7293d9d7149ec12d2af19388b373ec24c8ec",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/inputmethodcommon",
+      "commit": "990fcb1a6dbb5d1204cc8ec86e4bc3f691f4aeeb",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_inputmethodcommon/tar.gz/990fcb1a6dbb5d1204cc8ec86e4bc3f691f4aeeb",
+      "filename": "fw-inputmethodcommon-990fcb1a6dbb5d1204cc8ec86e4bc3f691f4aeeb.tar.gz",
+      "bytes": 3100,
+      "sha256": "1a2ce31f4798aace269c4ecc915b09bb3788d00f4c88fca655532e014f3459a0",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/net/ethernet",
+      "commit": "2a21941a046fca9b7a7ff79903bc32523d1c22e5",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_net_ethernet/tar.gz/2a21941a046fca9b7a7ff79903bc32523d1c22e5",
+      "filename": "fw-ethernet-2a21941a046fca9b7a7ff79903bc32523d1c22e5.tar.gz",
+      "bytes": 7583,
+      "sha256": "426a9d824cdd4f86e8f50f75ce9c0d2266050544e87202ca7905089374fd82d0",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/net/ims",
+      "commit": "adbcc1db161da32f97de4eba11e51ff62f605ee6",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_net_ims/tar.gz/adbcc1db161da32f97de4eba11e51ff62f605ee6",
+      "filename": "fw-ims-adbcc1db161da32f97de4eba11e51ff62f605ee6.tar.gz",
+      "bytes": 51536,
+      "sha256": "47be49019e3fdc7fa48f4fef96a45c7d6c71e7cfd2dfccc8828a44932c48e068",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/net/voip",
+      "commit": "7b21ed512efedc31ab4acb93f02efb8f4a1329a2",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_net_voip/tar.gz/7b21ed512efedc31ab4acb93f02efb8f4a1329a2",
+      "filename": "voip-7b21ed512efedc31ab4acb93f02efb8f4a1329a2.tar.gz",
+      "bytes": 76971,
+      "sha256": "6927dda4550330ebe5b04a2959050a2b7d4ebedd3fa9f99ceb164f12365f8d11",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/net/wifi",
+      "commit": "2e1ff498017ee2e2a403fce604efe8947ed85411",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_net_wifi/tar.gz/2e1ff498017ee2e2a403fce604efe8947ed85411",
+      "filename": "fw-wifi-2e1ff498017ee2e2a403fce604efe8947ed85411.tar.gz",
+      "bytes": 366636,
+      "sha256": "350eb18016caeb962cbc2ee5129e0c0f95e7d0a4925ad73cfa32f124aadfe293",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/photoviewer",
+      "commit": "4fe7a6da051ef57951bbb7f95a56d73014e2e653",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_photoviewer/tar.gz/4fe7a6da051ef57951bbb7f95a56d73014e2e653",
+      "filename": "fw-photoviewer-4fe7a6da051ef57951bbb7f95a56d73014e2e653.tar.gz",
+      "bytes": 2051219,
+      "sha256": "60aacbbe2f3acf4eef05d467af323f7e62fd90593627d8098ff77a5922fddc71",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/setupwizard",
+      "commit": "a30259bf61a6676d546dcd4907b515212b4d23fa",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_setupwizard/tar.gz/a30259bf61a6676d546dcd4907b515212b4d23fa",
+      "filename": "fw-setupwizard-a30259bf61a6676d546dcd4907b515212b4d23fa.tar.gz",
+      "bytes": 61546,
+      "sha256": "c1baae56e77162ab980afdf781c43bf68d62318dc7722ebec2b34cf939783992",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/telephony",
+      "commit": "16368108c689abcca10ae7a7fc1afcc30e583024",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_telephony/tar.gz/16368108c689abcca10ae7a7fc1afcc30e583024",
+      "filename": "telephony-16368108c689abcca10ae7a7fc1afcc30e583024.tar.gz",
+      "bytes": 1052854,
+      "sha256": "b3b43ec0abc2a9cabf4af3d5f6a0a4ed7274b88184085186b10bedd8669f873c",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/timezonepicker",
+      "commit": "5969b9a0b925095ca0bfe036a54b98c1f479abe4",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_timezonepicker/tar.gz/5969b9a0b925095ca0bfe036a54b98c1f479abe4",
+      "filename": "fw-timezonepicker-5969b9a0b925095ca0bfe036a54b98c1f479abe4.tar.gz",
+      "bytes": 75102,
+      "sha256": "863d79e0ecdbdcf7da156d01a1a50e97ff1eedfd22b973b59bfe530e22db4dcd",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/opt/vcard",
+      "commit": "22b057b0863763c2f4634935dd09c15e3f1e11d7",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_opt_vcard/tar.gz/22b057b0863763c2f4634935dd09c15e3f1e11d7",
+      "filename": "fw-vcard-22b057b0863763c2f4634935dd09c15e3f1e11d7.tar.gz",
+      "bytes": 132561,
+      "sha256": "76dbc5737b27c6dcb9370e55e47acad68a007fe85f783ff9c250afef564c33e7",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/rs",
+      "commit": "c882d498464a78f70560f85d9f42af637f560235",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_rs/tar.gz/c882d498464a78f70560f85d9f42af637f560235",
+      "filename": "fw-rs-c882d498464a78f70560f85d9f42af637f560235.tar.gz",
+      "bytes": 22415946,
+      "sha256": "99a58af8f818d8dcde15bf7d8ff9deb7487d05adbb7313171ed254326f9c5a91",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/support",
+      "commit": "e05dca1bdb2e49bb22d4d158bee10d22360f83d9",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_support/tar.gz/e05dca1bdb2e49bb22d4d158bee10d22360f83d9",
+      "filename": "support-e05dca1bdb2e49bb22d4d158bee10d22360f83d9.tar.gz",
+      "bytes": 2905530,
+      "sha256": "7ea810b1c4b314699aa83ed551aec4b5e1b1871786bf8c8f0d5c04a0aef35f2d",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/volley",
+      "commit": "d52d625faa1abe72f25d1699361b69c079b1eb96",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_volley/tar.gz/d52d625faa1abe72f25d1699361b69c079b1eb96",
+      "filename": "fw-volley-d52d625faa1abe72f25d1699361b69c079b1eb96.tar.gz",
+      "bytes": 63713,
+      "sha256": "353634cfac49f24b0c32aa1f6758bfd00bbaf37a3ba8171e7e7a69a262490f1f",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/webview",
+      "commit": "10cecb31eed4770eb3345b79de158569f1b82d3c",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_webview/tar.gz/10cecb31eed4770eb3345b79de158569f1b82d3c",
+      "filename": "fw-webview-10cecb31eed4770eb3345b79de158569f1b82d3c.tar.gz",
+      "bytes": 34530,
+      "sha256": "369d1e6c0216ce4627181cc27231cb99835deefef609f1d0e24e8e3a26ec2e15",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "frameworks/wilhelm",
+      "commit": "7c35dac75c2fc02470620e16c482c366884f6850",
+      "url": "https://codeload.github.com/LineageOS/android_frameworks_wilhelm/tar.gz/7c35dac75c2fc02470620e16c482c366884f6850",
+      "filename": "fw-wilhelm-7c35dac75c2fc02470620e16c482c366884f6850.tar.gz",
+      "bytes": 4575603,
+      "sha256": "2b4b08c0c64752ddb3767f2a689c13ff748363f04c0e7bb987e5c5b509997ce8",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "hardware/cyanogen",
+      "commit": "74128e2849286af0ad3b0b19b140887e1a8b59db",
+      "url": "https://codeload.github.com/LineageOS/android_hardware_cyanogen/tar.gz/74128e2849286af0ad3b0b19b140887e1a8b59db",
+      "filename": "hw-cyanogen-74128e2849286af0ad3b0b19b140887e1a8b59db.tar.gz",
+      "bytes": 22908,
+      "sha256": "f8244974c05cebecfad28ab87e15ea59468dca3b3730d65bf7edef9de7f6da23",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "hardware/libhardware",
+      "commit": "35627b0cf253faa03b5f7e3980ae422325cc22f4",
+      "url": "https://codeload.github.com/LineageOS/android_hardware_libhardware/tar.gz/35627b0cf253faa03b5f7e3980ae422325cc22f4",
+      "filename": "libhardware-35627b0cf253faa03b5f7e3980ae422325cc22f4.tar.gz",
+      "bytes": 355097,
+      "sha256": "ed9b3d81250795b5c980604ac62ffd95b80b7b381f67e09ba4ecfdd2462fa37c",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "hardware/libhardware_legacy",
+      "commit": "1f27ca88dc332eecf1dda3a6dc1afcdef6591e78",
+      "url": "https://codeload.github.com/LineageOS/android_hardware_libhardware_legacy/tar.gz/1f27ca88dc332eecf1dda3a6dc1afcdef6591e78",
+      "filename": "hw-libhardware-legacy-1f27ca88dc332eecf1dda3a6dc1afcdef6591e78.tar.gz",
+      "bytes": 119787,
+      "sha256": "35684e9db910e6461c381456d76c41f59111a5013905b4216be7bab33bd68510",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "hardware/ril",
+      "commit": "f29d36b6b5430d3974b1857f8438d924c2f16a86",
+      "url": "https://codeload.github.com/LineageOS/android_hardware_ril/tar.gz/f29d36b6b5430d3974b1857f8438d924c2f16a86",
+      "filename": "hw-ril-f29d36b6b5430d3974b1857f8438d924c2f16a86.tar.gz",
+      "bytes": 138510,
+      "sha256": "47046101fc9bc73e3b82b9e9194c311ae37ac58202383a72ef96aeace09716c3",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "libcore",
+      "commit": "2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f",
+      "url": "https://codeload.github.com/LineageOS/android_libcore/tar.gz/2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f",
+      "filename": "libcore-2e78910fbb9f143a6b0d3fb04bf70595d2eb5a3f.tar.gz",
+      "bytes": 7111332,
+      "sha256": "88af859469763d54b2985840a5ebc89d20d7088fc64b1e37d9bbbf4be4a54e21",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "libnativehelper",
+      "commit": "b7a25286026b49f0f7d95b25f2d32c4f47f498ef",
+      "url": "https://codeload.github.com/LineageOS/android_libnativehelper/tar.gz/b7a25286026b49f0f7d95b25f2d32c4f47f498ef",
+      "filename": "libnativehelper-b7a25286026b49f0f7d95b25f2d32c4f47f498ef.tar.gz",
+      "bytes": 27317,
+      "sha256": "c95b07f1fa96db546e646c4b5549da83ef441f0c5ba7fecfb47dfff10dd80a91",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/AudioFX",
+      "commit": "cac6da8cccd63fb82647ff7ba7348b81ced79c39",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_AudioFX/tar.gz/cac6da8cccd63fb82647ff7ba7348b81ced79c39",
+      "filename": "app-audiofx-cac6da8cccd63fb82647ff7ba7348b81ced79c39.tar.gz",
+      "bytes": 855177,
+      "sha256": "78c6ff2e44939399eeec71b46035e0d1a7d620fbd90b2fd1c16c5488dcd0d4a1",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Bluetooth",
+      "commit": "2d4da4af43e9c7f7c207b5168852f39b07f1f373",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Bluetooth/tar.gz/2d4da4af43e9c7f7c207b5168852f39b07f1f373",
+      "filename": "app-bluetooth-2d4da4af43e9c7f7c207b5168852f39b07f1f373.tar.gz",
+      "bytes": 961833,
+      "sha256": "2e68d2816d3495f5ae6596c662e3b7920be1626eff994b45a6eadadcd5e85705",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/BluetoothExt",
+      "commit": "8256d8c617231c16c91ce4122b5a0620a342827b",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_BluetoothExt/tar.gz/8256d8c617231c16c91ce4122b5a0620a342827b",
+      "filename": "app-bluetoothext-8256d8c617231c16c91ce4122b5a0620a342827b.tar.gz",
+      "bytes": 455560,
+      "sha256": "94e5ffbbef813580c68245232b6f091d13cec5a21a640c5d1207a4e32f41a15c",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Browser",
+      "commit": "76c91f25cf95405f3e583b07ee5670a418824de0",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Browser/tar.gz/76c91f25cf95405f3e583b07ee5670a418824de0",
+      "filename": "app-browser-76c91f25cf95405f3e583b07ee5670a418824de0.tar.gz",
+      "bytes": 2782073,
+      "sha256": "f3c2e314fbf0cfaf5eb85c140c606550008d6c99566ccdce326ff73278595a9d",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/CMFileManager",
+      "commit": "38fa14ac3c7914c031482ab6c368637c5e8344ca",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_CMFileManager/tar.gz/38fa14ac3c7914c031482ab6c368637c5e8344ca",
+      "filename": "app-cmfilemanager-38fa14ac3c7914c031482ab6c368637c5e8344ca.tar.gz",
+      "bytes": 1865102,
+      "sha256": "4a034f1efa9007c2a4c60be96868220a691e6b3845d70df3ef18a767fc4edcc4",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/CMUpdater",
+      "commit": "36c5d917c38e1a1ddac1178f17b32693dd021437",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_CMUpdater/tar.gz/36c5d917c38e1a1ddac1178f17b32693dd021437",
+      "filename": "app-cmupdater-36c5d917c38e1a1ddac1178f17b32693dd021437.tar.gz",
+      "bytes": 120686,
+      "sha256": "1e0c2753256a5878dd84089d5758dc1dfb16d93cee7233dec739157c354482c1",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/CMWallpapers",
+      "commit": "c4523dec8e6895a18e04ce97c28b877adcd49802",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_CMWallpapers/tar.gz/c4523dec8e6895a18e04ce97c28b877adcd49802",
+      "filename": "app-cmwallpapers-c4523dec8e6895a18e04ce97c28b877adcd49802.tar.gz",
+      "bytes": 42578874,
+      "sha256": "d50a65f653c9647207486c2f47b16fcccbec10c490ef784d1f3a3b6c4852bb0d",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Calendar",
+      "commit": "060729dbba93ec442462e14e18f1c7033662584a",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Calendar/tar.gz/060729dbba93ec442462e14e18f1c7033662584a",
+      "filename": "app-calendar-060729dbba93ec442462e14e18f1c7033662584a.tar.gz",
+      "bytes": 1800502,
+      "sha256": "6319d25670a1a7b41891c098a9400dbde449b42907b74cb3f1e965fc0516daf4",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Camera2",
+      "commit": "fdd23c8b0c827970d17654125a1f5880b4fe7624",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Camera2/tar.gz/fdd23c8b0c827970d17654125a1f5880b4fe7624",
+      "filename": "app-camera2-fdd23c8b0c827970d17654125a1f5880b4fe7624.tar.gz",
+      "bytes": 11354128,
+      "sha256": "62738e3283aec5c2a0b1920f4b950e030f3e692dcd5bba1aa8c641b33e05057b",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/CarrierConfig",
+      "commit": "921cc6255a43ef99f9be5a23ef334d40b4e72b4d",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_CarrierConfig/tar.gz/921cc6255a43ef99f9be5a23ef334d40b4e72b4d",
+      "filename": "app-carrierconfig-921cc6255a43ef99f9be5a23ef334d40b4e72b4d.tar.gz",
+      "bytes": 16743,
+      "sha256": "fd27e79f53e6900180b7c9df20eb5fe6ad54682dc8cdf706464e5c11721b7464",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/CellBroadcastReceiver",
+      "commit": "b404a8f7d63c93389f15a7055065da4aa6377fac",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_CellBroadcastReceiver/tar.gz/b404a8f7d63c93389f15a7055065da4aa6377fac",
+      "filename": "app-cellbroadcastreceiver-b404a8f7d63c93389f15a7055065da4aa6377fac.tar.gz",
+      "bytes": 299744,
+      "sha256": "c793088539cfcb191529592a0a07840f51bd0021590b4844639ac36930217c1e",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/CertInstaller",
+      "commit": "f775ae0c4d4e3e9c186b2477aa38fe06cf0989ab",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_CertInstaller/tar.gz/f775ae0c4d4e3e9c186b2477aa38fe06cf0989ab",
+      "filename": "app-certinstaller-f775ae0c4d4e3e9c186b2477aa38fe06cf0989ab.tar.gz",
+      "bytes": 113057,
+      "sha256": "8b3a3a4ecad4fbce71b4869db1d4f188eac8baa1e550478bec36cd3c985d680c",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Contacts",
+      "commit": "9834c173bdb4461f0c10dab00654e34fbe495063",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Contacts/tar.gz/9834c173bdb4461f0c10dab00654e34fbe495063",
+      "filename": "app-contacts-9834c173bdb4461f0c10dab00654e34fbe495063.tar.gz",
+      "bytes": 2160601,
+      "sha256": "d0cb21ddfa2a936e5a3dc035d69b3a4fc1138b8def5fc0bd8ab082d8d616344a",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/ContactsCommon",
+      "commit": "dd24a0474d5f9c7a685a8608b40eb36f17673e15",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_ContactsCommon/tar.gz/dd24a0474d5f9c7a685a8608b40eb36f17673e15",
+      "filename": "app-contactscommon-dd24a0474d5f9c7a685a8608b40eb36f17673e15.tar.gz",
+      "bytes": 1563817,
+      "sha256": "de325b1e51f523aab2df6e1e3f92751781209713cea79b1a851a433e4439a3d5",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/DeskClock",
+      "commit": "132504bddbdc59366c786e80d17c6f038789572a",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_DeskClock/tar.gz/132504bddbdc59366c786e80d17c6f038789572a",
+      "filename": "app-deskclock-132504bddbdc59366c786e80d17c6f038789572a.tar.gz",
+      "bytes": 2936040,
+      "sha256": "eb0ffe756d95640fe239fba47aa9305235d4518dcbbfe2e8dca0b6b6dd4d3c12",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Dialer",
+      "commit": "5a210473337c746241a97a4057700026a4665792",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Dialer/tar.gz/5a210473337c746241a97a4057700026a4665792",
+      "filename": "app-dialer-5a210473337c746241a97a4057700026a4665792.tar.gz",
+      "bytes": 1518027,
+      "sha256": "a9ed88dac04ccf2904eb82dbb67fb67bdf09d91cb98091c213e735936c0ad09c",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Eleven",
+      "commit": "319934fb42a45c885a623cae9d0caa969158a3b2",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Eleven/tar.gz/319934fb42a45c885a623cae9d0caa969158a3b2",
+      "filename": "app-eleven-319934fb42a45c885a623cae9d0caa969158a3b2.tar.gz",
+      "bytes": 4940129,
+      "sha256": "6c3c7863a87ce4dc74e5314f4226c43a830f65b8eb745a6be923d097b6ceb2ae",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Email",
+      "commit": "e7bb3708f3629cfac7eeceb901549cd3c4a36993",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Email/tar.gz/e7bb3708f3629cfac7eeceb901549cd3c4a36993",
+      "filename": "app-email-e7bb3708f3629cfac7eeceb901549cd3c4a36993.tar.gz",
+      "bytes": 1418078,
+      "sha256": "ba933e1753b424afbdb10a88d17fb93aa859d67faa91dc3e2dd951d315ffb954",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/ExactCalculator",
+      "commit": "d8958abedd27998002e36617d08be74629fd6695",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_ExactCalculator/tar.gz/d8958abedd27998002e36617d08be74629fd6695",
+      "filename": "app-exactcalculator-d8958abedd27998002e36617d08be74629fd6695.tar.gz",
+      "bytes": 175513,
+      "sha256": "b14af0c72f4cd1b6a03151da94d75ca5adf21b0a9bf25b3762725ff20a3fe90d",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Exchange",
+      "commit": "80fa8f3919f2e6bf1c0c1c2da897c10580a3135e",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Exchange/tar.gz/80fa8f3919f2e6bf1c0c1c2da897c10580a3135e",
+      "filename": "app-exchange-80fa8f3919f2e6bf1c0c1c2da897c10580a3135e.tar.gz",
+      "bytes": 370305,
+      "sha256": "26b2ae2db290206a4e63294ba8a6be98fcccc1017a9f1298d4704294d8563528",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Gallery2",
+      "commit": "adf279a9164d4aa4b8e6979173a3dbc523e4f4ba",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Gallery2/tar.gz/adf279a9164d4aa4b8e6979173a3dbc523e4f4ba",
+      "filename": "app-gallery2-adf279a9164d4aa4b8e6979173a3dbc523e4f4ba.tar.gz",
+      "bytes": 6828185,
+      "sha256": "0975d52d5904bf54a521ba3d4f9f872756943fb2535cf57eb36532261e3cb39c",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/HTMLViewer",
+      "commit": "d08049259a98df469bc95922c3fccb206c141bdf",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_HTMLViewer/tar.gz/d08049259a98df469bc95922c3fccb206c141bdf",
+      "filename": "app-htmlviewer-d08049259a98df469bc95922c3fccb206c141bdf.tar.gz",
+      "bytes": 11396,
+      "sha256": "6527b265feb8070ff48bbc1311ead4bb4716e847c09313d7dca80401c02be870",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/InCallUI",
+      "commit": "ae626f9278b63d000823797e731b695a69b566d2",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_InCallUI/tar.gz/ae626f9278b63d000823797e731b695a69b566d2",
+      "filename": "app-incallui-ae626f9278b63d000823797e731b695a69b566d2.tar.gz",
+      "bytes": 1010035,
+      "sha256": "377916243501cae4e34484cef89c2b00a90eb1f577cc33ec5e01bedf74f103d4",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/KeyChain",
+      "commit": "30e7f2302efe5c442e90b86bf6ea744f1d238525",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_KeyChain/tar.gz/30e7f2302efe5c442e90b86bf6ea744f1d238525",
+      "filename": "app-keychain-30e7f2302efe5c442e90b86bf6ea744f1d238525.tar.gz",
+      "bytes": 49804,
+      "sha256": "507f7721d10973d598b7bc6c98cb3c47d8082d3fb38c23c8d05ee5c14738e2b7",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/LockClock",
+      "commit": "9af5db9f0446e62f13aa91a4936c269b3dd8bdad",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_LockClock/tar.gz/9af5db9f0446e62f13aa91a4936c269b3dd8bdad",
+      "filename": "app-lockclock-9af5db9f0446e62f13aa91a4936c269b3dd8bdad.tar.gz",
+      "bytes": 7289704,
+      "sha256": "6e0ece11e82586001b2e34d9eab93e877c7e5ab76188c671b4ae8c394b3e0f7b",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/ManagedProvisioning",
+      "commit": "99eb48c79d69857c011220b8d0af6706a54541ba",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_ManagedProvisioning/tar.gz/99eb48c79d69857c011220b8d0af6706a54541ba",
+      "filename": "app-managedprovisioning-99eb48c79d69857c011220b8d0af6706a54541ba.tar.gz",
+      "bytes": 242998,
+      "sha256": "9eda96f9d167d49f20ff7157e8ec0fe498c21f51351004570d77328d18e0bed3",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Messaging",
+      "commit": "86fc53a5f631bae7d4d9f3d15414eeb1c98ed76b",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Messaging/tar.gz/86fc53a5f631bae7d4d9f3d15414eeb1c98ed76b",
+      "filename": "app-messaging-86fc53a5f631bae7d4d9f3d15414eeb1c98ed76b.tar.gz",
+      "bytes": 7315997,
+      "sha256": "8dabe139d99ec3e75ef7d09858c9d921b70ea7b3ee1e0a7fac6abbdb3a59b76d",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/OneTimeInitializer",
+      "commit": "01e429c08e51291315890de9677151a7e0b6ad35",
+      "url": "https://android.googlesource.com/platform/packages/apps/OneTimeInitializer/+archive/01e429c08e51291315890de9677151a7e0b6ad35.tar.gz",
+      "filename": "app-onetimeinitializer-01e429c08e51291315890de9677151a7e0b6ad35.tar.gz",
+      "bytes": 3254,
+      "sha256": "8d6b271e70d4e31951f27ad4dade640854c42d561d5899df18a4a829da401499",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/PackageInstaller",
+      "commit": "ca4a91ef05916ceb8001b348c048589eee921d20",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_PackageInstaller/tar.gz/ca4a91ef05916ceb8001b348c048589eee921d20",
+      "filename": "app-packageinstaller-ca4a91ef05916ceb8001b348c048589eee921d20.tar.gz",
+      "bytes": 439175,
+      "sha256": "74eebc72d3f699d59a278eeba2d108b433eb49a918c99fc94374afebfcd7fb43",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/PhoneCommon",
+      "commit": "e76b970b4bc50f5533e263336de68132552f1bcb",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_PhoneCommon/tar.gz/e76b970b4bc50f5533e263336de68132552f1bcb",
+      "filename": "app-phonecommon-e76b970b4bc50f5533e263336de68132552f1bcb.tar.gz",
+      "bytes": 158674,
+      "sha256": "7cc0c380ec86bf7b36eb1881761ef05e3e2e80f28142976a23df8f24e2b1dee7",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Profiles",
+      "commit": "e5d25f60a5d99ace25f0c771b6d753593a0b1466",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Profiles/tar.gz/e5d25f60a5d99ace25f0c771b6d753593a0b1466",
+      "filename": "app-profiles-e5d25f60a5d99ace25f0c771b6d753593a0b1466.tar.gz",
+      "bytes": 17879,
+      "sha256": "bd367a8937456fa98b851cc28975e921e5bc76d867bc0a777b6486e7fc636aa8",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Provision",
+      "commit": "78ca0db658fe6253d506916e36319e620476f809",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Provision/tar.gz/78ca0db658fe6253d506916e36319e620476f809",
+      "filename": "app-provision-78ca0db658fe6253d506916e36319e620476f809.tar.gz",
+      "bytes": 6018,
+      "sha256": "04aa78181d09706c45a0ea768bc904e3721a2a095158cef9179a817c032e08e9",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Screencast",
+      "commit": "674946716cfe1c9bd8a01e793a140d7e9559c91f",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Screencast/tar.gz/674946716cfe1c9bd8a01e793a140d7e9559c91f",
+      "filename": "app-screencast-674946716cfe1c9bd8a01e793a140d7e9559c91f.tar.gz",
+      "bytes": 61173,
+      "sha256": "70341c1db4563cabea80a81d5f04c4db6e938b10865f16091f5a5376916cccbe",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Settings",
+      "commit": "86ff4bfe103bdb38c4926374b2b5d47e69801acf",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Settings/tar.gz/86ff4bfe103bdb38c4926374b2b5d47e69801acf",
+      "filename": "app-settings-86ff4bfe103bdb38c4926374b2b5d47e69801acf.tar.gz",
+      "bytes": 18602418,
+      "sha256": "7de8ed21ea2230d67971bc30c645ac0e1382a17873526600f89d4f094245d3a4",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/SetupWizard",
+      "commit": "a936658827e1831a42c961f02dfd3fcf9c2b3835",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_SetupWizard/tar.gz/a936658827e1831a42c961f02dfd3fcf9c2b3835",
+      "filename": "app-setupwizard-a936658827e1831a42c961f02dfd3fcf9c2b3835.tar.gz",
+      "bytes": 300310,
+      "sha256": "c0aad05b50914db31e169554e97246317abc455c1f632d822642c46670be0b35",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/SoundRecorder",
+      "commit": "f645a528ff14baa92f3e1729cc234fcd014d462a",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_SoundRecorder/tar.gz/f645a528ff14baa92f3e1729cc234fcd014d462a",
+      "filename": "app-soundrecorder-f645a528ff14baa92f3e1729cc234fcd014d462a.tar.gz",
+      "bytes": 157526,
+      "sha256": "d08445b9d2cd319c4358b5b635a8d30a16e9260ef3450b4be22438ced41407fc",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Stk",
+      "commit": "fe9ec798875b3484e8b882ca3c4259c0cd1595a5",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Stk/tar.gz/fe9ec798875b3484e8b882ca3c4259c0cd1595a5",
+      "filename": "app-stk-fe9ec798875b3484e8b882ca3c4259c0cd1595a5.tar.gz",
+      "bytes": 93601,
+      "sha256": "7161aa2143b20f4580a78ceb60a2a06b558e4712b212310f6cb20d76dd291816",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Terminal",
+      "commit": "e083890d60f7e8a1d568dc2b09b856f9f0030c12",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Terminal/tar.gz/e083890d60f7e8a1d568dc2b09b856f9f0030c12",
+      "filename": "app-terminal-e083890d60f7e8a1d568dc2b09b856f9f0030c12.tar.gz",
+      "bytes": 46380,
+      "sha256": "d09f4feecaf0c54d1d73380a2beabb65ba62b404183c62c020fe168d2ef3ee46",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/ThemeChooser",
+      "commit": "754e85a841ab989660d1972cd20c9384e49f8c9c",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_ThemeChooser/tar.gz/754e85a841ab989660d1972cd20c9384e49f8c9c",
+      "filename": "app-themechooser-754e85a841ab989660d1972cd20c9384e49f8c9c.tar.gz",
+      "bytes": 3920945,
+      "sha256": "2a21da7bf3b90af615bb79a8a8c692759ab25a9faff7575e96fff82faf99374f",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/Trebuchet",
+      "commit": "7ed2356cbcae764ac112d9d3b3b9f15140cf3f9f",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_Trebuchet/tar.gz/7ed2356cbcae764ac112d9d3b3b9f15140cf3f9f",
+      "filename": "app-trebuchet-7ed2356cbcae764ac112d9d3b3b9f15140cf3f9f.tar.gz",
+      "bytes": 1957342,
+      "sha256": "2d1785e82669859bce4a1a0d90a481c1eda0a8590b4705682758e5108d8ecbd3",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/UnifiedEmail",
+      "commit": "9598ad6ae0157f82132356af135f7666887941bc",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_UnifiedEmail/tar.gz/9598ad6ae0157f82132356af135f7666887941bc",
+      "filename": "app-unifiedemail-9598ad6ae0157f82132356af135f7666887941bc.tar.gz",
+      "bytes": 3183508,
+      "sha256": "c051fa0197155fe60e6ac95da40bfa4f33e9138083aeabc88f4bb7438c1aec6a",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/apps/WallpaperPicker",
+      "commit": "859ddaad08a67f305e29ffe104de2cf8e3352a97",
+      "url": "https://codeload.github.com/LineageOS/android_packages_apps_WallpaperPicker/tar.gz/859ddaad08a67f305e29ffe104de2cf8e3352a97",
+      "filename": "app-wallpaperpicker-859ddaad08a67f305e29ffe104de2cf8e3352a97.tar.gz",
+      "bytes": 155305,
+      "sha256": "66f728b764d978b81d00570a6aa6f55744c2c8ec94b889e86d8dcbf411de0173",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/inputmethods/LatinIME",
+      "commit": "a7641aa096a3c8e3445d169ac13d8d2fe22449ff",
+      "url": "https://codeload.github.com/LineageOS/android_packages_inputmethods_LatinIME/tar.gz/a7641aa096a3c8e3445d169ac13d8d2fe22449ff",
+      "filename": "ime-latinime-a7641aa096a3c8e3445d169ac13d8d2fe22449ff.tar.gz",
+      "bytes": 48656163,
+      "sha256": "b63efcc3239a797902ccee7b0457365177c126e1bd69077d614a4c18c6f66b2a",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/providers/BookmarkProvider",
+      "commit": "b89b2441ca4c0b2a94369f3a89aa6db2baf6d54a",
+      "url": "https://codeload.github.com/LineageOS/android_packages_providers_BookmarkProvider/tar.gz/b89b2441ca4c0b2a94369f3a89aa6db2baf6d54a",
+      "filename": "provider-bookmarkprovider-b89b2441ca4c0b2a94369f3a89aa6db2baf6d54a.tar.gz",
+      "bytes": 15228,
+      "sha256": "c3e37521c69ed7c2d1272287b2b5c2a91da1451fdb3e20f2b85d66529eb71376",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/providers/CalendarProvider",
+      "commit": "2430c4d065aa2db52ece2b3b4543c3129059bddf",
+      "url": "https://codeload.github.com/LineageOS/android_packages_providers_CalendarProvider/tar.gz/2430c4d065aa2db52ece2b3b4543c3129059bddf",
+      "filename": "provider-calendarprovider-2430c4d065aa2db52ece2b3b4543c3129059bddf.tar.gz",
+      "bytes": 207767,
+      "sha256": "59ab0fa885a07ff837773e65ae5fe7a6a8148cf0add00ce1c65e02c8a9397eb9",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/providers/CallLogProvider",
+      "commit": "172f2af334d3c6ca27143d8fdb32bfb80bbf04d3",
+      "url": "https://codeload.github.com/LineageOS/android_packages_providers_CallLogProvider/tar.gz/172f2af334d3c6ca27143d8fdb32bfb80bbf04d3",
+      "filename": "provider-calllogprovider-172f2af334d3c6ca27143d8fdb32bfb80bbf04d3.tar.gz",
+      "bytes": 20024,
+      "sha256": "c0b591d1ca180e1214511e008cb34c9c960abe706ce42247db1e63e0e0e3e1f4",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/providers/ContactsProvider",
+      "commit": "656ad02db3dad741bdf93da4e3339b020db5c210",
+      "url": "https://codeload.github.com/LineageOS/android_packages_providers_ContactsProvider/tar.gz/656ad02db3dad741bdf93da4e3339b020db5c210",
+      "filename": "provider-contactsprovider-656ad02db3dad741bdf93da4e3339b020db5c210.tar.gz",
+      "bytes": 1648529,
+      "sha256": "a37001d3b1b976f92112e724e3cc9e4bc935b7f1343a5369e3e7337d18086de7",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/providers/DataUsageProvider",
+      "commit": "e6d9f38925c00e261634cc48cdb9433c0d136cdb",
+      "url": "https://codeload.github.com/LineageOS/android_packages_providers_DataUsageProvider/tar.gz/e6d9f38925c00e261634cc48cdb9433c0d136cdb",
+      "filename": "provider-datausageprovider-e6d9f38925c00e261634cc48cdb9433c0d136cdb.tar.gz",
+      "bytes": 71451,
+      "sha256": "f2a82c64f6af95c2bb596755b0053e2edfc0a5a48c0f908a16b41c66da8144d8",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/providers/DownloadProvider",
+      "commit": "3fd79386a26169ba4707cabbf984952e0d467579",
+      "url": "https://codeload.github.com/LineageOS/android_packages_providers_DownloadProvider/tar.gz/3fd79386a26169ba4707cabbf984952e0d467579",
+      "filename": "provider-downloadprovider-3fd79386a26169ba4707cabbf984952e0d467579.tar.gz",
+      "bytes": 364215,
+      "sha256": "8a375b0dbe6ecfa6d9ef13989ce1b7420bee008aeb376bfbe2d84d7ee413341a",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/providers/MediaProvider",
+      "commit": "cfa521b2252c5a4b1304fa4a8bd22df0693dcd0f",
+      "url": "https://codeload.github.com/LineageOS/android_packages_providers_MediaProvider/tar.gz/cfa521b2252c5a4b1304fa4a8bd22df0693dcd0f",
+      "filename": "provider-mediaprovider-cfa521b2252c5a4b1304fa4a8bd22df0693dcd0f.tar.gz",
+      "bytes": 2600568,
+      "sha256": "6d10656c6a386891fe7d5b86fac492e885b25b1bce8b917e902c845767652bc5",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/providers/PartnerBookmarksProvider",
+      "commit": "96d0a80af45923767baf449fc8c735c2f71d64ae",
+      "url": "https://codeload.github.com/LineageOS/android_packages_providers_PartnerBookmarksProvider/tar.gz/96d0a80af45923767baf449fc8c735c2f71d64ae",
+      "filename": "provider-partnerbookmarksprovider-96d0a80af45923767baf449fc8c735c2f71d64ae.tar.gz",
+      "bytes": 8118,
+      "sha256": "957e76bcad8e13f30b05b2910dc78e8f70ec6f107d9e4d48055125e0ac3eab71",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/providers/TelephonyProvider",
+      "commit": "c794dc964806f6fb6c74d4729d51c865fa491f7e",
+      "url": "https://codeload.github.com/LineageOS/android_packages_providers_TelephonyProvider/tar.gz/c794dc964806f6fb6c74d4729d51c865fa491f7e",
+      "filename": "provider-telephonyprovider-c794dc964806f6fb6c74d4729d51c865fa491f7e.tar.gz",
+      "bytes": 136965,
+      "sha256": "c3f298ba6ff4d3b78307e94b330195ebdd339b0b13a4e3cc99959cd17a230268",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/providers/ThemesProvider",
+      "commit": "56a15b5ff1240ddea8d5be8796e8dd031df23af2",
+      "url": "https://codeload.github.com/LineageOS/android_packages_providers_ThemesProvider/tar.gz/56a15b5ff1240ddea8d5be8796e8dd031df23af2",
+      "filename": "provider-themesprovider-56a15b5ff1240ddea8d5be8796e8dd031df23af2.tar.gz",
+      "bytes": 83198,
+      "sha256": "6bf5271be5f4f0cb1b665a15c4505795ab2b60da7528ba3b725cb18e552a3a40",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/providers/UserDictionaryProvider",
+      "commit": "b9aed21be4da798c896ff8ffdc8523aeb86b55ed",
+      "url": "https://codeload.github.com/LineageOS/android_packages_providers_UserDictionaryProvider/tar.gz/b9aed21be4da798c896ff8ffdc8523aeb86b55ed",
+      "filename": "provider-userdictionaryprovider-b9aed21be4da798c896ff8ffdc8523aeb86b55ed.tar.gz",
+      "bytes": 16766,
+      "sha256": "bc82a647fd1c9ea3a0c179bbb91e7cae513863909557bedb4a25fe8fd295b3f7",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/providers/WeatherProvider",
+      "commit": "c849c3807dcbad0444675b73f066f80c01a99f32",
+      "url": "https://codeload.github.com/LineageOS/android_packages_providers_WeatherProvider/tar.gz/c849c3807dcbad0444675b73f066f80c01a99f32",
+      "filename": "provider-weatherprovider-c849c3807dcbad0444675b73f066f80c01a99f32.tar.gz",
+      "bytes": 26010,
+      "sha256": "a35dbd08d5822338809f40f942b53d9de53679da2163cd2ee5a3ad13849727ad",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/screensavers/Basic",
+      "commit": "a3c24c4bb6d7dd2fac1d9661c838a22092af1603",
+      "url": "https://codeload.github.com/LineageOS/android_packages_screensavers_Basic/tar.gz/a3c24c4bb6d7dd2fac1d9661c838a22092af1603",
+      "filename": "pkg-basic-a3c24c4bb6d7dd2fac1d9661c838a22092af1603.tar.gz",
+      "bytes": 162568,
+      "sha256": "eaebb5687b278b91709bdb10d1b10e2ef5e3c0583457c214a87a91af917fea0e",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/screensavers/PhotoTable",
+      "commit": "b8c92896e6588a459b4ef5bc4b97e96201d06091",
+      "url": "https://codeload.github.com/LineageOS/android_packages_screensavers_PhotoTable/tar.gz/b8c92896e6588a459b4ef5bc4b97e96201d06091",
+      "filename": "pkg-phototable-b8c92896e6588a459b4ef5bc4b97e96201d06091.tar.gz",
+      "bytes": 440356,
+      "sha256": "f336a97de1b01774e8af51437047ca06d32b3858295a45d99ba244d9c26b0fc6",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/services/CMAudioService",
+      "commit": "570ba851a34121e3567c4c1c000716937463b909",
+      "url": "https://codeload.github.com/LineageOS/android_packages_services_CMAudioService/tar.gz/570ba851a34121e3567c4c1c000716937463b909",
+      "filename": "svc-cmaudioservice-570ba851a34121e3567c4c1c000716937463b909.tar.gz",
+      "bytes": 52325,
+      "sha256": "39a0b5e87bb5b0f18e522606217bac9f4ddab2e1cdd01dd3db21b07967ccba04",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/services/LiveLockScreenService",
+      "commit": "0b690b2f8a31f17957429a66613ad76ae479f783",
+      "url": "https://codeload.github.com/LineageOS/android_packages_services_LiveLockScreenService/tar.gz/0b690b2f8a31f17957429a66613ad76ae479f783",
+      "filename": "svc-livelockscreenservice-0b690b2f8a31f17957429a66613ad76ae479f783.tar.gz",
+      "bytes": 47379,
+      "sha256": "351bcf15e6cd073b5010e4b6ea7f45608263bcafd002ca14fb941433b58fe36a",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/services/Mms",
+      "commit": "ff0bb1b96aa1261fb961e788a20a0a72acd74815",
+      "url": "https://codeload.github.com/LineageOS/android_packages_services_Mms/tar.gz/ff0bb1b96aa1261fb961e788a20a0a72acd74815",
+      "filename": "svc-mms-ff0bb1b96aa1261fb961e788a20a0a72acd74815.tar.gz",
+      "bytes": 52098,
+      "sha256": "0d7f33c453c94efbacc597966094be776b2c1bc2a1deafc67ac49b3fc737d135",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/services/Telecomm",
+      "commit": "0341d94addc17b41226ac3a2ecab95d7ddf7ee5d",
+      "url": "https://codeload.github.com/LineageOS/android_packages_services_Telecomm/tar.gz/0341d94addc17b41226ac3a2ecab95d7ddf7ee5d",
+      "filename": "svc-telecomm-0341d94addc17b41226ac3a2ecab95d7ddf7ee5d.tar.gz",
+      "bytes": 2188577,
+      "sha256": "53eca6f4c1f9d4aff8f10473d2e8affef8d0e484b64abe0432556add0dde1a40",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/services/Telephony",
+      "commit": "12e7bf5d64bda2f534290a407897083205215a15",
+      "url": "https://codeload.github.com/LineageOS/android_packages_services_Telephony/tar.gz/12e7bf5d64bda2f534290a407897083205215a15",
+      "filename": "svc-telephony-12e7bf5d64bda2f534290a407897083205215a15.tar.gz",
+      "bytes": 2611364,
+      "sha256": "0d47f5017fa69107a8b05153a2037add2dcaeca59af9c6e2c87290a4a855a353",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/services/ThemeManagerService",
+      "commit": "1dc3aa69f6e002b546c9d1407cf6447d160a4110",
+      "url": "https://codeload.github.com/LineageOS/android_packages_services_ThemeManagerService/tar.gz/1dc3aa69f6e002b546c9d1407cf6447d160a4110",
+      "filename": "svc-thememanagerservice-1dc3aa69f6e002b546c9d1407cf6447d160a4110.tar.gz",
+      "bytes": 56522,
+      "sha256": "7c5d4aad28a864313e87291789475d7df0f7698ad4621712026b8dc25ff3a64a",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/services/WeatherService",
+      "commit": "7b7974e4c4f756e0689bfc6f7d8394b3f4a1c5e2",
+      "url": "https://codeload.github.com/LineageOS/android_packages_services_WeatherService/tar.gz/7b7974e4c4f756e0689bfc6f7d8394b3f4a1c5e2",
+      "filename": "svc-weatherservice-7b7974e4c4f756e0689bfc6f7d8394b3f4a1c5e2.tar.gz",
+      "bytes": 54555,
+      "sha256": "b9d3a9c0e14f6be1bb376c5eb8b5d651a35676a436d4b738370d06601002e0ac",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/themes/HexoLibre",
+      "commit": "7a26b56c6100808b99e559b7860d9e1965bda0a3",
+      "url": "https://codeload.github.com/LineageOS/android_packages_themes_HexoLibre/tar.gz/7a26b56c6100808b99e559b7860d9e1965bda0a3",
+      "filename": "pkg-hexolibre-7a26b56c6100808b99e559b7860d9e1965bda0a3.tar.gz",
+      "bytes": 12429199,
+      "sha256": "83174b922a58facc629af9b65b6d9f2f1bde6b7481e03db31c9edfb3637aec5a",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/wallpapers/Basic",
+      "commit": "965a0e24679d9dff4744674fbff67d853c28fdcc",
+      "url": "https://codeload.github.com/LineageOS/android_packages_wallpapers_Basic/tar.gz/965a0e24679d9dff4744674fbff67d853c28fdcc",
+      "filename": "wallpaper-basic-965a0e24679d9dff4744674fbff67d853c28fdcc.tar.gz",
+      "bytes": 2561842,
+      "sha256": "eb48f7bf40c8d583b74110080b0d72a6279b631620f119f6f6b6d1764b480ccf",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/wallpapers/Galaxy4",
+      "commit": "658da6ef3bd99eebd8246e9ce3a75a4c62c76185",
+      "url": "https://codeload.github.com/LineageOS/android_packages_wallpapers_Galaxy4/tar.gz/658da6ef3bd99eebd8246e9ce3a75a4c62c76185",
+      "filename": "wallpaper-galaxy4-658da6ef3bd99eebd8246e9ce3a75a4c62c76185.tar.gz",
+      "bytes": 294766,
+      "sha256": "f7284a76cc3421585a1ceb22c6571743f6532cf38de613cbaeb8f13ac2be4e3d",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/wallpapers/HoloSpiral",
+      "commit": "d37146a5e3d8fb2e1c980fa6d5d9557e308902e9",
+      "url": "https://codeload.github.com/LineageOS/android_packages_wallpapers_HoloSpiral/tar.gz/d37146a5e3d8fb2e1c980fa6d5d9557e308902e9",
+      "filename": "wallpaper-holospiral-d37146a5e3d8fb2e1c980fa6d5d9557e308902e9.tar.gz",
+      "bytes": 98525,
+      "sha256": "4f818fa1259530af60acedde5f45a713093b220bb13ba3177e6f70bfa9be36ea",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/wallpapers/LivePicker",
+      "commit": "9f3b57f63b1a2c704b88767366df3934dde05ee3",
+      "url": "https://codeload.github.com/LineageOS/android_packages_wallpapers_LivePicker/tar.gz/9f3b57f63b1a2c704b88767366df3934dde05ee3",
+      "filename": "wallpaper-livepicker-9f3b57f63b1a2c704b88767366df3934dde05ee3.tar.gz",
+      "bytes": 329672,
+      "sha256": "bec2ed0dae1ea18fa1895a27d5f2eda2208106f5fe76a870c618bb64b6827e60",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/wallpapers/MagicSmoke",
+      "commit": "46957b79b919666acd100758727acd09f170a1ed",
+      "url": "https://codeload.github.com/LineageOS/android_packages_wallpapers_MagicSmoke/tar.gz/46957b79b919666acd100758727acd09f170a1ed",
+      "filename": "wallpaper-magicsmoke-46957b79b919666acd100758727acd09f170a1ed.tar.gz",
+      "bytes": 269047,
+      "sha256": "ba31f7fd29841323af8f579caea33369274dc4bcd82c5b343729de9cda1775c5",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/wallpapers/NoiseField",
+      "commit": "0440cbe8d9514f0a4ae2cf467d8740cad9957789",
+      "url": "https://codeload.github.com/LineageOS/android_packages_wallpapers_NoiseField/tar.gz/0440cbe8d9514f0a4ae2cf467d8740cad9957789",
+      "filename": "wallpaper-noisefield-0440cbe8d9514f0a4ae2cf467d8740cad9957789.tar.gz",
+      "bytes": 97890,
+      "sha256": "661a2de0551d4dcc3c5078a0625fc6233bbde50175217f544aeec78c6c160349",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/wallpapers/PhaseBeam",
+      "commit": "d8c890a9b947c9c26670ea1efc3822bde3570514",
+      "url": "https://codeload.github.com/LineageOS/android_packages_wallpapers_PhaseBeam/tar.gz/d8c890a9b947c9c26670ea1efc3822bde3570514",
+      "filename": "wallpaper-phasebeam-d8c890a9b947c9c26670ea1efc3822bde3570514.tar.gz",
+      "bytes": 111741,
+      "sha256": "c81ba5d08cf516ad00126df38074cbdcdbc28243db1d237614a2cee1cdd6f959",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "packages/wallpapers/PhotoPhase",
+      "commit": "56d4559b37b5f9faa1bf7cce49bea57154f228e3",
+      "url": "https://codeload.github.com/LineageOS/android_packages_wallpapers_PhotoPhase/tar.gz/56d4559b37b5f9faa1bf7cce49bea57154f228e3",
+      "filename": "wallpaper-photophase-56d4559b37b5f9faa1bf7cce49bea57154f228e3.tar.gz",
+      "bytes": 663215,
+      "sha256": "108351af93c67c15f0e4b80519d0a3c6b7be5ee57d64295a8f7a04631f0e74a7",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "prebuilts/clang/linux-x86/host/3.6",
+      "commit": "95af4fa4778f2a58b631388d90c02a877b4d9be3",
+      "url": "https://android.googlesource.com/platform/prebuilts/clang/linux-x86/host/3.6/+archive/95af4fa4778f2a58b631388d90c02a877b4d9be3.tar.gz",
+      "filename": "3-6-95af4fa4778f2a58b631388d90c02a877b4d9be3.tar.gz",
+      "bytes": 24943183,
+      "sha256": "b5b22347e86a4391cb572b693b030fb12c37b0e2275ac0e03bdf91c6c88d783b",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "prebuilts/cmsdk",
+      "commit": "755b2245ebe8e65177615966dc45964365718519",
+      "url": "https://codeload.github.com/LineageOS/android_prebuilts_cmsdk/tar.gz/755b2245ebe8e65177615966dc45964365718519",
+      "filename": "prebuilt-cmsdk-755b2245ebe8e65177615966dc45964365718519.tar.gz",
+      "bytes": 28590902,
+      "sha256": "527bbcf26a8c38f522aa318527dd42595797fcf417a8259df6143c437aab7b3e",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "prebuilts/devtools",
+      "commit": "d7638b6496f75e896badacddb40a9dd018553bfc",
+      "url": "https://android.googlesource.com/platform/prebuilts/devtools/+archive/d7638b6496f75e896badacddb40a9dd018553bfc.tar.gz",
+      "filename": "prebuilt-devtools-d7638b6496f75e896badacddb40a9dd018553bfc.tar.gz",
+      "bytes": 34755605,
+      "sha256": "a0de4770b8b2f5e58303a649640d36077d85ccb1c2b72e3a9c817e8e96b2ed1a",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9",
+      "commit": "a0cb3720e4047bade36f8cfac84ea94715313a89",
+      "url": "https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9/+archive/a0cb3720e4047bade36f8cfac84ea94715313a89.tar.gz",
+      "filename": "arm32-gcc-a0cb3720e4047bade36f8cfac84ea94715313a89.tar.gz",
+      "bytes": 38687192,
+      "sha256": "0fad4866895648e271da8c7d756b244d7ac7a8138afebc7d20462d5a385f647d",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.15-4.8",
+      "commit": "f61a459478cdc31e8aae22a182cdbf814ba08012",
+      "url": "https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.15-4.8/+archive/f61a459478cdc31e8aae22a182cdbf814ba08012.tar.gz",
+      "filename": "host-gcc-f61a459478cdc31e8aae22a182cdbf814ba08012.tar.gz",
+      "bytes": 82630448,
+      "sha256": "1e80ab734ae51f8e01f1bda71253a12441a7a73dcb2fc2beb1b495b2717a135a",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "prebuilts/misc/common/swig",
+      "commit": "a2e2cb8e9620c3c926d5a5f22362b9b86ae070f0",
+      "url": "https://android.googlesource.com/platform/prebuilts/misc/+archive/a2e2cb8e9620c3c926d5a5f22362b9b86ae070f0/common/swig.tar.gz",
+      "filename": "misc-swig-common-a2e2cb8e9620c3c926d5a5f22362b9b86ae070f0.tar.gz",
+      "bytes": 503711,
+      "sha256": "a1447eb30c814a8702079dbe1279ccc36a0f734354bb7a2e87f3c402990db0d0",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "prebuilts/misc/linux-x86",
+      "commit": "a2e2cb8e9620c3c926d5a5f22362b9b86ae070f0",
+      "url": "https://android.googlesource.com/platform/prebuilts/misc/+archive/a2e2cb8e9620c3c926d5a5f22362b9b86ae070f0/linux-x86.tar.gz",
+      "filename": "misc-linux-a2e2cb8e9620c3c926d5a5f22362b9b86ae070f0.tar.gz",
+      "bytes": 26876772,
+      "sha256": "0ce76c4fa89146d844b33e5685b76e20cab4c116d2771658bd5b68defd479537",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "prebuilts/misc/linux-x86_64/swig",
+      "commit": "a2e2cb8e9620c3c926d5a5f22362b9b86ae070f0",
+      "url": "https://android.googlesource.com/platform/prebuilts/misc/+archive/a2e2cb8e9620c3c926d5a5f22362b9b86ae070f0/linux-x86_64/swig.tar.gz",
+      "filename": "misc-swig-linux64-a2e2cb8e9620c3c926d5a5f22362b9b86ae070f0.tar.gz",
+      "bytes": 1719782,
+      "sha256": "6515a76acdd30574b82ead9161725c2bea3535d9e2f4b316634d75e2fcf1f566",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "prebuilts/ndk",
+      "commit": "ed603f9b7893442321e50d96bf226c27da1c279a",
+      "url": "https://android.googlesource.com/platform/prebuilts/ndk/+archive/ed603f9b7893442321e50d96bf226c27da1c279a.tar.gz",
+      "filename": "ndk-ed603f9b7893442321e50d96bf226c27da1c279a.tar.gz",
+      "bytes": 288912897,
+      "sha256": "41e6e75a7aa5de81b17cd1c0767fbe52d280bc9b78f93dfd8f07cdb7fd549393",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "prebuilts/qemu-kernel/arm",
+      "commit": "162077fe89aed155499d7d56383a04d40c92d483",
+      "url": "https://android.googlesource.com/platform/prebuilts/qemu-kernel/+archive/162077fe89aed155499d7d56383a04d40c92d483/arm.tar.gz",
+      "filename": "prebuilt-arm-162077fe89aed155499d7d56383a04d40c92d483.tar.gz",
+      "bytes": 17214401,
+      "sha256": "084a45dae5df4d140672fc62a4de0492301cf67d3a383c4399084032ec926374",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "prebuilts/sdk",
+      "commit": "a5bb76a8bf43f9a0a0c22c6c68df66d489d17d70",
+      "url": "https://android.googlesource.com/platform/prebuilts/sdk/+archive/a5bb76a8bf43f9a0a0c22c6c68df66d489d17d70.tar.gz",
+      "filename": "sdk-a5bb76a8bf43f9a0a0c22c6c68df66d489d17d70.tar.gz",
+      "bytes": 314123834,
+      "sha256": "b518eedf1dcfd2265851ee253dd74d59b519350796c63fd7717c0f83e3565ad6",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "prebuilts/tools/common/asm-tools",
+      "commit": "b15d7ade80fd69fb2fb7de61abfd9f1afce91c44",
+      "url": "https://android.googlesource.com/platform/prebuilts/tools/+archive/b15d7ade80fd69fb2fb7de61abfd9f1afce91c44/common/asm-tools.tar.gz",
+      "filename": "asm-tools-b15d7ade80fd69fb2fb7de61abfd9f1afce91c44.tar.gz",
+      "bytes": 1213260,
+      "sha256": "35e65d9d36083ecbd583326cd862c71498c42f2d6a25a6dd1b95cba05713a742",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "prebuilts/tools/common/guava-tools",
+      "commit": "b15d7ade80fd69fb2fb7de61abfd9f1afce91c44",
+      "url": "https://android.googlesource.com/platform/prebuilts/tools/+archive/b15d7ade80fd69fb2fb7de61abfd9f1afce91c44/common/guava-tools.tar.gz",
+      "filename": "guava-tools-b15d7ade80fd69fb2fb7de61abfd9f1afce91c44.tar.gz",
+      "bytes": 2705996,
+      "sha256": "b6d21e2ee5924135e43afa5f58faa64b8aa5f18d9e32a6a7fc61c471baceecdf",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "system/bt",
+      "commit": "ad7555c9d783be7e360de0edf114f3da8da70b5f",
+      "url": "https://codeload.github.com/LineageOS/android_system_bt/tar.gz/ad7555c9d783be7e360de0edf114f3da8da70b5f",
+      "filename": "sys-bt-ad7555c9d783be7e360de0edf114f3da8da70b5f.tar.gz",
+      "bytes": 2114872,
+      "sha256": "5f76509e8723fb043c096fa0a3fb941fb337744c93b64662e59ff79e59fbdf42",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "system/core",
+      "commit": "b4d2495b2bfbe47341cbbe43008ade12d61bee4a",
+      "url": "https://codeload.github.com/LineageOS/android_system_core/tar.gz/b4d2495b2bfbe47341cbbe43008ade12d61bee4a",
+      "filename": "android_system_core-b4d2495b2bfbe47341cbbe43008ade12d61bee4a.tar.gz",
+      "bytes": 1293739,
+      "sha256": "ce0d51a4c2018ec7d54d9ebd6c977f11b1fba472dd108c00bd3fe1d0b192e024",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "system/extras",
+      "commit": "0d598afe878adff21637d2673a07a7280c7151c5",
+      "url": "https://codeload.github.com/LineageOS/android_system_extras/tar.gz/0d598afe878adff21637d2673a07a7280c7151c5",
+      "filename": "system-extras-0d598afe878adff21637d2673a07a7280c7151c5.tar.gz",
+      "bytes": 667039,
+      "sha256": "d78e1cc9c82bbead29eea0612a60f1818ceaf3964bef30e3058b9a35e565d51f",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "system/gatekeeper",
+      "commit": "e547f93b0089f12c78d33b83e5f49fdb0e0c85bc",
+      "url": "https://android.googlesource.com/platform/system/gatekeeper/+archive/e547f93b0089f12c78d33b83e5f49fdb0e0c85bc.tar.gz",
+      "filename": "sys-gatekeeper-e547f93b0089f12c78d33b83e5f49fdb0e0c85bc.tar.gz",
+      "bytes": 12384,
+      "sha256": "51c89e64c004146daec891ffeb1958d1fa543e1ebf09defe37d47232254f2000",
+      "strip_top_level": false,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "system/keymaster",
+      "commit": "dc06a0f1f26ff5431d13c544b0603c32d97ba2e9",
+      "url": "https://codeload.github.com/LineageOS/android_system_keymaster/tar.gz/dc06a0f1f26ff5431d13c544b0603c32d97ba2e9",
+      "filename": "sys-keymaster-dc06a0f1f26ff5431d13c544b0603c32d97ba2e9.tar.gz",
+      "bytes": 154049,
+      "sha256": "a6852d73c0b57d4bf81d95f1adbe4f99ed6425d480d324674b9a42dfc30c0476",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "system/media",
+      "commit": "de9bc5de2297b636c3841f981ae07e61840a55c9",
+      "url": "https://codeload.github.com/LineageOS/android_system_media/tar.gz/de9bc5de2297b636c3841f981ae07e61840a55c9",
+      "filename": "system-media-de9bc5de2297b636c3841f981ae07e61840a55c9.tar.gz",
+      "bytes": 658222,
+      "sha256": "8273e047e48bceaedd38611a144e482c613aa8290a3a638928539dbe84ccd055",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "system/netd",
+      "commit": "a178f137f9ab96f79b9c676983036b0c2143b61e",
+      "url": "https://codeload.github.com/LineageOS/android_system_netd/tar.gz/a178f137f9ab96f79b9c676983036b0c2143b61e",
+      "filename": "sys-netd-a178f137f9ab96f79b9c676983036b0c2143b61e.tar.gz",
+      "bytes": 92979,
+      "sha256": "fcd1552556099e99aef04d6a7f9f45fd872b3388ed88a63dd71cb000e8903190",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "system/security",
+      "commit": "6b8a2a31177c7baeabe9a05afb72cdd411698598",
+      "url": "https://codeload.github.com/LineageOS/android_system_security/tar.gz/6b8a2a31177c7baeabe9a05afb72cdd411698598",
+      "filename": "sys-security-6b8a2a31177c7baeabe9a05afb72cdd411698598.tar.gz",
+      "bytes": 61904,
+      "sha256": "054e95958d97de28a2b8d7c646bc27f9a6dcc211d510969197044132df24c1ea",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "system/vold",
+      "commit": "1674b6b7976c2faadf87ea6672c8172ff26d4571",
+      "url": "https://codeload.github.com/LineageOS/android_system_vold/tar.gz/1674b6b7976c2faadf87ea6672c8172ff26d4571",
+      "filename": "sys-vold-1674b6b7976c2faadf87ea6672c8172ff26d4571.tar.gz",
+      "bytes": 121266,
+      "sha256": "69594c6b307e85404e684a44df0a525b0bcc9d42a924d95f8e6966144b88ebfe",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "vendor/cm",
+      "commit": "bfd402272d099c98736cfcd72251765dc078f129",
+      "url": "https://codeload.github.com/LineageOS/android_vendor_cm/tar.gz/bfd402272d099c98736cfcd72251765dc078f129",
+      "filename": "vendor-cm-bfd402272d099c98736cfcd72251765dc078f129.tar.gz",
+      "bytes": 33340045,
+      "sha256": "7c8f9ffa31fba34d45039c3f9819da70f3cf842dbe289651d4cb7381b917ec00",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "vendor/cmsdk",
+      "commit": "f4466c5b426ae20e8821275b8f7467ea1a82c982",
+      "url": "https://codeload.github.com/LineageOS/cm_platform_sdk/tar.gz/f4466c5b426ae20e8821275b8f7467ea1a82c982",
+      "filename": "cmsdk-f4466c5b426ae20e8821275b8f7467ea1a82c982.tar.gz",
+      "bytes": 774214,
+      "sha256": "fabb06a82015d111bb864c1096e2491a906ef3b9eca0bac5463b2fdb41d5cbff",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    },
+    {
+      "target_path": "vendor/qcom/opensource/dpm",
+      "commit": "070a9ec1127b42da4a4c58bd865ba64b8730d9e3",
+      "url": "https://codeload.github.com/LineageOS/android_vendor_qcom_opensource_dpm/tar.gz/070a9ec1127b42da4a4c58bd865ba64b8730d9e3",
+      "filename": "vendor-dpm-070a9ec1127b42da4a4c58bd865ba64b8730d9e3.tar.gz",
+      "bytes": 1489,
+      "sha256": "2110c8e6ec8bef32c99ce50fa22bc95610937e8fd1842ddf7173b2fce232b20f",
+      "strip_top_level": true,
+      "source_mode": "fixed-commit source archive; not a Git checkout"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+add_lunch_combo r7t_ramdisk-eng
+add_lunch_combo cm_R7t-userdebug

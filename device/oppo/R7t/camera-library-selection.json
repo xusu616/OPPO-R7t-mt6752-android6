@@ -1,0 +1,24 @@
+{
+  "phase": 5,
+  "base_phase": 4,
+  "base_device_files": 197,
+  "recipe": {
+    "path": "full-product-audit/phase5-camera/recipe.json",
+    "sha256": "b0380c90423157c1651d4b88c1ed14b9490fdf2edb7ef71413b723a58cd1fbef"
+  },
+  "acceptance_path": "full-product-audit/phase5-camera/camera-owner-acceptance.json",
+  "modified_install_paths": [
+    "system/lib/libcam.utils.sensorlistener.so",
+    "system/lib/libgui_ext.so",
+    "system/lib/libmmsdkservice.feature.so",
+    "system/lib64/libcam.utils.sensorlistener.so",
+    "system/lib64/libgui_ext.so",
+    "system/lib64/libmmsdkservice.feature.so"
+  ],
+  "new_install_paths": [
+    "system/lib/libcam_r7t_legacy_bridge.so",
+    "system/lib64/libcam_r7t_legacy_bridge.so"
+  ],
+  "runtime_tested": false,
+  "device_operations": "none"
+}

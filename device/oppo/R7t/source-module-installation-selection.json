@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "phase": 7,
+  "base_phase": 6,
+  "source_modules": [
+    "libion",
+    "libtinycompress",
+    "libtinyalsa"
+  ],
+  "product_selection_file": "compat/components.mk",
+  "product_packages": [
+    "asec_helper",
+    "libion",
+    "libtinycompress",
+    "libtinyalsa"
+  ],
+  "base_components_sha256": "413d6c82b382b4a92f7ded3903cf6d9364ecdf44a8ff65e6f368f028bf62dae2",
+  "selected_components_sha256": "16e33a3546045b49145b00810ead317030fb0b3d0976852e86832540ee85c0d0",
+  "module_multilib": "both",
+  "product_selection_suffix": null,
+  "module_multilib_rule": "build/core/shared_library.mk:4-7 defaults shared libraries to both",
+  "product_selection_rule": "build/core/main.mk:648-660 adds both variants for unsuffixed names",
+  "source_archives": {
+    "build": {
+      "commit": "6790849aa542d63814e87bc2f5d64fab4c8ff94b",
+      "path": "rootdir-ownership-audit/source-inputs/archives/build-6790849aa542d63814e87bc2f5d64fab4c8ff94b.tar.gz",
+      "sha256": "c9f0eecd75b2d32907cf8d2a52bd5dab7cadb572b2e3f71dd3c37b605a2805f7"
+    },
+    "system/core": {
+      "commit": "b4d2495b2bfbe47341cbbe43008ade12d61bee4a",
+      "path": "rootdir-ownership-audit/source-inputs/archives/android_system_core-b4d2495b2bfbe47341cbbe43008ade12d61bee4a.tar.gz",
+      "sha256": "ce0d51a4c2018ec7d54d9ebd6c977f11b1fba472dd108c00bd3fe1d0b192e024"
+    },
+    "external/tinycompress": {
+      "commit": "fdaf3e1660ee28900ecd34ed7ccc90a187858f37",
+      "path": "phase7-needed-modules/source-inputs/archives/tinycompress-fdaf3e1660ee28900ecd34ed7ccc90a187858f37.tar.gz",
+      "sha256": "88ad181820bfe914c8b529552d8eddf9d3d4ada967f04c82597eac634bb75de8"
+    },
+    "external/tinyalsa": {
+      "commit": "d477bf7d9ca2920bbf9e2cf1a7eb8cba56634596",
+      "path": "phase7-needed-modules/source-inputs/archives/tinyalsa-d477bf7d9ca2920bbf9e2cf1a7eb8cba56634596.tar.gz",
+      "sha256": "3d721c558f0ada972cf2e87b437abc86506fc41d6526c2b47876d2270270fdc4"
+    }
+  },
+  "source_make_sha256": {
+    "build/core/base_rules.mk": "645805a2c4ead0e7519508e9e1abae6c104ea8e7bbabdb36ab68d35d713eb90b",
+    "build/core/config.mk": "a91741d878373261f2a56220782ef9ce7f712c1e72c583a0ead7f988f3b786fd",
+    "build/core/main.mk": "d0e667f95775a85a5ee6908dcabc52bdff69c3003f8d06e9025ee5fba06a3658",
+    "build/core/module_arch_supported.mk": "bc4c76ae911348a7222b239232f23eb8f68728570e02299c53f38da176d19709",
+    "build/core/multilib.mk": "cf346271bf089b991926a63139b156d24e3ea4a2d4d06c29463ccb15c9562291",
+    "build/core/shared_library.mk": "83068bf44ca1dbeb6eced6877359078bb79ceba85fb2c91573049c32a9136c61",
+    "external/tinyalsa/Android.mk": "d7cbbbd5eb67f8ee2f161750e70d1ddc0aedfcdc38a864e9696e765772d624d8",
+    "external/tinyalsa/Android.mk.accepted": "0ef4b721a7a48d70e625a660211538423a0a0250ec3656fcc0beb1bc7b0c417a",
+    "external/tinycompress/Android.mk": "53412f2cdf4671733a22d0d71a69c21e8952e9b6ec93b261f5cd597921c26c8d",
+    "system/core/libion/Android.mk": "5ef5561862bdecdd4600aba13b0dbddf2e6b57133e3659188e019d4c06e5a9f2"
+  },
+  "expected_installed_files": [
+    "system/lib/libion.so",
+    "system/lib/libtinycompress.so",
+    "system/lib/libtinyalsa.so",
+    "system/lib64/libion.so",
+    "system/lib64/libtinycompress.so",
+    "system/lib64/libtinyalsa.so"
+  ],
+  "vendor_and_camera_selection_unchanged": true,
+  "platform_rootdir_selection_unchanged": true,
+  "source_module_rules_changed": false,
+  "existing_tinyalsa_header_adaptation_preserved": true,
+  "runtime_tested": false,
+  "device_operations": "none"
+}

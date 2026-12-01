@@ -1,0 +1,13 @@
+{
+  "phase": 3,
+  "kernel_kind": "15011 source kernel with Android M old-ABI XPERMS backport",
+  "source_image_sha256": "fa4c87d867533644c31e054719141c58111cfba369df0e40f75140ac71abd24b",
+  "kernel_config_sha256": "154d9d50786686fa44d22c54df69cbb8518fe16c7419813fc4ab368e71ffdfc0",
+  "c01_template_kernel_sha256": "6110ba948388e73a425a8d5765bd9a6ff8f99f67e865557b6cf756323ed18547",
+  "packed_kernel_sha256": "3051a7565afccaa84fb8d1055aa309d0b1b644beba1d6c74ff1137a4f78a780e",
+  "packed_kernel_bytes": 6614056,
+  "prebuilt_kernel": "prebuilt/kernel-xperms-packed",
+  "policy_version": 30,
+  "probe_policy_version": 29,
+  "scope": "Static kernel and policy pairing. Real-device boot and policy loading remain untested."
+}

@@ -1,0 +1,21 @@
+{
+  "phase": 4,
+  "source_modules": [
+    "libtinyxml",
+    "libnl",
+    "libcurl"
+  ],
+  "replaced_copy_paths": [
+    "lib/libcurl.so",
+    "lib/libtinyxml.so",
+    "lib64/libcurl.so",
+    "lib64/libnl.so",
+    "lib64/libtinyxml.so"
+  ],
+  "acceptance_sha256": "5b60a3dcf20d663d96c5ae98301c00793ecb1a5e4527f2a9f1a8e0bc658c985a",
+  "original_vendor_mk_sha256": "1252367166e5edeeaf953dd4e59292518466d46063dbe5ebd9fe47ae1d7ffa3c",
+  "installed_vendor_mk_sha256": "edb8964dde2bb4703ad6e00538a50336d5a6c5a2dfbfae6ca924a91b3c87b5fd",
+  "original_proprietary_file_count": 305,
+  "remaining_copy_file_count": 300,
+  "scope": "Source libraries own five installation paths; all 305 original C.01 files remain preserved. Hardware behavior is untested."
+}
