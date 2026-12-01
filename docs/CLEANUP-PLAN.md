@@ -1,21 +1,31 @@
-# 本地清理候选（等待机主确认）
+# 本地清理记录（2026-12-01 已执行）
 
-发布和下载核验完成前不删除。以下是明确的 R7t 主机目录，不包含其他学习项目、游戏、WSL 发行版或手机数据。容量来自本次 `du`，不是删除后必然返还的宿主空间；WSL VHDX 还可能需要另行压缩，不能因此注销整个发行版。
+公开发布及下载 SHA-256 验收完成、机主明确确认清单后，已删除下列 7 个 Linux 构建输出/重复工作目录和 5 个 Windows 旧分块。执行前逐项核对最终绝对路径、符号链接/重解析点、挂载点及活动构建进程。没有扩大清理范围。
 
-| 精确目录 | 大致容量 | 删除影响及保留前提 |
-| --- | ---: | --- |
-| `/home/xvsu/oppo-r7t-cm13-probe/out-full` | 36 GiB | 丢失增量编译输出和调试符号；历史镜像已另存 Release，关键审核证据已交接。原始调试输出不全部发布，需重新编译才能再调试。 |
-| `/home/xvsu/oppo-r7t-cm13-probe/out` | 368 MiB | 旧输出，可从交接源和环境重建。 |
-| `/home/xvsu/oppo-r7t-cm13-probe/out-policy30` | 54 MiB | 策略输出，固定输入与历史审核已保留。 |
-| `/home/xvsu/oppo-r7t-cm13-probe/out-ramdisk30` | 356 MiB | 旧 ramdisk 输出，固定输入与审核已保留。 |
-| `/home/xvsu/r7t-final-verification-20261130-build2` | 14 GiB | 旧包重复展开及镜像验收工作副本；须确认镜像、验收记录均在已核验 Release。 |
-| `/home/xvsu/r7t-kernel-xperms-20261130/out` | 2.5 GiB | 内核对象与调试文件；完整源/config 和选定内核已保留，可重编。 |
-| `/home/xvsu/r7t-handoff-restore-20261201` | 13.27 GiB | 本次新目录恢复和模块检查副本，验收报告归档后可删除。 |
+| 精确 Linux 目录 | 删除前分配字节数 | 容量 | 结果 |
+| --- | ---: | ---: | --- |
+| `/home/xvsu/oppo-r7t-cm13-probe/out-full` | 37,858,349,056 | 35.26 GiB | 已删除 |
+| `/home/xvsu/oppo-r7t-cm13-probe/out` | 385,351,680 | 0.36 GiB | 已删除 |
+| `/home/xvsu/oppo-r7t-cm13-probe/out-policy30` | 56,442,880 | 0.05 GiB | 已删除 |
+| `/home/xvsu/oppo-r7t-cm13-probe/out-ramdisk30` | 373,178,368 | 0.35 GiB | 已删除 |
+| `/home/xvsu/r7t-final-verification-20261130-build2` | 14,683,832,320 | 13.68 GiB | 已删除 |
+| `/home/xvsu/r7t-kernel-xperms-20261130/out` | 2,673,668,096 | 2.49 GiB | 已删除 |
+| `/home/xvsu/r7t-handoff-restore-20261201` | 14,243,270,656 | 13.27 GiB | 已删除 |
 
-另有发布过程中生成的旧 `r7t-build5-artifacts.tar.gz.part*`（约 3.8 GB），已被最终 `r7t-build5-artifacts-v2` 替代。只删除 manifest 不引用的旧分块，保留 v2 以及下载/发布验收清单。
+Linux 合计删除 **70,274,093,056 字节（65.45 GiB）**，该文件系统可用空间实际增加同等字节数。`out-full` 等增量构建输出及部分未公开调试符号已清除，再次调试需要重编。
 
-原 `D:/ROM-work/OPPO-R7t`、已适配源树、交接包和最低限度证据暂时保留。`device-private/readonly-20261130*` 下的原手机分区备份以及用户其他 ROM 备份必须保留；它们未公开上传，不得随研究缓存删除。认证/keyring/SSH 文件也不属于清理范围。
+Windows 仅删除 `assets/` 下旧版 `r7t-build5-artifacts.tar.gz.part000`、`part001`、`part002`、`part003`、`part004`，合计 **3,766,034,319 字节（3.51 GiB）**。这些文件不被最终 `BUNDLES.json` 引用，已由 `r7t-build5-artifacts-v2` 替代。旧 tree manifest 不在删除清单内，仍保留。
 
-这份文档是候选清单，未表示已执行删除。机主确认具体范围后，再检查每个最终绝对路径并执行原生文件操作。
+总清理量为 **74,040,127,375 字节（68.96 GiB）**。这是删除文件的容量统计，不能理解为 Windows 宿主盘立即返还了全部空间：
 
-2026-12-01 只读复测：Linux 候选合计约 65.45 GiB，旧非 v2 分块另约 3.51 GiB，总计约 68.96 GiB。上述主目录合计使用量以 `du` 为依据，执行前必须逐项核对最终路径；尚未删除。
+- C 盘删除旧分块后，可用空间增加约 3.51 GiB，测得剩余约 16.86 GiB。
+- 65.45 GiB 在 WSL 文件系统内部释放。D 盘仍只剩约 3.15 GiB；没有进行 VHDX 压缩、关闭其他任务或注销发行版。
+- 盘符可用空间是清理时快照，其他应用仍可能继续写入。
+
+清理后已复核 7 个 Linux 目标与 5 个旧分块均不存在，最终 manifest 引用的 **11 个分块和 3 个 tree manifest 全部存在且尺寸吻合、无重解析点**。本次没有重新计算大附件 SHA-256；此前完整下载验收记录见 [发布验证](evidence/publication-20261201/REMOTE-DOWNLOAD-VERIFICATION.json)。
+
+原 `D:/ROM-work/OPPO-R7t`、适配源树、15011 内核源码及 defconfig、最终 v2 交接包和验收 ZIP、仓库及最低限度审核证据均保留。两份 `device-private/readonly-20261130*` 手机原状态私有备份均保留，未公开上传。认证/keyring/SSH 文件、其他个人工程和 ROM 备份不在清理范围。
+
+本次未操作手机，不重启、切换模式、刷写或擦除。完整构建、ABI 和实机验收的既有边界不因清理发生改变。后续接手仍按 [恢复说明](REPRODUCE.md) 从冻结交接包恢复。
+
+精确统计与保留核验见 [清理结果 JSON](evidence/cleanup-20261201/CLEANUP-RESULT.json)。原早期审核文档中“尚未确认清理就绪”的描述保留为历史记录；本页记录之后完成的验收、确认和执行。

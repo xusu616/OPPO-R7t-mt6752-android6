@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "authorization": "Owner explicitly approved the published cleanup scope before execution.",
+  "linux": {
+    "items": [
+      {
+        "path": "$HOME/oppo-r7t-cm13-probe/out-full",
+        "allocated_bytes": 37858349056,
+        "status": "deleted"
+      },
+      {
+        "path": "$HOME/oppo-r7t-cm13-probe/out",
+        "allocated_bytes": 385351680,
+        "status": "deleted"
+      },
+      {
+        "path": "$HOME/oppo-r7t-cm13-probe/out-policy30",
+        "allocated_bytes": 56442880,
+        "status": "deleted"
+      },
+      {
+        "path": "$HOME/oppo-r7t-cm13-probe/out-ramdisk30",
+        "allocated_bytes": 373178368,
+        "status": "deleted"
+      },
+      {
+        "path": "$HOME/r7t-final-verification-20261130-build2",
+        "allocated_bytes": 14683832320,
+        "status": "deleted"
+      },
+      {
+        "path": "$HOME/r7t-kernel-xperms-20261130/out",
+        "allocated_bytes": 2673668096,
+        "status": "deleted"
+      },
+      {
+        "path": "$HOME/r7t-handoff-restore-20261201",
+        "allocated_bytes": 14243270656,
+        "status": "deleted"
+      }
+    ],
+    "allocated_bytes_removed": 70274093056,
+    "filesystem_free_bytes_increase": 70274093056,
+    "before": {
+      "total": 1081101176832,
+      "used": 143318720512,
+      "free": 882790100992
+    },
+    "after": {
+      "total": 1081101176832,
+      "used": 73044627456,
+      "free": 953064194048
+    }
+  },
+  "windows": {
+    "items": [
+      {
+        "name": "r7t-build5-artifacts.tar.gz.part000",
+        "bytes": 805306368,
+        "status": "deleted"
+      },
+      {
+        "name": "r7t-build5-artifacts.tar.gz.part001",
+        "bytes": 805306368,
+        "status": "deleted"
+      },
+      {
+        "name": "r7t-build5-artifacts.tar.gz.part002",
+        "bytes": 805306368,
+        "status": "deleted"
+      },
+      {
+        "name": "r7t-build5-artifacts.tar.gz.part003",
+        "bytes": 805306368,
+        "status": "deleted"
+      },
+      {
+        "name": "r7t-build5-artifacts.tar.gz.part004",
+        "bytes": 544808847,
+        "status": "deleted"
+      }
+    ],
+    "bytes_removed": 3766034319,
+    "before": [
+      {
+        "Name": "C",
+        "Used": 254119518208,
+        "Free": 14332710912
+      },
+      {
+        "Name": "D",
+        "Used": 319812538368,
+        "Free": 3381649408
+      }
+    ],
+    "after": [
+      {
+        "Name": "C",
+        "Used": 250353487872,
+        "Free": 18098741248
+      },
+      {
+        "Name": "D",
+        "Used": 319812538368,
+        "Free": 3381649408
+      }
+    ]
+  },
+  "combined_bytes_removed": 74040127375,
+  "post_cleanup_checks": {
+    "linux_targets_absent": 7,
+    "windows_targets_absent": 5,
+    "manifest_references_present_and_size_matches": 14,
+    "manifest_reference_reparse_points": 0,
+    "source_markers_present": [
+      "platform/build/envsetup.sh",
+      "platform/device/oppo/R7t/BoardConfig.mk",
+      "kernel/Makefile",
+      "kernel/arch/arm64/configs/oppo6752_15011_defconfig"
+    ],
+    "private_backup_directories_preserved": 2,
+    "original_host_work_directory_preserved": true,
+    "final_validation_v2_zip_preserved": true,
+    "large_asset_hashes_recomputed_during_cleanup": false
+  },
+  "vhdx_compacted": false,
+  "wsl_distribution_unregistered": false,
+  "device_operations": "none",
+  "limitations": [
+    "Linux free space is inside the existing WSL virtual disk; D: has not reclaimed it.",
+    "Incremental build caches and some unpublished debug symbols were removed.",
+    "This cleanup does not extend build, ABI or device validation coverage."
+  ]
+}

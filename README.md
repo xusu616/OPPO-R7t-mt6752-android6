@@ -55,6 +55,7 @@ R7sf 是高通机型。R7st 虽也使用 MT6752，硬件配置及分区仍须单
 | `docs/REPRODUCE.md` | 恢复入口、主机依赖、构建和验证边界 |
 | `docs/REMAINING-WORK.md` | 剩余 33 事件、ABI 与实机任务 |
 | `docs/HISTORICAL-ARTIFACTS.md` | build2–5 产物身份与阶段关系 |
+| `docs/CLEANUP-PLAN.md` | 已执行的本地清理、空间统计和保留核验 |
 | `docs/THIRD-PARTY.md` | 上游来源与许可证边界 |
 
 本仓库保留既有 MIT LICENSE。它不替代 Android/CM、Linux 内核、工具链或专有固件各自的许可证。第三方文件须保留其原许可证和版权声明。
