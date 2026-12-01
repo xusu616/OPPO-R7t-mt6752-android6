@@ -13,3 +13,5 @@ OPPO R7t / MT6752 / oppo6752_15011 的 CM13 / Android 6.0.1 主机移植交接�
 历史 build2 镜像及 build2–5 原阶段包由另一个历史构建 Release 保存。build2 镜像没有包含 build3–5 修复。公开资料不含个人分区备份、NVRAM/校准、设备标识或认证文件；本次未操作手机。
 
 根 MIT LICENSE 不替代第三方项目的原许可证。来源与许可证说明见 `docs/THIRD-PARTY.md`。
+
+附件存储：GitHub 保存全部大附件。GitLab 保留已完成的本地包，其余 Release 附件链接指向 GitHub 同名文件；GitLab 不是完整二进制独立镜像。下载后仍须逐项验证 manifest 的大小和 SHA-256。

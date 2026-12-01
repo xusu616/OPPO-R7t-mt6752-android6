@@ -34,6 +34,8 @@ R7sf 是高通机型。R7st 虽也使用 MT6752，硬件配置及分区仍须单
 
 从 GitHub 或 GitLab 的交接 Release 取得 manifest 所列文件，按 [环境恢复说明](docs/REPRODUCE.md) 在 **新的 Linux 原生文件系统目录**恢复。Git 仓库保留入口、说明与清单；大源码、工具链和历史镜像放在 Release。
 
+代码和文档同步到 GitHub、GitLab。大附件的主存储是 GitHub Release；GitLab 保留已上传资产，其余附件链接指向 GitHub 的同一文件，因此它不是全部二进制的独立镜像。下载时保持原文件名，统一使用 `BUNDLES.json` / `SHA256SUMS` 核对内容。
+
 冻结源码恢复是继续工作的主要入口。各阶段原包单独保留用于追溯，不能把 build2、build3、build4、build5 的所有成员无条件覆盖到一个目录：同名成员存在不同内容，覆盖会丢失历史证据。
 
 当前仍未完成从空环境构建整个最终 system 的验收。恢复、preflight、模块构建或审计各项通过范围，以本次发布附带的验证报告为准。历史 `build-r7t-systemimage.sh` 会再次运行基础适配器；build4 的 libui 配方已改变，它会触发 `Unreviewed target content`。请使用新版恢复后的构建入口，保留原来的来源检查，不要删除 guard 或把未审内容加入允许列表。
