@@ -4,7 +4,7 @@
 
 ## 获取交接包
 
-克隆本仓库，然后从任一平台的 `handoff-2026.12.01` Release 下载 `manifests/BUNDLES.json` 列出的全部分块及 `.tree.json`。两个平台保存独立上传的实际文件。原阶段包与历史 boot/sparse system 在 `host-builds-2026.12.01`。
+克隆本仓库，然后从任一平台的 `handoff-2026.12.01` Release 下载 `manifests/BUNDLES.json` 列出的全部分块及 `.tree.json`。GitHub 是全部大附件的主存储；GitLab 保留已上传的包，其余链接指向 GitHub 同名文件，因此不是完整二进制独立镜像。原阶段包与历史 boot/sparse system 在 `host-builds-2026.12.01`。
 
 ```bash
 git clone https://github.com/xusu616/OPPO-R7t-mt6752-android6.git
