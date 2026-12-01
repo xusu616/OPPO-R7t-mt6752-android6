@@ -1,5 +1,7 @@
 历史 R7t CM13 主机构建与补充包，供回溯和接手使用。**全部原 ZIP 都是 `host-work-not-installable-rom`，不能用 Recovery 安装。boot/system 镜像未完成实机启动验证。**
 
+继续研究请使用包含最终恢复修复的提交 `d7f606c4b3e2bfc1f62c08ccc708239ce067d3d7` 或更新的 main：[GitHub 复现说明](https://github.com/xusu616/OPPO-R7t-mt6752-android6/blob/d7f606c4b3e2bfc1f62c08ccc708239ce067d3d7/docs/REPRODUCE.md) / [GitLab 复现说明](https://gitlab.com/xusu616/OPPO-R7t-mt6752-android6/-/blob/d7f606c4b3e2bfc1f62c08ccc708239ce067d3d7/docs/REPRODUCE.md)。历史标签和各阶段包保留原身份，不用它们的旧构建入口代替当前入口。
+
 - build2-final：当时的设备树、vendor 配置、内核输入、已审补丁、构建和审查证据。
 - build3-rev2：选定 Wi-Fi/VPN 与双 ABI TX 队列修复的主机补充。
 - build4-display：选定 IDumpTunnel/display 实现及双 ABI 构建/安装证据。

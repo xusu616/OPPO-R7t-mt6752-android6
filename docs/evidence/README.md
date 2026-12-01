@@ -1,5 +1,7 @@
 # 公开材料边界检查（2026-12-01）
 
+此页是完整冻结包生成前的历史审查。后续三个冻结包已另行扫描、分类并恢复验证，当前结论见 [发布验收记录](../VALIDATION.md)。本页保留原检查范围及当时缺项，不能据此判断当前冻结包尚未检查。
+
 本轮只读检查四份明确候选 Release ZIP（build2 final、build3 rev2、build4、build5），包括包内的源码 tar 归档，并检查 `D:/ROM-work/OPPO-R7t/host-checks/cpp-abi-audit-20261201` 的29个文件。共扫描21893个ZIP文件条目和65804个嵌套tar条目；SHA、大小、命中位置保存在 `SCAN.json`，复算脚本为 `scan-publication.py`。
 
 没有命中 GitHub/GitLab token、设备私有目录、SSH配置/密钥文件路径、其他词典笔序列号或先前远端Tailscale地址。11个私钥头命中均来自公开CPython SSL测试/文档、AOSP mincrypt测试、ipsec-tools测试或wpa_supplicant PEM解析源码；8个带账号形式的URL命中均来自公开Linux ktest示例和CPython urllib测试/源码。这些公开测试输入不能误判为本人的SSH私钥，也无需删改其上游源码。
